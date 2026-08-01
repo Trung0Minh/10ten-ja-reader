@@ -11,7 +11,9 @@ import { normalizeInput } from '../utils/normalize';
 export type LookupEntry = {
   headword: string;
   reading?: string;
+  romaji?: string;
   hanViet?: string;
+  priority?: boolean;
   kanji?: string;
   partsOfSpeech: Array<string>;
   senses: Array<Array<string>>;
@@ -213,17 +215,25 @@ function findNextJapaneseOffset(text: string, offset: number): number {
 }
 
 function toLookupEntry(entry: WordResult): LookupEntry {
-  const matchingHeadword = entry.k.find((item) => item.match)?.ent;
-  const matchingReading = entry.r.find((item) => item.match)?.ent;
+  const matchingHeadwordEntry = entry.k.find((item) => item.match);
+  const matchingReadingEntry = entry.r.find((item) => item.match);
+  const matchingHeadword = matchingHeadwordEntry?.ent;
+  const matchingReading = matchingReadingEntry?.ent;
   const headword = matchingHeadword || entry.k[0]?.ent || matchingReading || '';
   const reading = matchingReading || entry.r[0]?.ent;
+  const romaji = matchingReadingEntry?.romaji || entry.r[0]?.romaji;
   const hanViet = getHanVietString(headword);
   const senses = entry.s.filter((sense) => sense.match);
+  const priority = Boolean(
+    matchingHeadwordEntry?.p?.length || matchingReadingEntry?.p?.length
+  );
 
   return {
     headword,
     ...(reading && reading !== headword ? { reading } : undefined),
+    ...(romaji ? { romaji } : undefined),
     ...(hanViet ? { hanViet } : undefined),
+    ...(priority ? { priority } : undefined),
     partsOfSpeech: [...new Set(senses.flatMap((sense) => sense.pos || []))],
     senses: senses.map((sense) => sense.g.map((gloss) => gloss.str)),
   };

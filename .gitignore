@@ -7,6 +7,7 @@ spikes
 cosmos-export
 coverage
 node_modules
+__pycache__/
 tests/content-loader.js
 tests/content-loader.js.map
 tests/_locales_*
@@ -14,6 +15,7 @@ dist-chrome
 dist-chrome-electron
 dist-chrome-package
 dist-chrome-electron-package
+dist-desktop
 dist-edge
 dist-edge-package
 dist-firefox
