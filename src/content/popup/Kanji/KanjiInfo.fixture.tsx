@@ -3,6 +3,7 @@ import { KanjiInfo } from './KanjiInfo';
 export default {
   default: (
     <KanjiInfo
+      c="士"
       r={{ on: ['シ'], kun: ['さむらい'], na: ['お', 'ま'] }}
       m={['gentleman', 'scholar', 'samurai', 'samurai radical (no. 33)']}
       rad={{
@@ -21,6 +22,7 @@ export default {
   ),
   wide: (
     <KanjiInfo
+      c="和"
       r={{
         py: ['he2', 'he4', 'huo2', 'huo4', 'huo5', 'hai1', 'he5'],
         on: ['ワ', 'オ', 'カ'],
@@ -73,6 +75,7 @@ export default {
   ),
   'meta tags': (
     <KanjiInfo
+      c="蠑"
       r={{ kun: ['もみ'], on: ['ジョウ'] }}
       m={['toad', 'mantis']}
       rad={{

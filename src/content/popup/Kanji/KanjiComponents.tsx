@@ -2,6 +2,7 @@ import type { KanjiResult } from '@birchill/jpdict-idb';
 
 import { useLocale } from '../../../common/i18n';
 import { classes } from '../../../utils/classes';
+import { hanVietDictionary } from './han-viet';
 
 export type Props = { comp: KanjiResult['comp'] };
 
@@ -25,6 +26,7 @@ export function KanjiComponents(props: Props) {
 
 function KanjiComponent(props: { comp: KanjiResult['comp'][0] }) {
   const { comp } = props;
+  const hanViet = hanVietDictionary[comp.c];
 
   return (
     <>
@@ -37,6 +39,11 @@ function KanjiComponent(props: { comp: KanjiResult['comp'][0] }) {
         )}
       >
         {comp.c}
+        {hanViet && (
+          <span class="tp:ml-1 tp:font-bold tp:opacity-70">
+            {hanViet.toUpperCase()}
+          </span>
+        )}
       </span>
       <span
         lang="ja"
@@ -76,6 +83,7 @@ function KanjiComponent(props: { comp: KanjiResult['comp'][0] }) {
 
 function BaseRadical(props: NonNullable<KanjiResult['comp'][0]['base']>) {
   const { t, langTag } = useLocale();
+  const hanViet = hanVietDictionary[props.c];
 
   return (
     <span
@@ -83,7 +91,7 @@ function BaseRadical(props: NonNullable<KanjiResult['comp'][0]['base']>) {
       class="tp:col-start-2 tp:col-end-4 tp:-mt-1 tp:pl-2 tp:pr-3 tp:italic tp:text-(--cell-highlight-fg)"
     >
       {t('content_kanji_base_radical', [
-        props.c,
+        `${props.c}${hanViet ? ' ' + hanViet.toUpperCase() : ''}`,
         props.na[0] ? `(${props.na[0]})` : '',
       ])}
     </span>

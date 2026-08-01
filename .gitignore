@@ -18,6 +18,7 @@ dist-edge
 dist-edge-package
 dist-firefox
 dist-firefox-package
+dist-mpv
 dist-safari
 dist-src
 dist-thunderbird

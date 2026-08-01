@@ -11,7 +11,7 @@ import { StrokeCount } from './StrokeCount';
 
 export type Props = Pick<
   KanjiResult,
-  'r' | 'misc' | 'm' | 'm_lang' | 'rad' | 'comp'
+  'c' | 'r' | 'misc' | 'm' | 'm_lang' | 'rad' | 'comp'
 > & { showComponents?: boolean };
 
 export function KanjiInfo(props: Props) {

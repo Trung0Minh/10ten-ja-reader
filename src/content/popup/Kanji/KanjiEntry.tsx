@@ -11,6 +11,7 @@ import type { StartCopyCallback } from './../show-popup';
 import { KanjiInfo } from './KanjiInfo';
 import { KanjiReferencesTable } from './KanjiReferencesTable';
 import { KanjiStrokeAnimation } from './KanjiStrokeAnimation';
+import { hanVietDictionary } from './han-viet';
 
 export type KanjiStrokeAnimationHandle = {
   stop: () => void;
@@ -30,6 +31,7 @@ export type Props = {
 
 export function KanjiEntry(props: Props) {
   const kanjiTable = useRef<HTMLDivElement>(null);
+  const hanViet = hanVietDictionary[props.entry.c];
 
   return (
     <div
@@ -64,6 +66,11 @@ export function KanjiEntry(props: Props) {
           st={props.entry.st}
         />
         <div class="tp:mt-1.5 tp:grow">
+          {hanViet && (
+            <div class="tp:mb-1 tp:font-bold tp:text-(--reading-highlight) tp:text-base">
+              {hanViet.toUpperCase()}
+            </div>
+          )}
           <KanjiInfo {...props.entry} showComponents={props.showComponents} />
         </div>
       </div>
