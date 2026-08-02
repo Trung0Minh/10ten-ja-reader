@@ -18,6 +18,7 @@ const launcherPath = path.join(localBin, '10ten-lookup');
 const socketPath = '%t/10ten-desktop-lookup.sock';
 const shortcutPath =
   '/org/gnome/settings-daemon/plugins/media-keys/custom-keybindings/10ten-lookup/';
+const shortcutBinding = '<Primary><Alt>j';
 
 if (process.env.XDG_SESSION_TYPE && process.env.XDG_SESSION_TYPE !== 'x11') {
   throw new Error('Desktop lookup installation currently requires X11.');
@@ -64,7 +65,7 @@ installGnomeShortcut();
 
 console.log(`Installed desktop lookup service: ${servicePath}`);
 console.log(`Installed launcher: ${launcherPath}`);
-console.log('GNOME shortcut: Ctrl+Alt+D');
+console.log('GNOME shortcut: Ctrl+Alt+J');
 
 async function writeManagedFile(
   filename,
@@ -108,7 +109,7 @@ function installGnomeShortcut() {
     shortcutPath;
   run('gsettings', ['set', shortcutSchema, 'name', '10ten Japanese lookup']);
   run('gsettings', ['set', shortcutSchema, 'command', launcherPath]);
-  run('gsettings', ['set', shortcutSchema, 'binding', '<Primary><Alt>d']);
+  run('gsettings', ['set', shortcutSchema, 'binding', shortcutBinding]);
 }
 
 function run(command, args) {
