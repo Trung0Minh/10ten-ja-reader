@@ -76,8 +76,10 @@ class LookupWindow(Gtk.Window):
         self.word_index = 0
         self.entry_index = 0
         self.expanded = True
+        self.selected_tab = "words"
+        self.tabs = {}
 
-        self.set_default_size(700, 340)
+        self.set_default_size(500, 340)
         self.set_decorated(False)
         self.set_focus_on_map(True)
         self.set_keep_above(True)
@@ -98,16 +100,20 @@ class LookupWindow(Gtk.Window):
         tab_bar.get_style_context().add_class("tab-bar")
         root.pack_start(tab_bar, False, False, 0)
 
-        self.words_tab = Gtk.Label(label="▣  Words")
-        self.words_tab.set_size_request(190, 48)
-        self.words_tab.get_style_context().add_class("tab-active")
-        tab_bar.pack_start(self.words_tab, False, False, 0)
+        for tab_id, label_text in (
+            ("words", "▣  Words"),
+            ("kanji", "字  Kanji"),
+            ("names", "♟  Names"),
+        ):
+            tab = Gtk.Button(label=label_text)
+            tab.set_relief(Gtk.ReliefStyle.NONE)
+            tab.set_can_focus(False)
+            tab.set_size_request(150, 44)
+            tab.connect("clicked", self.on_tab_clicked, tab_id)
+            self.tabs[tab_id] = tab
+            tab_bar.pack_start(tab, True, True, 0)
 
-        for label_text in ("字  Kanji", "♟  Names"):
-            tab = Gtk.Label(label=label_text)
-            tab.set_size_request(190, 48)
-            tab.get_style_context().add_class("tab-inactive")
-            tab_bar.pack_start(tab, False, False, 0)
+        self.update_tab_styles()
 
         close_button = Gtk.Button(label="×")
         close_button.set_relief(Gtk.ReliefStyle.NONE)
@@ -135,17 +141,17 @@ class LookupWindow(Gtk.Window):
 
     def install_styles(self):
         css = b"""
-        .lookup-window { background: #fefef4; color: #1d1a19; border: 1px solid #b1ad96; border-radius: 8px; }
+        .lookup-window { background: #fefef4; color: #1d1a19; border: 1px solid #b1ad96; border-radius: 5px; }
         .tab-bar { background: #ede7c9; border-bottom: 1px solid #d8d1ae; }
-        .tab-active { background: #fefef4; color: #5d5b53; font-size: 18px; }
-        .tab-inactive { background: #ede7c9; color: #5d5b53; font-size: 18px; }
-        .close-button { background: #fefef4; color: #66645d; border-radius: 24px; padding: 0 10px; font-weight: 800; font-size: 28px; }
-        .entry-card { background: #fefef4; border-bottom: 1px solid #e3dfca; }
+        .tab-active { background: #fefef4; color: #1d1a19; border: 0; border-radius: 0; font-size: 16px; padding: 9px 18px; }
+        .tab-inactive { background: #ede7c9; color: #5d5b53; border: 0; border-radius: 0; font-size: 16px; padding: 9px 18px; }
+        .close-button { background: #fefef4; color: #66645d; border-radius: 20px; padding: 5px 9px; font-weight: 800; font-size: 24px; }
+        .entry-card { background: #fefef4; padding: 0; }
         .entry-selected { background: #fff8bf; }
         .scope { color: #77786f; font-weight: 700; font-size: 11px; }
-        .headword { color: #bd2833; font-size: 24px; }
-        .reading { color: #57554f; font-size: 21px; }
-        .romaji { color: #57554f; font-size: 16px; }
+        .headword { color: #bd2833; font-size: 20px; }
+        .reading { color: #57554f; font-size: 18px; }
+        .romaji { color: #57554f; font-size: 14px; }
         .priority { color: #b4a979; font-size: 18px; }
         .han-viet { color: #367d52; font-weight: 700; font-size: 13px; }
         .part-of-speech { background: #fefef4; color: #34332f; border: 1px solid rgba(0,0,0,0.3); border-radius: 3px; padding: 2px 5px; font-size: 12px; }
@@ -158,16 +164,44 @@ class LookupWindow(Gtk.Window):
             Gdk.Screen.get_default(), provider, Gtk.STYLE_PROVIDER_PRIORITY_APPLICATION
         )
 
+    def get_entries_for_current_tab(self):
+        if not self.words:
+            return []
+        entries = self.words[self.word_index]["entries"]
+        if self.selected_tab == "words":
+            return [entry for entry in entries if not entry.get("kanji")]
+        if self.selected_tab == "kanji":
+            return [entry for entry in entries if entry.get("kanji")]
+        return []
+
+    def update_tab_styles(self):
+        for tab_id, tab in self.tabs.items():
+            context = tab.get_style_context()
+            context.remove_class("tab-active")
+            context.remove_class("tab-inactive")
+            context.add_class(
+                "tab-active" if tab_id == self.selected_tab else "tab-inactive"
+            )
+
+    def on_tab_clicked(self, _widget, tab_id):
+        self.selected_tab = tab_id
+        self.entry_index = 0
+        self.expanded = True
+        self.update_tab_styles()
+        self.render_entries()
+
     def render_entries(self):
         self.clear_detail()
-        word = self.words[self.word_index]
-        entries = word["entries"]
+        entries = self.get_entries_for_current_tab()
+        if not entries:
+            if self.selected_tab == "kanji":
+                self.render_empty("No kanji entries found.")
+            elif self.selected_tab == "names":
+                self.render_empty("No name entries found.")
+            else:
+                self.render_empty("No Japanese dictionary entries found.")
+            return
         self.entry_index %= len(entries)
-        self.words_tab.set_text(
-            f"▣  Words  {self.word_index + 1}/{len(self.words)}"
-            if len(self.words) > 1
-            else "▣  Words"
-        )
 
         for index, entry in enumerate(entries):
             card = Gtk.EventBox()
@@ -283,7 +317,9 @@ class LookupWindow(Gtk.Window):
             return True
 
         if event.keyval in (Gdk.KEY_Up, Gdk.KEY_Down):
-            entries = self.words[self.word_index]["entries"]
+            entries = self.get_entries_for_current_tab()
+            if not entries:
+                return True
             delta = -1 if event.keyval == Gdk.KEY_Up else 1
             self.entry_index = (self.entry_index + delta) % len(entries)
             self.render_entries()
