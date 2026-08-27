@@ -61,6 +61,7 @@ await chmod(launcherPath, 0o755);
 
 run('systemctl', ['--user', 'daemon-reload']);
 run('systemctl', ['--user', 'enable', '--now', '10ten-desktop-lookup.service']);
+run('systemctl', ['--user', 'restart', '10ten-desktop-lookup.service']);
 installGnomeShortcut();
 
 console.log(`Installed desktop lookup service: ${servicePath}`);

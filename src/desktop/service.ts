@@ -3,6 +3,7 @@ import net from 'node:net';
 import path from 'node:path';
 
 import { FlatFileWordDatabase } from '../background/flat-file-core';
+import { FlatFileKanjiDatabase } from '../background/flat-file-kanji';
 import { lookupSubtitle } from '../mpv/lookup';
 import { handleLookupRequest } from '../mpv/protocol';
 
@@ -27,11 +28,20 @@ export function takeRequestLine(buffer: string): string | null {
 export async function startDesktopLookupService(
   options: ServiceOptions
 ): Promise<void> {
-  const [wordDict, wordIndex] = await Promise.all([
-    readFile(path.join(options.dataDirectory, 'words.ljson'), 'utf8'),
-    readFile(path.join(options.dataDirectory, 'words.idx'), 'utf8'),
-  ]);
+  const [wordDict, wordIndex, kanjiDict, kanjiIndex, radicalDict] =
+    await Promise.all([
+      readFile(path.join(options.dataDirectory, 'words.ljson'), 'utf8'),
+      readFile(path.join(options.dataDirectory, 'words.idx'), 'utf8'),
+      readFile(path.join(options.dataDirectory, 'kanji.ljson'), 'utf8'),
+      readFile(path.join(options.dataDirectory, 'kanji.idx'), 'utf8'),
+      readFile(path.join(options.dataDirectory, 'radicals.ljson'), 'utf8'),
+    ]);
   const database = new FlatFileWordDatabase({ wordDict, wordIndex });
+  const kanjiDatabase = new FlatFileKanjiDatabase({
+    kanjiDict,
+    kanjiIndex,
+    radicalDict,
+  });
 
   await removeStaleSocket(options.socketPath);
 
@@ -68,7 +78,7 @@ export async function startDesktopLookupService(
 
       handled = true;
       void handleLookupRequest(request, (text) =>
-        lookupSubtitle({ text, database })
+        lookupSubtitle({ text, database, kanjiDatabase })
       ).then(({ response }) => socket.end(`${JSON.stringify(response)}\n`));
     });
   });

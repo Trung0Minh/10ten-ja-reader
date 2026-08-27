@@ -1,0 +1,43 @@
+  When the original author updates their extension and you want those
+  updates while keeping your "Hán Việt" feature, follow these steps:
+
+  Step A: Get the latest code
+  Download the updates from the original repository without merging them
+  yet.
+   1 git fetch upstream
+
+  Step B: Rebase (The Magic Step)
+  This is better than merging. It effectively "unplugs" your Hán Việt
+  changes, updates the base code to the latest version, and then "replugs"
+  your changes on top. This keeps your history clean.
+   1 git rebase upstream/main
+  (Note: Use `upstream/master` if the original repo uses `master`, but most
+  use `main` now. If `upstream/main` fails, try `upstream/master`.)
+
+  Step C: Handle Conflicts (Rare but possible)
+  If KanjiInfo.tsx has changed significantly in the original repo, Git might
+  stop and ask for help.
+   1. Open the file with the conflict (VS Code will highlight it).
+   2. Keep the lines that look like your changes (import { HanViet } ... and
+      <HanViet ... />).
+   3. Save the file.
+   4. Run: git add .
+   5. Run: git rebase --continue
+
+  Step D: Reinstall & Build
+  New updates might include new dependencies.
+   1 pnpm install
+   2 npm run build:chrome
+
+  Summary of Commands for Future Updates
+  You can copy-paste this block next time you want to update:
+
+   1 # 1. Download updates
+   2 git fetch upstream
+   3
+   4 # 2. Apply updates under your changes
+   5 git rebase upstream/main
+   6
+   7 # 3. Update dependencies and rebuild
+   8 pnpm install
+   9 npm run build:chrome

@@ -71,7 +71,8 @@ class LookupWindow(Gtk.Window):
         self.words = [
             segment
             for segment in response.get("segments", [])
-            if segment.get("type") == "word" and segment.get("entries")
+            if segment.get("type") == "word"
+            and (segment.get("entries") or segment.get("kanjiEntries"))
         ]
         self.word_index = 0
         self.entry_index = 0
@@ -148,14 +149,21 @@ class LookupWindow(Gtk.Window):
         .close-button { background: #fefef4; color: #66645d; border-radius: 20px; padding: 5px 9px; font-weight: 800; font-size: 24px; }
         .entry-card { background: #fefef4; padding: 0; }
         .entry-selected { background: #fff8bf; }
-        .scope { color: #77786f; font-weight: 700; font-size: 11px; }
         .headword { color: #bd2833; font-size: 20px; }
         .reading { color: #57554f; font-size: 18px; }
         .romaji { color: #57554f; font-size: 14px; }
         .priority { color: #b4a979; font-size: 18px; }
-        .han-viet { color: #367d52; font-weight: 700; font-size: 13px; }
         .part-of-speech { background: #fefef4; color: #34332f; border: 1px solid rgba(0,0,0,0.3); border-radius: 3px; padding: 2px 5px; font-size: 12px; }
         .sense { color: #1a1d1f; font-size: 16px; }
+        .kanji-character { color: #bd2833; font-size: 64px; padding: 4px 10px 0 4px; }
+        .kanji-han-viet { color: #367d52; font-weight: 700; font-size: 16px; }
+        .kanji-reading { color: #57554f; font-size: 16px; }
+        .kanji-nanori { color: #77786f; font-size: 13px; }
+        .kanji-meaning { color: #1a1d1f; font-size: 16px; }
+        .kanji-meta { color: #57554f; font-size: 13px; }
+        .component-character { color: #bd2833; font-size: 15px; font-weight: 700; }
+        .component-text { color: #57554f; font-size: 12px; }
+        .component-radical { background: #eee4bb; border-radius: 8px; }
         .empty { color: #77786f; font-size: 13px; }
         """
         provider = Gtk.CssProvider()
@@ -169,9 +177,9 @@ class LookupWindow(Gtk.Window):
             return []
         entries = self.words[self.word_index]["entries"]
         if self.selected_tab == "words":
-            return [entry for entry in entries if not entry.get("kanji")]
+            return entries
         if self.selected_tab == "kanji":
-            return [entry for entry in entries if entry.get("kanji")]
+            return self.words[self.word_index].get("kanjiEntries", [])
         return []
 
     def update_tab_styles(self):
@@ -220,6 +228,13 @@ class LookupWindow(Gtk.Window):
         self.detail_box.show_all()
 
     def render_entry_content(self, container, entry, _index, _entry_count):
+        if self.selected_tab == "kanji":
+            self.render_kanji_entry(container, entry)
+            return
+
+        self.render_word_entry(container, entry)
+
+    def render_word_entry(self, container, entry):
         heading = Gtk.Box(orientation=Gtk.Orientation.HORIZONTAL, spacing=8)
         container.pack_start(heading, False, False, 0)
 
@@ -248,17 +263,6 @@ class LookupWindow(Gtk.Window):
             romaji.get_style_context().add_class("romaji")
             heading.pack_start(romaji, False, False, 0)
 
-        if entry.get("kanji"):
-            scope = Gtk.Label(label=f"Kanji {entry['kanji']}", xalign=0)
-            scope.get_style_context().add_class("scope")
-            container.pack_start(scope, False, False, 0)
-
-        han_viet_text = entry.get("hanViet")
-        if han_viet_text:
-            han_viet = Gtk.Label(label=f"Han Viet: {han_viet_text}", xalign=0)
-            han_viet.get_style_context().add_class("han-viet")
-            container.pack_start(han_viet, False, False, 0)
-
         parts = entry.get("partsOfSpeech", [])
         if parts:
             part_box = Gtk.Box(orientation=Gtk.Orientation.HORIZONTAL, spacing=5)
@@ -277,14 +281,105 @@ class LookupWindow(Gtk.Window):
             sense.get_style_context().add_class("sense")
             container.pack_start(sense, False, False, 0)
 
-        if not senses:
-            empty = Gtk.Label(
-                label="No standalone word definition is available for this character.",
-                xalign=0,
+    def render_kanji_entry(self, container, entry):
+        row = Gtk.Box(orientation=Gtk.Orientation.HORIZONTAL, spacing=14)
+        container.pack_start(row, False, False, 0)
+
+        character = Gtk.Label(label=entry.get("c", ""), xalign=0, yalign=0)
+        character.get_style_context().add_class("kanji-character")
+        row.pack_start(character, False, False, 0)
+
+        info = Gtk.Box(orientation=Gtk.Orientation.VERTICAL, spacing=7)
+        row.pack_start(info, True, True, 0)
+
+        han_viet_text = entry.get("hanViet")
+        if han_viet_text:
+            han_viet = Gtk.Label(label=han_viet_text.upper(), xalign=0)
+            han_viet.get_style_context().add_class("kanji-han-viet")
+            info.pack_start(han_viet, False, False, 0)
+
+        readings = entry.get("r", {})
+        main_readings = readings.get("on", []) + readings.get("kun", [])
+        if main_readings:
+            reading = Gtk.Label(label="、".join(main_readings), xalign=0)
+            reading.set_line_wrap(True)
+            reading.get_style_context().add_class("kanji-reading")
+            info.pack_start(reading, False, False, 0)
+
+        nanori = readings.get("na", [])
+        if nanori:
+            name_reading = Gtk.Label(
+                label=f"Name readings  {'、'.join(nanori)}", xalign=0
             )
-            empty.set_line_wrap(True)
-            empty.get_style_context().add_class("empty")
-            container.pack_start(empty, False, False, 0)
+            name_reading.set_line_wrap(True)
+            name_reading.get_style_context().add_class("kanji-nanori")
+            info.pack_start(name_reading, False, False, 0)
+
+        meanings = entry.get("m", [])
+        if meanings:
+            meaning = Gtk.Label(label=", ".join(meanings), xalign=0)
+            meaning.set_line_wrap(True)
+            meaning.set_max_width_chars(50)
+            meaning.get_style_context().add_class("kanji-meaning")
+            info.pack_start(meaning, False, False, 0)
+
+        misc = entry.get("misc", {})
+        meta_parts = [f"{misc.get('sc', '-')} strokes"]
+        if misc.get("freq"):
+            meta_parts.append(f"Frequency {misc['freq']:,} / 2,500")
+        else:
+            meta_parts.append("Frequency -")
+        grade = misc.get("gr")
+        if grade == 8:
+            meta_parts.append("General use")
+        elif grade == 9:
+            meta_parts.append("Name use")
+        elif grade:
+            meta_parts.append(f"Grade {grade}")
+        else:
+            meta_parts.append("Grade -")
+        meta = Gtk.Label(label="   ".join(meta_parts), xalign=0)
+        meta.get_style_context().add_class("kanji-meta")
+        info.pack_start(meta, False, False, 0)
+
+        components = entry.get("comp", [])
+        if components:
+            component_box = Gtk.Box(orientation=Gtk.Orientation.VERTICAL, spacing=4)
+            info.pack_start(component_box, False, False, 4)
+            for component in components:
+                self.render_kanji_component(component_box, component)
+
+    def render_kanji_component(self, container, component, indent=0):
+        row = Gtk.Box(orientation=Gtk.Orientation.HORIZONTAL, spacing=8)
+        if indent:
+            row.set_margin_start(indent * 18)
+        if component.get("is_rad"):
+            row.get_style_context().add_class("component-radical")
+        container.pack_start(row, False, False, 0)
+
+        han_viet = component.get("hanViet")
+        character_text = component.get("c", "")
+        if han_viet:
+            character_text += f"  {han_viet.upper()}"
+        character = Gtk.Label(label=character_text, xalign=0)
+        character.set_size_request(100, -1)
+        character.get_style_context().add_class("component-character")
+        row.pack_start(character, False, False, 6)
+
+        names = component.get("na", [])
+        name = Gtk.Label(label="、".join(names) if names else "-", xalign=0)
+        name.set_size_request(100, -1)
+        name.get_style_context().add_class("component-text")
+        row.pack_start(name, False, False, 0)
+
+        meanings = component.get("m", [])
+        meaning = Gtk.Label(label=", ".join(meanings) if meanings else "-", xalign=0)
+        meaning.set_line_wrap(True)
+        meaning.get_style_context().add_class("component-text")
+        row.pack_start(meaning, True, True, 0)
+
+        for subcomponent in component.get("sub", []):
+            self.render_kanji_component(container, subcomponent, indent + 1)
 
     def on_entry_clicked(self, _widget, _event, index):
         self.entry_index = index

@@ -1,3 +1,4 @@
+import type { KanjiResult } from '@birchill/jpdict-idb';
 import { describe, expect, it } from 'vitest';
 
 import type { WordSearchResult } from '../background/search-result';
@@ -24,6 +25,18 @@ const makeResult = (
   ],
 });
 
+const makeKanjiResult = (character: string): KanjiResult => ({
+  c: character,
+  r: { on: ['ジ'], kun: ['あざ'] },
+  m: ['character', 'letter'],
+  m_lang: 'en',
+  rad: { x: { r: 39, c: '子', na: ['こ'], m: ['child'], m_lang: 'en' } },
+  refs: { nelson_c: 1281 },
+  misc: { sc: 6, gr: 1, freq: 485 },
+  comp: [],
+  cf: [],
+});
+
 describe('segmentSubtitle', () => {
   it('preserves punctuation and emits selectable dictionary words', async () => {
     const results = new Map([
@@ -48,7 +61,6 @@ describe('segmentSubtitle', () => {
           {
             headword: '知る',
             reading: 'しる',
-            hanViet: 'TRI, TRÍ',
             partsOfSpeech: ['n'],
             senses: [['to know']],
           },
@@ -61,23 +73,8 @@ describe('segmentSubtitle', () => {
           {
             headword: '言葉',
             reading: 'ことば',
-            hanViet: 'NGÔN DIỆP, DIẾP',
             partsOfSpeech: ['n'],
             senses: [['word']],
-          },
-          {
-            headword: '言',
-            hanViet: 'NGÔN',
-            kanji: '言',
-            partsOfSpeech: [],
-            senses: [],
-          },
-          {
-            headword: '葉',
-            hanViet: 'DIỆP, DIẾP',
-            kanji: '葉',
-            partsOfSpeech: [],
-            senses: [],
           },
         ],
       },
@@ -94,15 +91,13 @@ describe('segmentSubtitle', () => {
     expect(segments).toEqual([{ type: 'text', text: 'Hello 123' }]);
   });
 
-  it('appends one standalone entry for every kanji in a compound', async () => {
-    const results = new Map([
-      ['漫画', makeResult('漫画', '漫画', 'まんが', 'manga')],
-      ['画', makeResult('画', '画', 'が', 'picture')],
-    ]);
+  it('returns browser-style kanji data separately from word entries', async () => {
+    const result = makeResult('字', '字', 'じ', 'character');
 
     const segments = await segmentSubtitle({
-      text: '漫画',
-      searchWords: async (input) => results.get(input) ?? null,
+      text: '字',
+      searchWords: async () => result,
+      searchKanji: async () => [makeKanjiResult('字')],
     });
     const word = segments[0];
 
@@ -110,28 +105,44 @@ describe('segmentSubtitle', () => {
     if (word.type !== 'word') {
       throw new Error('Expected a word segment');
     }
-    expect(
-      word.entries.map((entry) => ({
-        headword: entry.headword,
-        kanji: entry.kanji,
-      }))
-    ).toEqual([
-      { headword: '漫画', kanji: undefined },
-      { headword: '漫', kanji: '漫' },
-      { headword: '画', kanji: '画' },
+    expect(word.entries).toEqual([
+      {
+        headword: '字',
+        reading: 'じ',
+        partsOfSpeech: ['n'],
+        senses: [['character']],
+      },
     ]);
-    expect(word.entries[1]).toEqual({
-      headword: '漫',
-      hanViet: 'MẠN, MAN',
-      kanji: '漫',
-      partsOfSpeech: [],
-      senses: [],
+    expect(word.kanjiEntries).toEqual([
+      expect.objectContaining({
+        c: '字',
+        hanViet: 'TỰ',
+        m: ['character', 'letter'],
+        misc: { sc: 6, gr: 1, freq: 485 },
+      }),
+    ]);
+  });
+
+  it('returns kanji data when there is no standalone word entry', async () => {
+    const segments = await segmentSubtitle({
+      text: '字',
+      searchWords: async () => null,
+      searchKanji: async () => [makeKanjiResult('字')],
     });
+
+    expect(segments).toEqual([
+      {
+        type: 'word',
+        text: '字',
+        entries: [],
+        kanjiEntries: [expect.objectContaining({ c: '字', hanViet: 'TỰ' })],
+      },
+    ]);
   });
 });
 
 describe('getLookupText', () => {
-  it('removes positioned kana-only furigana events', () => {
+  it('removes positioned kana-only furigana events', async () => {
     const text = [
       '漫画 重かったでしょ。ごめん。',
       'まんが',
@@ -145,14 +156,71 @@ describe('getLookupText', () => {
       '{\\pos(650,250)}あにき',
     ].join('\n');
 
-    expect(getLookupText({ text, assText })).toBe(
-      '漫画 重かったでしょ。ごめん。\n(佐藤) いいよ。兄貴が→'
-    );
+    expect(
+      await getLookupText({
+        text,
+        assText,
+        searchWords: async (input) => {
+          if (input.startsWith('漫画')) {
+            return makeResult('漫画', '漫画', 'まんが', 'manga');
+          }
+          if (input.startsWith('兄貴')) {
+            return makeResult('兄貴', '兄貴', 'あにき', 'older brother');
+          }
+          return null;
+        },
+      })
+    ).toBe('漫画 重かったでしょ。ごめん。\n(佐藤) いいよ。兄貴が→');
   });
 
-  it('keeps unpositioned kana-only dialogue', () => {
+  it('removes ruby that excludes trailing okurigana', async () => {
+    const text = 'かたおも\n片思いを成就させたという';
+    const assText = [
+      '{\\pos(400,300)}かたおも',
+      '{\\pos(500,360)}片思いを成就させたという',
+    ].join('\n');
+
+    await expect(
+      getLookupText({
+        text,
+        assText,
+        searchWords: async (input) =>
+          input.startsWith('片思い')
+            ? makeResult('片思い', '片思い', 'かたおもい', 'unrequited love')
+            : null,
+      })
+    ).resolves.toBe('片思いを成就させたという');
+  });
+
+  it('keeps positioned kana-only dialogue that is not a kanji reading', async () => {
+    const text = 'ああいうふうに\n相手の気持ちを気にするような→';
+    const assText = [
+      '{\\pos(500,400)}ああいうふうに',
+      '{\\pos(500,460)}相手の気持ちを気にするような→',
+    ].join('\n');
+
+    await expect(
+      getLookupText({
+        text,
+        assText,
+        searchWords: async (input) => {
+          if (input.startsWith('相手')) {
+            return makeResult('相手', '相手', 'あいて', 'companion');
+          }
+          if (input.startsWith('気持ち')) {
+            return makeResult('気持ち', '気持ち', 'きもち', 'feeling');
+          }
+          return null;
+        },
+      })
+    ).resolves.toBe(text);
+  });
+
+  it('keeps unpositioned kana-only dialogue', async () => {
     const text = '兄貴が来た\nありがとう';
 
-    expect(getLookupText({ text, assText: text })).toBe(text);
+    await expect(
+      getLookupText({ text, assText: text, searchWords: async () => null })
+    ).resolves.toBe(text);
   });
 });

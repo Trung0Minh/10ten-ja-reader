@@ -63,6 +63,7 @@
     "test:chrome": "vitest run --project browser --browser chrome",
     "test:firefox": "vitest run --project browser --browser firefox",
     "test:unit": "vitest run --project unit",
+    "update-kanji-snapshot": "tsx scripts/update-kanji-snapshot",
     "update-snapshot": "tsx scripts/update-snapshot",
     "version": "pnpm sync-manifest-version && git add manifest.json.src && tsx scripts/sync-xcode && git add xcode13/\"10ten Japanese Reader\".xcodeproj/project.pbxproj",
     "zip-src": "tsx scripts/zip-src"
@@ -71,6 +72,7 @@
     "@birchill/bugsnag-zero": "1.0.1",
     "@birchill/discriminator": "0.3.1",
     "@birchill/jpdict-idb": "3.4.0",
+    "@birchill/kanji-component-string-utils": "2.0.0",
     "@birchill/normal-jp": "1.8.0",
     "classname-variants": "1.7.1",
     "lru_map": "0.4.1",
