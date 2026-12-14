@@ -1,0 +1,66 @@
+/*
+ * Styles for the desktop popup page, added to the extension's popup styles.
+ *
+ * These are deliberately not in a layer so they win over the popup's styles.
+ */
+
+/* Keep the popup the same size regardless of the size of the window. */
+.container .window {
+  width: 500px;
+  max-width: none;
+}
+
+.window.error {
+  padding: 12px 16px;
+  font:
+    calc(var(--base-font-size) * 1.15) '10ten Inter',
+    sans-serif;
+}
+
+/* The row showing the recognized text above the popup */
+.segments {
+  box-sizing: border-box;
+  width: 500px;
+  margin-bottom: 6px;
+  padding: 6px 10px;
+  border: 1px solid var(--border-color);
+  border-radius: 5px;
+  background: var(--bg-color);
+  box-shadow:
+    0px 0.5px 0.5px rgba(100, 100, 100, 0.15),
+    1px 2px 1px rgba(100, 100, 100, 0.15),
+    2px 4px 8px rgba(100, 100, 100, 0.15);
+  color: var(--text-color);
+  font:
+    calc(var(--base-font-size) * 1.4) / 1.5 '10ten Noto Sans JP',
+    sans-serif;
+  pointer-events: all;
+  overflow-wrap: anywhere;
+}
+
+.segments .segment {
+  display: inline;
+  margin: 0;
+  padding: 1px 0;
+  border: 0;
+  background: none;
+  color: inherit;
+  font: inherit;
+  white-space: pre-wrap;
+}
+
+.segments .segment.word {
+  border-radius: 3px;
+  cursor: pointer;
+  text-decoration: underline dotted;
+  text-underline-offset: 4px;
+}
+
+.segments .segment.word:hover {
+  background: var(--hover-bg);
+}
+
+.segments .segment.word[aria-pressed='true'] {
+  background: var(--selected-bg);
+  color: var(--selected-highlight);
+}

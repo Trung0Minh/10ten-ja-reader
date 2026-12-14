@@ -29,6 +29,30 @@ describe('handleLookupRequest', () => {
     });
   });
 
+  it('passes the requested format to the lookup', async () => {
+    let receivedFormat: string | undefined;
+    const result = await handleLookupRequest(
+      JSON.stringify({ schemaVersion: 1, text: '言葉', format: 'popup' }),
+      async (_text, _assText, format) => {
+        receivedFormat = format;
+        return [];
+      }
+    );
+
+    expect(receivedFormat).toBe('popup');
+    expect(result.exitCode).toBe(0);
+
+    await expect(
+      handleLookupRequest(
+        JSON.stringify({ schemaVersion: 1, text: '言葉', format: 'other' }),
+        async () => []
+      )
+    ).resolves.toMatchObject({
+      exitCode: 1,
+      response: { error: { code: 'INVALID_REQUEST' } },
+    });
+  });
+
   it('rejects malformed and unsupported requests consistently', async () => {
     await expect(
       handleLookupRequest('{', async () => [])

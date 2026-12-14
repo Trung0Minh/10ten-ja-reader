@@ -139,6 +139,47 @@ describe('segmentSubtitle', () => {
       },
     ]);
   });
+
+  it('includes the raw popup data only when asked to', async () => {
+    const result = makeResult('字', '字', 'じ', 'character');
+    const kanji = makeKanjiResult('字');
+    const options = {
+      text: '字',
+      searchWords: async () => result,
+      searchKanji: async () => [kanji],
+    };
+
+    const [plain] = await segmentSubtitle(options);
+    expect(plain).not.toHaveProperty('popup');
+
+    const [withPopup] = await segmentSubtitle({
+      ...options,
+      includePopupData: true,
+    });
+    expect(withPopup).toMatchObject({
+      type: 'word',
+      popup: {
+        words: result,
+        kanji: { type: 'kanji', data: [kanji], matchLen: 1 },
+      },
+    });
+  });
+
+  it('includes popup data with no words for a kanji-only segment', async () => {
+    const kanji = makeKanjiResult('字');
+
+    const segments = await segmentSubtitle({
+      text: '字',
+      searchWords: async () => null,
+      searchKanji: async () => [kanji],
+      includePopupData: true,
+    });
+
+    expect(segments[0]).toMatchObject({
+      type: 'word',
+      popup: { words: null, kanji: { type: 'kanji', data: [kanji] } },
+    });
+  });
 });
 
 describe('getLookupText', () => {

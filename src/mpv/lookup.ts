@@ -3,7 +3,11 @@ import { kanaToHiragana } from '@birchill/normal-jp';
 
 import type { FlatFileWordDatabase } from '../background/flat-file-core';
 import type { FlatFileKanjiDatabase } from '../background/flat-file-kanji';
-import type { WordResult, WordSearchResult } from '../background/search-result';
+import type {
+  KanjiSearchResult,
+  WordResult,
+  WordSearchResult,
+} from '../background/search-result';
 import { wordSearch } from '../background/word-search';
 import { MAX_LOOKUP_LENGTH } from '../common/limits';
 import { getHanVietString } from '../content/popup/Kanji/han-viet';
@@ -29,6 +33,13 @@ export type LookupKanjiEntry = Omit<KanjiResult, 'comp'> & {
   comp: Array<LookupKanjiComponent>;
 };
 
+// The raw data the extension popup renders (see `QueryResult`). Only included
+// for desktop requests that ask for the "popup" format.
+export type LookupPopupData = {
+  words: WordSearchResult | null;
+  kanji: KanjiSearchResult | null;
+};
+
 export type LookupSegment =
   | { type: 'text'; text: string }
   | {
@@ -36,6 +47,7 @@ export type LookupSegment =
       text: string;
       entries: Array<LookupEntry>;
       kanjiEntries?: Array<LookupKanjiEntry>;
+      popup?: LookupPopupData;
     };
 
 type SearchWords = (input: string) => Promise<WordSearchResult | null>;
@@ -84,11 +96,13 @@ export async function lookupSubtitle({
   assText,
   database,
   kanjiDatabase,
+  includePopupData,
 }: {
   text: string;
   assText?: string;
   database: FlatFileWordDatabase;
   kanjiDatabase?: FlatFileKanjiDatabase;
+  includePopupData?: boolean;
 }): Promise<Array<LookupSegment>> {
   const searchCache = new Map<string, Promise<WordSearchResult | null>>();
   const searchWords: SearchWords = (input) => {
@@ -106,6 +120,7 @@ export async function lookupSubtitle({
     searchKanji: kanjiDatabase
       ? (kanji) => kanjiDatabase.getKanji({ kanji, lang: 'en' })
       : undefined,
+    includePopupData,
   });
 }
 
@@ -139,7 +154,7 @@ async function collectDisplayedRubyReadings({
   const rubyReadings = new Set<string>();
 
   for (const text of kanjiTexts) {
-    for (let offset = 0; offset < text.length; ) {
+    for (let offset = 0; offset < text.length;) {
       const codePoint = text.codePointAt(offset);
       if (codePoint === undefined) {
         break;
@@ -221,10 +236,12 @@ export async function segmentSubtitle({
   text,
   searchWords,
   searchKanji,
+  includePopupData,
 }: {
   text: string;
   searchWords: SearchWords;
   searchKanji?: SearchKanji;
+  includePopupData?: boolean;
 }): Promise<Array<LookupSegment>> {
   const segments: Array<LookupSegment> = [];
   let offset = 0;
@@ -240,9 +257,8 @@ export async function segmentSubtitle({
     if (!result?.data.length || result.matchLen < 1) {
       const character = String.fromCodePoint(text.codePointAt(japaneseOffset)!);
       if (searchKanji && /\p{Script=Han}/u.test(character)) {
-        const kanjiEntries = (await searchKanji([character])).map(
-          toLookupKanjiEntry
-        );
+        const kanjiResults = await searchKanji([character]);
+        const kanjiEntries = kanjiResults.map(toLookupKanjiEntry);
         if (kanjiEntries.length) {
           if (japaneseOffset > textStart) {
             appendText(segments, text.slice(textStart, japaneseOffset));
@@ -252,6 +268,14 @@ export async function segmentSubtitle({
             text: character,
             entries: [],
             kanjiEntries,
+            ...(includePopupData
+              ? {
+                  popup: {
+                    words: null,
+                    kanji: toKanjiSearchResult(kanjiResults, character.length),
+                  },
+                }
+              : undefined),
           });
           offset = japaneseOffset + character.length;
           textStart = offset;
@@ -268,14 +292,23 @@ export async function segmentSubtitle({
 
     const wordEnd = japaneseOffset + result.matchLen;
     const surface = text.slice(japaneseOffset, wordEnd);
-    const kanjiEntries = searchKanji
-      ? await buildLookupKanjiEntries({ surface, searchKanji })
+    const kanjiResults = searchKanji
+      ? await searchSurfaceKanji({ surface, searchKanji })
       : undefined;
+    const kanjiEntries = kanjiResults?.map(toLookupKanjiEntry);
     segments.push({
       type: 'word',
       text: surface,
       entries: buildLookupEntries(result),
       ...(kanjiEntries ? { kanjiEntries } : undefined),
+      ...(includePopupData
+        ? {
+            popup: {
+              words: result,
+              kanji: toKanjiSearchResult(kanjiResults ?? [], surface.length),
+            },
+          }
+        : undefined),
     });
     offset = wordEnd;
     textStart = wordEnd;
@@ -297,19 +330,26 @@ function buildLookupEntries(result: WordSearchResult): Array<LookupEntry> {
   );
 }
 
-async function buildLookupKanjiEntries({
+async function searchSurfaceKanji({
   surface,
   searchKanji,
 }: {
   surface: string;
   searchKanji: SearchKanji;
-}): Promise<Array<LookupKanjiEntry>> {
+}): Promise<Array<KanjiResult>> {
   const kanjiCharacters = [
     ...new Set(
       Array.from(surface).filter((char) => /\p{Script=Han}/u.test(char))
     ),
   ];
-  return (await searchKanji(kanjiCharacters)).map(toLookupKanjiEntry);
+  return searchKanji(kanjiCharacters);
+}
+
+function toKanjiSearchResult(
+  data: Array<KanjiResult>,
+  matchLen: number
+): KanjiSearchResult | null {
+  return data.length ? { type: 'kanji', data, matchLen } : null;
 }
 
 function appendText(segments: Array<LookupSegment>, text: string): void {

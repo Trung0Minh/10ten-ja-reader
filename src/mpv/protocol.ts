@@ -19,7 +19,11 @@ export type LookupResponse = LookupSuccess | LookupError;
 
 export async function handleLookupRequest(
   input: string,
-  lookup: (text: string, assText?: string) => Promise<Array<LookupSegment>>
+  lookup: (
+    text: string,
+    assText?: string,
+    format?: 'popup'
+  ) => Promise<Array<LookupSegment>>
 ): Promise<{ exitCode: 0 | 1; response: LookupResponse }> {
   let request: unknown;
   try {
@@ -56,8 +60,16 @@ export async function handleLookupRequest(
     );
   }
 
+  if (request.format !== undefined && request.format !== 'popup') {
+    return failure('INVALID_REQUEST', 'Format must be "popup" if specified.');
+  }
+
   try {
-    const segments = await lookup(request.text, request.assText);
+    const segments = await lookup(
+      request.text,
+      request.assText,
+      request.format
+    );
     return {
       exitCode: 0,
       response: {

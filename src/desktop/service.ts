@@ -77,8 +77,13 @@ export async function startDesktopLookupService(
       }
 
       handled = true;
-      void handleLookupRequest(request, (text) =>
-        lookupSubtitle({ text, database, kanjiDatabase })
+      void handleLookupRequest(request, (text, _assText, format) =>
+        lookupSubtitle({
+          text,
+          database,
+          kanjiDatabase,
+          includePopupData: format === 'popup',
+        })
       ).then(({ response }) => socket.end(`${JSON.stringify(response)}\n`));
     });
   });

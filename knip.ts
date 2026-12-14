@@ -15,6 +15,8 @@ const config: KnipConfig = {
   ignore: [
     // Ignore conditionally-compiled i18n polyfill
     'src/common/i18n.polyfill.tsx',
+    // Only reached via an alias in rspack.config.desktop.js
+    'src/desktop/popup/browser-shim.ts',
   ],
   ignoreFiles: [
     'css/selection.css',

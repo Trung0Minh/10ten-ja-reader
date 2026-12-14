@@ -36,7 +36,7 @@
     "build-for-amo": "rspack",
     "changeset": "changeset",
     "changeset-version": "changeset version && pnpm postprocess-changeset-changelog && pnpm sync-release-version",
-    "check:desktop": "tsc -p tsconfig.desktop.json",
+    "check:desktop": "tsc -p tsconfig.desktop.json && tsc -p tsconfig.desktop-popup.json",
     "check:mpv": "tsc -p tsconfig.mpv.json",
     "check-keys": "tsx scripts/check-keys",
     "cosmos": "node --import=./cosmos-import.js node_modules/react-cosmos/bin/cosmos.js",

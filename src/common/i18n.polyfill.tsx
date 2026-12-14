@@ -99,7 +99,7 @@ export function useLocale(): i18nContextType {
 const warnedMissingKeys = new Set<string>();
 
 // Based on https://searchfox.org/mozilla-central/rev/37d9d6f0a77147292a87ab2d7f5906a62644f455/toolkit/components/extensions/ExtensionCommon.sys.mjs#2017
-function localizeMessage(
+export function localizeMessage(
   message: string,
   messages: LocaleData,
   substitutions: string | Array<string> = []
@@ -168,7 +168,7 @@ type LocaleData = Map<string, string>;
 // messages into a Map of message key -> localized string pairs.
 //
 // From: https://searchfox.org/mozilla-central/rev/37d9d6f0a77147292a87ab2d7f5906a62644f455/toolkit/components/extensions/ExtensionCommon.sys.mjs#2114
-function parseLocale(messages: unknown): LocaleData {
+export function parseLocale(messages: unknown): LocaleData {
   const result = new Map();
 
   // Chrome does not document the semantics of its localization
