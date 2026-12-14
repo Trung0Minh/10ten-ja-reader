@@ -45,6 +45,17 @@ if (!(await readOptional(optionsPath))) {
 console.log(`Installed mpv loader: ${loaderPath}`);
 console.log(`Configuration: ${optionsPath}`);
 
+const clipLoader = path.join(scriptsDirectory, '10ten-clip-loader.lua');
+const existingClipLoader = await readOptional(clipLoader);
+if (existingClipLoader && !existingClipLoader.startsWith(marker)) {
+  throw new Error(`Refusing to replace unmanaged file: ${clipLoader}`);
+}
+await writeFile(
+  clipLoader,
+  `${marker}\ndofile(${JSON.stringify(path.join(repositoryRoot, 'mpv', '10ten-clip.lua'))})\n`
+);
+console.log(`Installed clip script: ${clipLoader}`);
+
 async function readOptional(filename) {
   try {
     return await readFile(filename, 'utf8');
