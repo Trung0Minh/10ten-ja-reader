@@ -43,6 +43,7 @@
     "cosmos-export": "node --import=./cosmos-import.js node_modules/react-cosmos/bin/cosmos-export.js",
     "postinstall": "if-env RELEASE_BUILD=1 || husky",
     "install:desktop": "npm run build:desktop && node scripts/install-desktop-lookup.js",
+    "install:desktop-ocr": "node scripts/install-desktop-ocr.js",
     "install:mpv": "npm run build:mpv && node scripts/install-mpv.js",
     "lint": "web-ext lint && oxlint src/",
     "package": "rspack --env package",

@@ -17,11 +17,19 @@ from gi.repository import Gdk, GLib, Gtk  # noqa: E402
 
 SCHEMA_VERSION = 1
 SOCKET_NAME = "10ten-desktop-lookup.sock"
+OCR_SOCKET_NAME = "10ten-ocr.sock"
 
 
 def runtime_path(name):
     runtime_dir = os.environ.get("XDG_RUNTIME_DIR", f"/run/user/{os.getuid()}")
     return os.path.join(runtime_dir, name)
+
+
+def is_wayland():
+    return (
+        os.environ.get("XDG_SESSION_TYPE") == "wayland"
+        or "WAYLAND_DISPLAY" in os.environ
+    )
 
 
 def read_primary_selection():
@@ -63,6 +71,68 @@ def query_service(text):
             time.sleep(0.1)
 
     raise RuntimeError(f"Desktop lookup service is unavailable: {last_error}")
+
+
+def capture_region():
+    path = runtime_path(f"10ten-ocr-{os.getpid()}.png")
+    try:
+        result = subprocess.run(
+            ["spectacle", "-b", "-n", "-r", "-o", path],
+            check=False,
+            stdout=subprocess.DEVNULL,
+            stderr=subprocess.DEVNULL,
+        )
+    except FileNotFoundError:
+        raise RuntimeError("Spectacle is not installed.")
+    if result.returncode != 0 or not os.path.exists(path) or not os.path.getsize(path):
+        remove_file(path)
+        return None
+    return path
+
+
+def remove_file(path):
+    try:
+        os.unlink(path)
+    except FileNotFoundError:
+        pass
+
+
+def query_ocr_service(path):
+    request = json.dumps(
+        {"schemaVersion": SCHEMA_VERSION, "image": path}, ensure_ascii=False
+    ).encode("utf-8") + b"\n"
+
+    last_error = None
+    deadline = time.monotonic() + 60
+    attempt = 0
+    while time.monotonic() < deadline:
+        try:
+            with socket.socket(socket.AF_UNIX, socket.SOCK_STREAM) as client:
+                client.settimeout(30)
+                client.connect(runtime_path(OCR_SOCKET_NAME))
+                client.sendall(request)
+                response = bytearray()
+                while b"\n" not in response:
+                    chunk = client.recv(65536)
+                    if not chunk:
+                        break
+                    response.extend(chunk)
+                    if len(response) > 2 * 1024 * 1024:
+                        raise RuntimeError("OCR response is too large.")
+                return json.loads(response.split(b"\n", 1)[0].decode("utf-8"))
+        except (ConnectionError, FileNotFoundError, socket.timeout) as error:
+            last_error = error
+            if attempt == 0:
+                subprocess.run(
+                    ["systemctl", "--user", "start", "10ten-ocr.service"],
+                    check=False,
+                    stdout=subprocess.DEVNULL,
+                    stderr=subprocess.DEVNULL,
+                )
+            attempt += 1
+            time.sleep(0.5)
+
+    raise RuntimeError(f"OCR service is unavailable: {last_error}")
 
 
 class LookupWindow(Gtk.Window):
@@ -138,7 +208,8 @@ class LookupWindow(Gtk.Window):
             self.render_empty("No Japanese dictionary entries found.")
 
         self.show_all()
-        GLib.idle_add(self.position_near_pointer)
+        if not is_wayland():
+            GLib.idle_add(self.position_near_pointer)
 
     def install_styles(self):
         css = b"""
@@ -455,6 +526,30 @@ def show_error(message):
     Gtk.main()
 
 
+def ocr_text():
+    try:
+        image = capture_region()
+        if image is None:
+            return None
+        try:
+            response = query_ocr_service(image)
+        finally:
+            remove_file(image)
+    except (RuntimeError, ValueError, json.JSONDecodeError) as error:
+        show_error(str(error))
+        sys.exit(1)
+
+    if not response.get("ok"):
+        show_error(response.get("error", {}).get("message", "OCR failed."))
+        sys.exit(1)
+
+    text = "".join(response.get("text", "").split())[:2000]
+    if not text:
+        show_error("No Japanese text recognized.")
+        sys.exit(1)
+    return text
+
+
 def main():
     lock_file = open(runtime_path("10ten-desktop-lookup-popup.lock"), "w")
     try:
@@ -462,10 +557,15 @@ def main():
     except BlockingIOError:
         return 0
 
-    text = read_primary_selection()
-    if not text:
-        show_error("Select Japanese text before opening the dictionary.")
-        return 1
+    if "--ocr" in sys.argv[1:]:
+        text = ocr_text()
+        if text is None:
+            return 0
+    else:
+        text = read_primary_selection()
+        if not text:
+            show_error("Select Japanese text before opening the dictionary.")
+            return 1
 
     try:
         response = query_service(text)
