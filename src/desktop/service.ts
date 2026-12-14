@@ -25,6 +25,23 @@ export function takeRequestLine(buffer: string): string | null {
   return newline === -1 ? null : buffer.slice(0, newline).trim();
 }
 
+export function createLookup({
+  database,
+  kanjiDatabase,
+}: {
+  database: FlatFileWordDatabase;
+  kanjiDatabase: FlatFileKanjiDatabase;
+}) {
+  return (text: string, assText?: string, format?: 'popup') =>
+    lookupSubtitle({
+      text,
+      assText,
+      database,
+      kanjiDatabase,
+      includePopupData: format === 'popup',
+    });
+}
+
 export async function startDesktopLookupService(
   options: ServiceOptions
 ): Promise<void> {
@@ -77,13 +94,9 @@ export async function startDesktopLookupService(
       }
 
       handled = true;
-      void handleLookupRequest(request, (text, _assText, format) =>
-        lookupSubtitle({
-          text,
-          database,
-          kanjiDatabase,
-          includePopupData: format === 'popup',
-        })
+      void handleLookupRequest(
+        request,
+        createLookup({ database, kanjiDatabase })
       ).then(({ response }) => socket.end(`${JSON.stringify(response)}\n`));
     });
   });

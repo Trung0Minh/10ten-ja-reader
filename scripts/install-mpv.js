@@ -1,4 +1,4 @@
-import { mkdir, readFile, writeFile } from 'node:fs/promises';
+import { copyFile, mkdir, readFile, writeFile } from 'node:fs/promises';
 import os from 'node:os';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -31,19 +31,26 @@ await writeFile(
 );
 
 if (!(await readOptional(optionsPath))) {
-  let defaultOptions = await readFile(
+  await copyFile(
     path.join(repositoryRoot, 'mpv', '10ten-mpv.conf'),
-    'utf8'
+    optionsPath
   );
-  defaultOptions = defaultOptions.replace(
-    /^node_path=.*$/m,
-    `node_path=${process.execPath}`
-  );
-  await writeFile(optionsPath, defaultOptions);
 }
 
 console.log(`Installed mpv loader: ${loaderPath}`);
 console.log(`Configuration: ${optionsPath}`);
+
+const servicePath = path.join(
+  configRoot,
+  'systemd',
+  'user',
+  '10ten-desktop-lookup.service'
+);
+if (!(await readOptional(servicePath))) {
+  console.log(
+    'The lookup popup needs the desktop lookup service. Run `npm run install:desktop` to install it.'
+  );
+}
 
 const clipLoader = path.join(scriptsDirectory, '10ten-clip-loader.lua');
 const existingClipLoader = await readOptional(clipLoader);

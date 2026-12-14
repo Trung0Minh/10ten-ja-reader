@@ -1,6 +1,14 @@
-import { describe, expect, it } from 'vitest';
+import { describe, expect, it, vi } from 'vitest';
 
-import { parseServiceArgs, takeRequestLine } from './service';
+import type { FlatFileWordDatabase } from '../background/flat-file-core';
+import type { FlatFileKanjiDatabase } from '../background/flat-file-kanji';
+import { lookupSubtitle } from '../mpv/lookup';
+
+import { createLookup, parseServiceArgs, takeRequestLine } from './service';
+
+vi.mock('../mpv/lookup', () => ({
+  lookupSubtitle: vi.fn<typeof lookupSubtitle>(async () => []),
+}));
 
 describe('parseServiceArgs', () => {
   it('requires explicit dictionary and socket paths', () => {
@@ -28,5 +36,26 @@ describe('takeRequestLine', () => {
     expect(
       takeRequestLine('{"schemaVersion":1,"text":"漫画"}\nignored')
     ).toEqual('{"schemaVersion":1,"text":"漫画"}');
+  });
+});
+
+describe('createLookup', () => {
+  it('passes the ASS text and popup format through to the lookup', async () => {
+    const database = {} as FlatFileWordDatabase;
+    const kanjiDatabase = {} as FlatFileKanjiDatabase;
+
+    await createLookup({ database, kanjiDatabase })(
+      '漫画',
+      '{\\fs10}ruby',
+      'popup'
+    );
+
+    expect(lookupSubtitle).toHaveBeenCalledWith({
+      text: '漫画',
+      assText: '{\\fs10}ruby',
+      database,
+      kanjiDatabase,
+      includePopupData: true,
+    });
   });
 });

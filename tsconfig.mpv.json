@@ -1,9 +1,0 @@
-{
-  "extends": "./tsconfig.json",
-  "compilerOptions": {
-    "lib": ["es2022", "dom"],
-    "noEmit": true,
-    "skipLibCheck": true
-  },
-  "include": ["./src/mpv/lookup.ts", "./src/mpv/protocol.ts"]
-}

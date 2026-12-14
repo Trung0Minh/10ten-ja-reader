@@ -1,5 +1,6 @@
 #!/usr/bin/python3
 
+import argparse
 import fcntl
 import json
 import os
@@ -20,6 +21,7 @@ from gi.repository import Gdk, GLib, Gtk, WebKit2  # noqa: E402
 SCHEMA_VERSION = 1
 SOCKET_NAME = "10ten-desktop-lookup.sock"
 OCR_SOCKET_NAME = "10ten-ocr.sock"
+MAX_ASS_TEXT_LENGTH = 10000
 POPUP_PAGE = os.path.join(
     os.path.dirname(os.path.dirname(os.path.realpath(__file__))),
     "dist-desktop",
@@ -46,11 +48,16 @@ def read_primary_selection():
     return text.strip()[:2000] if text else ""
 
 
-def query_service(text):
-    request = json.dumps(
-        {"schemaVersion": SCHEMA_VERSION, "text": text, "format": "popup"},
-        ensure_ascii=False,
-    ).encode("utf-8") + b"\n"
+def build_request(text, ass_text=None):
+    request = {"schemaVersion": SCHEMA_VERSION, "text": text, "format": "popup"}
+    # The service rejects ASS text longer than this, so leave it out instead.
+    if ass_text and len(ass_text) <= MAX_ASS_TEXT_LENGTH:
+        request["assText"] = ass_text
+    return json.dumps(request, ensure_ascii=False).encode("utf-8") + b"\n"
+
+
+def query_service(text, ass_text=None):
+    request = build_request(text, ass_text)
 
     last_error = None
     for attempt in range(12):
@@ -325,7 +332,7 @@ def ocr_text():
     return text
 
 
-def find_payload(ocr, selection):
+def find_payload(ocr, selection, ass_text=None):
     """Runs the lookup (in a worker thread).
 
     Returns the payload for the popup page and the exit code, or (None, 0) if
@@ -341,7 +348,7 @@ def find_payload(ocr, selection):
             if not text:
                 raise RuntimeError("Select Japanese text before opening the dictionary.")
 
-        response = query_service(text)
+        response = query_service(text, ass_text)
         if not response.get("ok"):
             raise RuntimeError(response.get("error", {}).get("message", "Lookup failed."))
     except (RuntimeError, ValueError, json.JSONDecodeError) as error:
@@ -354,14 +361,23 @@ def find_payload(ocr, selection):
     return {"segments": segments}, 0
 
 
+def parse_args(argv):
+    parser = argparse.ArgumentParser(description="10ten desktop lookup popup")
+    parser.add_argument("--ocr", action="store_true", help="look up text from a screen region")
+    parser.add_argument("--text", help="look up this text instead of the primary selection")
+    parser.add_argument("--ass-text", help="the ASS source of --text, used to drop furigana lines")
+    return parser.parse_args(argv)
+
+
 def main():
+    args = parse_args(sys.argv[1:])
     lock_file = open(runtime_path("10ten-desktop-lookup-popup.lock"), "w")
     try:
         fcntl.flock(lock_file, fcntl.LOCK_EX | fcntl.LOCK_NB)
     except BlockingIOError:
         return 0
 
-    ocr = "--ocr" in sys.argv[1:]
+    ocr = args.ocr
     if ocr:
         # Loading the OCR model takes a while so get it going while the user
         # is still selecting the region.
@@ -377,10 +393,15 @@ def main():
 
     # Start loading the popup page while we do the lookup.
     window = LookupWindow()
-    selection = "" if ocr else read_primary_selection()
+    if ocr:
+        selection = ""
+    elif args.text is not None:
+        selection = args.text.strip()[:2000]
+    else:
+        selection = read_primary_selection()
 
     def run_lookup():
-        payload, exit_code = find_payload(ocr, selection)
+        payload, exit_code = find_payload(ocr, selection, args.ass_text)
         GLib.idle_add(window.finish, payload, exit_code)
 
     threading.Thread(target=run_lookup, daemon=True).start()
