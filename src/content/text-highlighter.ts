@@ -61,7 +61,7 @@ export class TextHighlighter {
     textRange: TextRange;
     style?: HighlightStyle;
   }) {
-    console.assert(textRange.length, 'Should have a non-empty range');
+    console.assert(textRange.length > 0, 'Should have a non-empty range');
     const selectedWindow = textRange[0].node.ownerDocument!.defaultView!;
 
     // Check that the window isn't closed

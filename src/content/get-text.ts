@@ -109,7 +109,7 @@ export function getTextAtPoint({
     if (scanResult) {
       const startElement = getParentOrShadowHost(position.offsetNode);
       console.assert(
-        startElement,
+        !!startElement,
         'Nodes in our position should have a parent element or shadow host'
       );
       if (!startElement) {
