@@ -64,3 +64,15 @@
   background: var(--selected-bg);
   color: var(--selected-highlight);
 }
+
+/* WebKitGTK shows classic scrollbars unless we style them. */
+.content::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+  background: var(--scrollbar-bg);
+}
+
+.content::-webkit-scrollbar-thumb {
+  border-radius: 4px;
+  background: var(--scrollbar-fg);
+}

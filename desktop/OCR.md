@@ -30,5 +30,5 @@ Press the shortcut, drag over the text, and the popup appears. Esc in the
 region selector cancels silently.
 
 The first lookup takes several seconds while the OCR service starts and loads
-the model. The service is started on demand and exits after 30 minutes without
+the model. The service is started on demand and exits after 2 hours without
 requests to free about 1 GB of RAM.

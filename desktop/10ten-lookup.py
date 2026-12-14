@@ -6,6 +6,7 @@ import os
 import socket
 import subprocess
 import sys
+import threading
 import time
 
 import gi
@@ -149,17 +150,24 @@ class LookupWindow(Gtk.Window):
     The page (built by `npm run build:desktop`) gets the lookup service's
     response through `window.tentenInit()` and posts back JSON messages with
     its content size (`resize`) and when it wants to be closed (`close`).
+
+    The window is created, and the page starts loading, before the lookup has
+    finished. Once the page has loaded and `finish()` has been given the
+    result, the result is passed to the page, and the window is shown when the
+    page reports its size.
     """
 
-    def __init__(self, payload):
+    def __init__(self):
         super().__init__(title="10ten Japanese lookup")
-        self.payload = payload
+        self.payload = None
+        self.page_loaded = False
+        self.payload_sent = False
+        self.exit_code = 0
         self.shown = False
         self.size = (520, 200)
         self.workarea = get_workarea()
 
         self.set_default_size(520, 200)
-        self.set_decorated(False)
         self.set_focus_on_map(True)
         self.set_keep_above(True)
         self.set_skip_taskbar_hint(True)
@@ -178,14 +186,36 @@ class LookupWindow(Gtk.Window):
         self.webview.connect("load-changed", self.on_load_changed)
         self.webview.connect("context-menu", lambda *_args: True)
         self.add(self.webview)
-        self.webview.load_uri(GLib.filename_to_uri(POPUP_PAGE, None))
+        if os.path.exists(POPUP_PAGE):
+            self.webview.load_uri(GLib.filename_to_uri(POPUP_PAGE, None))
 
-        # Normally we show the window once the page has told us its size.
-        GLib.timeout_add(3000, self.present_window)
+    def finish(self, payload, exit_code):
+        """Called (on the main thread) when the lookup is done.
+
+        A payload of None means the lookup was cancelled.
+        """
+        self.exit_code = exit_code
+        if payload is None:
+            self.destroy()
+        elif not os.path.exists(POPUP_PAGE):
+            show_page_missing(payload.get("error"))
+            self.destroy()
+        else:
+            self.payload = payload
+            self.send_payload()
+        return False
 
     def on_load_changed(self, _webview, event):
-        if event != WebKit2.LoadEvent.FINISHED:
+        if event == WebKit2.LoadEvent.FINISHED:
+            self.page_loaded = True
+            self.send_payload()
+
+    def send_payload(self):
+        if not self.page_loaded or self.payload is None or self.payload_sent:
             return
+        self.payload_sent = True
+        # Normally we show the window once the page has told us its size.
+        GLib.timeout_add(3000, self.present_window)
         payload = {**self.payload, "maxHeight": int(self.workarea.height * 0.8)}
         script = f"window.tentenInit({json.dumps(payload)})"
         if hasattr(self.webview, "evaluate_javascript"):
@@ -264,52 +294,64 @@ def get_workarea():
     return monitor.get_workarea()
 
 
-def show_window(payload):
-    if not os.path.exists(POPUP_PAGE):
-        detail = payload.get("error")
-        dialog = Gtk.MessageDialog(
-            message_type=Gtk.MessageType.ERROR,
-            buttons=Gtk.ButtonsType.CLOSE,
-            text="10ten popup page not found",
-        )
-        dialog.format_secondary_text(
-            (f"{detail}\n\n" if detail else "")
-            + "Run `npm run build:desktop` in the 10ten-ja-reader repository."
-        )
-        dialog.run()
-        return
-
-    window = LookupWindow(payload)
-    Gtk.main()
-    del window
-
-
-def show_error(message):
-    show_window({"error": message})
+def show_page_missing(detail):
+    dialog = Gtk.MessageDialog(
+        message_type=Gtk.MessageType.ERROR,
+        buttons=Gtk.ButtonsType.CLOSE,
+        text="10ten popup page not found",
+    )
+    dialog.format_secondary_text(
+        (f"{detail}\n\n" if detail else "")
+        + "Run `npm run build:desktop` in the 10ten-ja-reader repository."
+    )
+    dialog.run()
 
 
 def ocr_text():
+    image = capture_region()
+    if image is None:
+        return None
     try:
-        image = capture_region()
-        if image is None:
-            return None
-        try:
-            response = query_ocr_service(image)
-        finally:
-            remove_file(image)
-    except (RuntimeError, ValueError, json.JSONDecodeError) as error:
-        show_error(str(error))
-        sys.exit(1)
+        response = query_ocr_service(image)
+    finally:
+        remove_file(image)
 
     if not response.get("ok"):
-        show_error(response.get("error", {}).get("message", "OCR failed."))
-        sys.exit(1)
+        raise RuntimeError(response.get("error", {}).get("message", "OCR failed."))
 
     text = "".join(response.get("text", "").split())[:2000]
     if not text:
-        show_error("No Japanese text recognized.")
-        sys.exit(1)
+        raise RuntimeError("No Japanese text recognized.")
     return text
+
+
+def find_payload(ocr, selection):
+    """Runs the lookup (in a worker thread).
+
+    Returns the payload for the popup page and the exit code, or (None, 0) if
+    the user cancelled.
+    """
+    try:
+        if ocr:
+            text = ocr_text()
+            if text is None:
+                return None, 0
+        else:
+            text = selection
+            if not text:
+                raise RuntimeError("Select Japanese text before opening the dictionary.")
+
+        response = query_service(text)
+        if not response.get("ok"):
+            raise RuntimeError(response.get("error", {}).get("message", "Lookup failed."))
+    except (RuntimeError, ValueError, json.JSONDecodeError) as error:
+        return {"error": str(error)}, 1
+
+    segments = [
+        {key: segment[key] for key in ("type", "text", "popup") if key in segment}
+        for segment in response.get("segments", [])
+    ]
+    return {"segments": segments}, 0
 
 
 def main():
@@ -319,32 +361,31 @@ def main():
     except BlockingIOError:
         return 0
 
-    if "--ocr" in sys.argv[1:]:
-        text = ocr_text()
-        if text is None:
-            return 0
-    else:
-        text = read_primary_selection()
-        if not text:
-            show_error("Select Japanese text before opening the dictionary.")
-            return 1
+    ocr = "--ocr" in sys.argv[1:]
+    if ocr:
+        # Loading the OCR model takes a while so get it going while the user
+        # is still selecting the region.
+        try:
+            subprocess.run(
+                ["systemctl", "--user", "--no-block", "start", "10ten-ocr.service"],
+                check=False,
+                stdout=subprocess.DEVNULL,
+                stderr=subprocess.DEVNULL,
+            )
+        except OSError:
+            pass
 
-    try:
-        response = query_service(text)
-    except (RuntimeError, ValueError, json.JSONDecodeError) as error:
-        show_error(str(error))
-        return 1
+    # Start loading the popup page while we do the lookup.
+    window = LookupWindow()
+    selection = "" if ocr else read_primary_selection()
 
-    if not response.get("ok"):
-        show_error(response.get("error", {}).get("message", "Lookup failed."))
-        return 1
+    def run_lookup():
+        payload, exit_code = find_payload(ocr, selection)
+        GLib.idle_add(window.finish, payload, exit_code)
 
-    segments = [
-        {key: segment[key] for key in ("type", "text", "popup") if key in segment}
-        for segment in response.get("segments", [])
-    ]
-    show_window({"segments": segments})
-    return 0
+    threading.Thread(target=run_lookup, daemon=True).start()
+    Gtk.main()
+    return window.exit_code
 
 
 if __name__ == "__main__":

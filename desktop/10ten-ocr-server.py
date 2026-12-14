@@ -53,7 +53,7 @@ class OcrHandler(socketserver.StreamRequestHandler):
 def main():
     parser = argparse.ArgumentParser(description="10ten manga-ocr service")
     parser.add_argument("--socket", required=True)
-    parser.add_argument("--idle-timeout", type=float, default=1800)
+    parser.add_argument("--idle-timeout", type=float, default=7200)
     args = parser.parse_args()
 
     from manga_ocr import MangaOcr

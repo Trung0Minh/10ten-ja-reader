@@ -69,12 +69,10 @@ const noBox = { top: 0, right: 0, bottom: 0, left: 0 };
 const popupOptions = {
   accentDisplay: 'binary',
   bunproDisplay: false,
-  closeShortcuts: ['Esc'],
   copyNextKey: '',
   copyState: { kind: 'inactive' },
   dictLang: 'en',
   displayMode: 'hover',
-  expandShortcuts: ['Enter'],
   fontFace: 'bundled',
   fontSize: 'normal',
   fxData: undefined,
@@ -107,7 +105,7 @@ let segments: Array<PopupSegment> = [];
 let words: Array<PopupWord> = [];
 let wordIndex = 0;
 let dict: MajorDataSeries = 'words';
-let isExpanded = false;
+let isExpanded = true;
 let maxHeight = 600;
 let resizeObserver: ResizeObserver | undefined;
 let lastPostedSize = '';
@@ -145,7 +143,7 @@ window.tentenInit = (payload) => {
   );
   words = segments.flatMap((segment) => (segment.word ? [segment.word] : []));
   wordIndex = 0;
-  isExpanded = false;
+  isExpanded = true;
   dict = getAvailableDict(words[0], 'words');
   render(words.length ? undefined : 'No Japanese dictionary entries found.');
 };
@@ -163,13 +161,6 @@ document.addEventListener('keydown', (event) => {
           (wordIndex + (event.key === 'ArrowLeft' ? -1 : 1) + words.length) %
             words.length
         );
-      }
-      break;
-
-    case 'Enter':
-      if (words.length && !isExpanded) {
-        isExpanded = true;
-        render();
       }
       break;
 
@@ -239,11 +230,6 @@ function render(error?: string) {
       container: host,
       dictToShow: dict,
       isExpanded,
-      onClosePopup: () => post({ type: 'close' }),
-      onExpandPopup: () => {
-        isExpanded = true;
-        render();
-      },
       onSwitchDictionary: switchDictionary,
     });
   }
@@ -255,9 +241,8 @@ function render(error?: string) {
   const windowElem = shadowRoot.querySelector('.window');
   if (windowElem) {
     // Match the area around the popup (i.e. for the drop shadow) to the theme.
-    document.body.style.background = getComputedStyle(windowElem)
-      .getPropertyValue('--bg-color')
-      .trim();
+    document.documentElement.style.background = document.body.style.background =
+      getComputedStyle(windowElem).getPropertyValue('--bg-color').trim();
   }
 
   if (segmentsElem) {
@@ -315,7 +300,7 @@ function renderError(message: string, themeClass: string) {
 
 function selectWord(index: number) {
   wordIndex = index;
-  isExpanded = false;
+  isExpanded = true;
   render();
 }
 
