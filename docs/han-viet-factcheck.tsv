@@ -1,0 +1,953 @@
+kanji	old	new	category	reason	source	confidence
+三	TAM, TÁM	TAM	removed-non-japanese-sense	TÁM = 'do three times' (Chinese verb sense)	Unihan kVietnamese + judgement	high
+九	CỬU, CƯU	CỬU	removed-non-japanese-sense	CƯU = 'gather' (=鳩), not used in Japanese	Unihan kVietnamese + judgement	high
+日	NHẬT, NHỰT	NHẬT	removed-non-japanese-sense	NHỰT is Southern variant of NHẬT	Unihan kVietnamese + judgement	high
+吾	NGÔ, NGỘ	NGÔ	removed-non-japanese-sense	NGỘ only in Chinese reduplication	KANJIDIC2 vietnam + judgement	high
+冒	MẠO, MẶC	MẠO	removed-non-japanese-sense	MẶC only in name 冒頓	Unihan kVietnamese + judgement	high
+呂	LỮ, LÃ	LỮ	removed-non-japanese-sense	LÃ is surname variant	KANJIDIC2 vietnam + judgement	high
+亘	TUYÊN, HOÀN	CẮNG	shinjitai-fix	Japanese 亘 = 亙 'span'; TUYÊN/HOÀN are Chinese 亘 senses	hvdic https://hvdic.thivien.net/whv/亘 (cắng listed); map has 亙 CẮNG	medium
+百	BÁCH, BÁ, MẠCH	BÁCH	removed-non-japanese-sense	BÁ/MẠCH Chinese-only (=伯/陌)	Unihan kVietnamese + judgement	high
+上	THƯỢNG, THƯỚNG	THƯỢNG	removed-non-japanese-sense	THƯỚNG verb tone variant	Unihan kVietnamese + judgement	high
+下	HẠ, HÁ	HẠ	removed-non-japanese-sense	HÁ verb tone variant	Unihan kVietnamese + judgement	high
+只	CHÍCH, CHỈ	CHỈ	removed-non-japanese-sense	CHÍCH = simplified 隻 (Chinese only)	Unihan kVietnamese + judgement	high
+員	VIÊN, VÂN	VIÊN	removed-non-japanese-sense	VÂN only in Chinese names	Unihan kVietnamese + judgement	high
+見	KIẾN, HIỆN	KIẾN	removed-non-japanese-sense	HIỆN = 現 sense, not Japanese	Unihan kVietnamese + judgement	high
+万	VẠN, MẶC	VẠN	removed-non-japanese-sense	MẶC only in surname 万俟	Unihan kVietnamese + judgement	high
+句	CÚ, CÂU, CẤU	CÚ	removed-non-japanese-sense	CÂU/CẤU = 勾 senses	KANJIDIC2 vietnam + judgement	high
+旬	TUẦN, QUÂN	TUẦN	removed-non-japanese-sense	QUÂN Chinese-only	KANJIDIC2 vietnam + judgement	high
+勺	CHƯỚC, THƯỢC	CHƯỚC	removed-non-japanese-sense	THƯỢC = 芍 sense	Unihan kVietnamese + judgement	high
+的	ĐÍCH, ĐỂ	ĐÍCH	removed-non-japanese-sense	ĐỂ is vernacular variant	Unihan kVietnamese + judgement	high
+首	THỦ, THÚ	THỦ	removed-non-japanese-sense	THÚ = 'confess' (Chinese)	Unihan kVietnamese + judgement	high
+左	TẢ, TÁ	TẢ	removed-non-japanese-sense	TÁ = 佐 sense	Unihan kVietnamese + judgement	high
+有	HỮU, DỰU	HỮU	removed-non-japanese-sense	DỰU = 又 sense	Unihan kVietnamese + judgement	high
+切	THIẾT, THẾ	THIẾT	removed-non-japanese-sense	THẾ only in 一切 old reading; modern nhất thiết	Unihan kVietnamese + judgement	medium
+丁	ĐINH, CHÊNH, TRANH	ĐINH	removed-non-japanese-sense	CHÊNH/TRANH onomatopoeic Chinese	Unihan kVietnamese + judgement	high
+可	KHẢ, KHẮC	KHẢ	removed-non-japanese-sense	KHẮC only in 可汗	Unihan kVietnamese + judgement	high
+了	LIÊU	LIỄU	wrong-reading	了 = liễu (完了 hoàn liễu); LIỆU belongs to 瞭	Unihan kVietnamese + judgement	high
+女	NỮ, NỨ, NHỮ	NỮ	removed-non-japanese-sense	NỨ (marry off), NHỮ (=汝) Chinese-only	KANJIDIC2 vietnam + judgement	high
+母	MẪU, MÔ	MẪU	removed-non-japanese-sense	MÔ Chinese-only	Unihan kVietnamese + judgement	high
+大	ĐẠI, THÁI	ĐẠI	removed-non-japanese-sense	THÁI = 太 sense, not Japanese	Unihan kVietnamese + judgement	high
+肖	TIẾU, TIÊU	TIẾU	removed-non-japanese-sense	TIÊU = 消 sense	KANJIDIC2 vietnam + judgement	high
+臭	XÚ, KHỨU	XÚ	removed-non-japanese-sense	KHỨU = 嗅 'to smell' (Japanese uses 嗅)	Unihan kVietnamese + judgement	high
+泉	TUYỀN, TOÀN	TUYỀN	removed-non-japanese-sense	TOÀN = ancient coin sense	Unihan kVietnamese + judgement	high
+沖	TRÙNG, XUNG	XUNG	removed-non-japanese-sense	Japanese 沖/冲 read xung (沖積, 沖天); TRÙNG variant	Unihan kVietnamese + judgement	medium
+汁	TRẤP, HIỆP	TRẤP	removed-non-japanese-sense	HIỆP = 協 sense	KANJIDIC2 vietnam + judgement	high
+活	HOẠT, QUẠT	HOẠT	removed-non-japanese-sense	QUẠT = water sound (Chinese)	Unihan kVietnamese + judgement	high
+泊	BẠC, PHÁCH	BẠC	removed-non-japanese-sense	PHÁCH Chinese-only	Unihan kVietnamese + judgement	high
+土	THỔ, ĐỘ, ĐỖ	THỔ	removed-non-japanese-sense	ĐỘ/ĐỖ = 杜 senses	Unihan kVietnamese + judgement	high
+均	QUÂN, VẬN	QUÂN	removed-non-japanese-sense	VẬN = 韻 sense	Unihan kVietnamese + judgement	high
+炎	VIÊM, ĐÀM, DIỄM	VIÊM	removed-non-japanese-sense	ĐÀM/DIỄM Chinese senses	Unihan kVietnamese + judgement	high
+畑	ĐIỀN	(RẪY)	kokuji	Japanese-made kanji: no Hán Việt reading, Vietnamese meaning in brackets	meaning	n/a
+灰	HÔI, KHÔI	HÔI	removed-non-japanese-sense	KHÔI alt pronunciation	Unihan kVietnamese + judgement	high
+量	LƯỢNG, LƯƠNG	LƯỢNG	removed-non-japanese-sense	LƯƠNG = verb tone variant	KANJIDIC2 vietnam + judgement	high
+厘	LI, HI	LI	removed-non-japanese-sense	HI = 釐 'blessing' sense	Unihan kVietnamese + judgement	high
+洞	ĐỖNG, ĐỘNG	ĐỘNG	removed-non-japanese-sense	ĐỖNG old variant	judgement (KANJIDIC2 meanings/on'yomi)	high
+守	THỦ, THÚ	THỦ	removed-non-japanese-sense	THÚ = 'governor' (太守) Chinese	KANJIDIC2 vietnam + judgement	high
+安	AN, YÊN	AN	removed-non-japanese-sense	YÊN is taboo/regional variant	Unihan kVietnamese + judgement	high
+枠	frame, framework, spindle, spool, bounding-box, (kokuji)	(KHUNG)	kokuji	Japanese-made kanji: no Hán Việt reading, Vietnamese meaning in brackets	meaning	n/a
+梢	SAO, TIÊU	SAO	removed-non-japanese-sense	TIÊU = rudder sense	KANJIDIC2 vietnam + judgement	high
+植	THỰC, TRĨ	THỰC	removed-non-japanese-sense	TRĨ = 'set up' (Chinese)	Unihan kVietnamese + judgement	high
+朴	PHÁC, BỐC	PHÁC	removed-non-japanese-sense	BỐC = surname/tree (Chinese)	KANJIDIC2 vietnam + judgement	high
+机	KY, CƠ	KỈ	wrong-reading	Japanese 机 = desk (=几 kỉ); CƠ = simplified 機; KY misspelling	hvdic https://hvdic.thivien.net/whv/机 (kỷ listed)	medium
+本	BỔN, BẢN	BẢN	removed-non-japanese-sense	BỔN is Southern variant	Unihan kVietnamese + judgement	high
+株	CHU, CHÂU	CHU	removed-non-japanese-sense	CHÂU variant	KANJIDIC2 vietnam + judgement	high
+薄	BẠC, BÁC	BẠC	removed-non-japanese-sense	BÁC variant	KANJIDIC2 vietnam + judgement	high
+葉	DIỆP, DIẾP	DIỆP	removed-non-japanese-sense	DIẾP only as Chinese surname/place reading	Unihan kVietnamese + judgement	high
+膜	MÔ, MẠC	MẠC	removed-non-japanese-sense	MÔ = 膜拜 (Chinese)	judgement (KANJIDIC2 meanings/on'yomi)	high
+告	CÁO, CỐC	CÁO	removed-non-japanese-sense	CỐC Chinese-only	judgement (KANJIDIC2 meanings/on'yomi)	high
+先	TIÊN, TIẾN	TIÊN	removed-non-japanese-sense	TIẾN verb tone variant	Unihan kVietnamese + judgement	high
+洗	TẨY, TIỂN	TẨY	removed-non-japanese-sense	TIỂN Chinese-only	Unihan kVietnamese + judgement	high
+合	HỢP, CÁP, HIỆP	HỢP, CÁP	removed-non-japanese-sense	keep CÁP for unit 合 (gō); HIỆP variant	Unihan kVietnamese + judgement	medium
+王	VƯƠNG, VƯỢNG	VƯƠNG	removed-non-japanese-sense	VƯỢNG = verb 'rule'	Unihan kVietnamese + judgement	high
+玉	NGỌC, TÚC	NGỌC	removed-non-japanese-sense	TÚC Chinese-only	Unihan kVietnamese + judgement	high
+主	CHỦ, CHÚA	CHỦ	removed-non-japanese-sense	CHÚA is vernacular	KANJIDIC2 vietnam + judgement	high
+柱	TRỤ, TRÚ	TRỤ	removed-non-japanese-sense	TRÚ verb variant	Unihan kVietnamese + judgement	high
+道	ĐẠO, ĐÁO	ĐẠO	removed-non-japanese-sense	ĐÁO Chinese-only	Unihan kVietnamese + judgement	high
+辻	TỬ	(NGÃ TƯ)	kokuji	Japanese-made kanji: no Hán Việt reading, Vietnamese meaning in brackets	meaning	n/a
+造	TẠO, THÁO	TẠO	removed-non-japanese-sense	THÁO Chinese-only	Unihan kVietnamese + judgement	high
+輸	THÂU, THÚ	THÂU	removed-non-japanese-sense	THÚ variant	Unihan kVietnamese + judgement	high
+格	CÁCH, CÁC	CÁCH	removed-non-japanese-sense	CÁC Chinese-only	Unihan kVietnamese + judgement	high
+条	ĐIỀU, THIÊU, ĐIÊU	ĐIỀU	removed-non-japanese-sense	THIÊU/ĐIÊU Chinese senses of 條	judgement (KANJIDIC2 meanings/on'yomi)	high
+夢	MỘNG, MÔNG	MỘNG	removed-non-japanese-sense	MÔNG Chinese-only	KANJIDIC2 vietnam + judgement	high
+涼	LƯƠNG, LƯỢNG	LƯƠNG	removed-non-japanese-sense	LƯỢNG variant	Unihan kVietnamese + judgement	high
+計	KẾ, KÊ	KẾ	removed-non-japanese-sense	KÊ variant	KANJIDIC2 vietnam + judgement	high
+語	NGỮ, NGỨ	NGỮ	removed-non-japanese-sense	NGỨ = 'tell' (Chinese)	Unihan kVietnamese + judgement	high
+栽	TÀI, TẢI	TÀI	removed-non-japanese-sense	TẢI Chinese-only	KANJIDIC2 vietnam + judgement	high
+載	TÁI, TẠI, TẢI	TẢI	removed-non-japanese-sense	TÁI = 'year', TẠI Chinese-only	Unihan kVietnamese + judgement	high
+浅	THIỂN, TIÊN	THIỂN	removed-non-japanese-sense	TIÊN = onomatopoeia (Chinese)	judgement (KANJIDIC2 meanings/on'yomi)	high
+肯	KHẲNG, KHẢI	KHẲNG	removed-non-japanese-sense	KHẢI Chinese-only	Unihan kVietnamese + judgement	high
+正	CHÁNH, CHÍNH	CHÍNH	removed-non-japanese-sense	CHÁNH is Southern variant	Unihan kVietnamese + judgement	high
+政	CHÁNH, CHÍNH	CHÍNH	removed-non-japanese-sense	CHÁNH is Southern variant	Unihan kVietnamese + judgement	high
+定	ĐỊNH, ĐÍNH	ĐỊNH	removed-non-japanese-sense	ĐÍNH variant	Unihan kVietnamese + judgement	high
+越	VIỆT, HOẠT	VIỆT	removed-non-japanese-sense	HOẠT Chinese-only	Unihan kVietnamese + judgement	high
+建	KIẾN, KIỂN	KIẾN	removed-non-japanese-sense	KIỂN variant	Unihan kVietnamese + judgement	high
+衣	Y, Ý	Y	removed-non-japanese-sense	Ý = verb 'wear' (Chinese)	Unihan kVietnamese + judgement	high
+遠	VIỄN, VIỂN	VIỄN	removed-non-japanese-sense	VIỂN variant	Unihan kVietnamese + judgement	high
+帆	PHÀM, PHÂM	PHÀM	removed-non-japanese-sense	PHÂM variant	KANJIDIC2 vietnam + judgement	high
+幅	PHÚC, BỨC	PHÚC	removed-non-japanese-sense	BỨC is vernacularised form	KANJIDIC2 vietnam + judgement	medium
+幕	MẠC, MỘ, MÁN	MẠC	removed-non-japanese-sense	MỘ/MÁN Chinese-only	KANJIDIC2 vietnam + judgement	high
+刺	THỨ, THÍCH	THÍCH	removed-non-japanese-sense	THỨ only in 刺史	Unihan kVietnamese + judgement	medium
+芸	VÂN	NGHỆ	shinjitai-fix	Japanese 芸 = 藝 'art' (nghệ); VÂN is Chinese 芸 'rue herb'	judgement (KANJIDIC2 meanings/on'yomi)	high
+雨	VŨ, VÚ	VŨ	removed-non-japanese-sense	VÚ = verb 'to rain'	KANJIDIC2 vietnam + judgement	high
+橋	KIỀU, KHIÊU, CAO	KIỀU	removed-non-japanese-sense	KHIÊU/CAO Chinese-only	Unihan kVietnamese + judgement	high
+適	THÍCH, ĐÍCH, QUÁT	THÍCH	removed-non-japanese-sense	ĐÍCH/QUÁT Chinese-only	Unihan kVietnamese + judgement	high
+滴	TÍCH, TRÍCH	TÍCH	removed-non-japanese-sense	TRÍCH variant	KANJIDIC2 vietnam + judgement	high
+比	BỈ, BÍ, BÌ, TỈ	TỈ	removed-non-japanese-sense	BỈ/BÍ/BÌ Chinese senses	Unihan kVietnamese + judgement	high
+混	HỖN, CỔN	HỖN	removed-non-japanese-sense	CỔN Chinese-only	KANJIDIC2 vietnam + judgement	high
+褐	HẠT, CÁT	HẠT	removed-non-japanese-sense	CÁT variant	KANJIDIC2 vietnam + judgement	high
+喝	HÁT, ỚI	HÁT	removed-non-japanese-sense	ỚI vernacular	Unihan kVietnamese + judgement	high
+乞	KHẤT, KHÍ	KHẤT	removed-non-japanese-sense	KHÍ = 'give' (Chinese)	Unihan kVietnamese + judgement	high
+乾	KIỀN, CAN, CÀN	CAN, CÀN	removed-non-japanese-sense	dry (can) and heaven 乾坤 (càn); KIỀN variant of càn	KANJIDIC2 vietnam + judgement	medium
+欠	KHIẾM	KHIẾM, KHUYẾT	shinjitai-fix	欠 = 缺 'lack' (欠点, 欠席 khuyết) + 欠 'yawn/owe' (khiếm)	Unihan kVietnamese + judgement	high
+吹	XUY, XÚY	XUY	removed-non-japanese-sense	XÚY tone variant	Unihan kVietnamese + judgement	high
+炊	XUY, XÚY	XUY	removed-non-japanese-sense	XÚY tone variant	Unihan kVietnamese + judgement	high
+諮	TI, TƯ	TƯ	removed-non-japanese-sense	TI variant	KANJIDIC2 vietnam + judgement	high
+培	BỒI, BẬU	BỒI	removed-non-japanese-sense	BẬU Chinese-only	Unihan kVietnamese + judgement	high
+剖	PHẨU, PHẪU	PHẪU	removed-non-japanese-sense	PHẨU variant	judgement (KANJIDIC2 meanings/on'yomi)	high
+識	THỨC, CHÍ	THỨC	removed-non-japanese-sense	CHÍ = 'mark' (標識 rarely)	KANJIDIC2 vietnam + judgement	medium
+亡	VONG, VÔ	VONG	removed-non-japanese-sense	VÔ = 無 sense	Unihan kVietnamese + judgement	high
+妨	PHƯƠNG, PHƯỚNG	PHƯƠNG	removed-non-japanese-sense	PHƯỚNG variant	KANJIDIC2 vietnam + judgement	high
+訪	PHỎNG, PHÓNG	PHỎNG	removed-non-japanese-sense	PHÓNG variant	Unihan kVietnamese + judgement	high
+放	PHÓNG, PHỎNG	PHÓNG	removed-non-japanese-sense	PHỎNG = 倣 sense	Unihan kVietnamese + judgement	high
+脱	THOÁT, ĐOÁI	THOÁT	removed-non-japanese-sense	ĐOÁI Chinese-only	Unihan kVietnamese + judgement	high
+説	THUYẾT, DUYỆT, THUẾ	THUYẾT	removed-non-japanese-sense	DUYỆT = 悦, THUẾ = persuade (Chinese)	Unihan kVietnamese + judgement	high
+鋭	DUỆ, NHUỆ	NHUỆ	removed-non-japanese-sense	DUỆ variant; standard nhuệ	KANJIDIC2 vietnam + judgement	high
+冻	ĐỐNG		removed-entry	simplified Chinese form; Japanese uses 凍	judgement	high
+賓	TÂN, THẤN	TÂN	removed-non-japanese-sense	THẤN = 擯 sense	Unihan kVietnamese + judgement	high
+蛇	XÀ, DI	XÀ	removed-non-japanese-sense	DI only in 委蛇	Unihan kVietnamese + judgement	high
+泡	PHAO, BÀO	PHAO	removed-non-japanese-sense	BÀO variant	KANJIDIC2 vietnam + judgement	medium
+亀	QUY, QUI	QUY	removed-non-japanese-sense	QUI is spelling duplicate	KANJIDIC2 vietnam + judgement	high
+豚	ĐỒN, ĐỘN	ĐỒN	removed-non-japanese-sense	ĐỘN variant	KANJIDIC2 vietnam + judgement	high
+家	GIA, CÔ	GIA	removed-non-japanese-sense	CÔ only in 大家 (Chinese)	Unihan kVietnamese + judgement	high
+腸	TRÀNG, TRƯỜNG	TRÀNG	removed-non-japanese-sense	TRƯỜNG variant	KANJIDIC2 vietnam + judgement	high
+場	TRÀNG, TRƯỜNG	TRƯỜNG	removed-non-japanese-sense	TRÀNG variant	Unihan kVietnamese + judgement	high
+湯	THANG, SƯƠNG, THÃNG	THANG	removed-non-japanese-sense	SƯƠNG/THÃNG Chinese-only	Unihan kVietnamese + judgement	high
+鮮	TIÊN, TIỂN	TIÊN	removed-non-japanese-sense	TIỂN = 'few' (Chinese)	Unihan kVietnamese + judgement	high
+羨	TIỆN, TIỂN	TIỆN	removed-non-japanese-sense	TIỂN Chinese-only	KANJIDIC2 vietnam + judgement	high
+差	SOA, SI, SAI, SÁI	SAI	removed-non-japanese-sense	SOA/SI/SÁI Chinese senses	Unihan kVietnamese + judgement	high
+着	TRỨ, TRƯỚC, TRỮ	TRƯỚC	removed-non-japanese-sense	TRỨ/TRỮ = 著 senses; Japanese 着 = wear/arrive	judgement (KANJIDIC2 meanings/on'yomi)	high
+唯	DUY, DỤY	DUY	removed-non-japanese-sense	DỤY variant	KANJIDIC2 vietnam + judgement	high
+焦	TIÊU, TIỀU	TIÊU	removed-non-japanese-sense	TIỀU variant	KANJIDIC2 vietnam + judgement	high
+准	CHUẨN, CHUYẾT	CHUẨN	removed-non-japanese-sense	CHUYẾT Chinese-only	KANJIDIC2 vietnam + judgement	high
+準	CHUẨN, CHUYẾT	CHUẨN	removed-non-japanese-sense	CHUYẾT Chinese-only	Unihan kVietnamese + judgement	high
+許	HỨA, HỬ, HỔ	HỨA	removed-non-japanese-sense	HỬ/HỔ Chinese-only	Unihan kVietnamese + judgement	high
+回	HỒI, HỐI	HỒI	removed-non-japanese-sense	HỐI variant	Unihan kVietnamese + judgement	high
+庭	ĐÌNH, THÍNH	ĐÌNH	removed-non-japanese-sense	THÍNH Chinese-only	Unihan kVietnamese + judgement	high
+磨	MA, MÁ	MA	removed-non-japanese-sense	MÁ variant	KANJIDIC2 vietnam + judgement	high
+忌	KỊ, KÍ	KỊ	removed-non-japanese-sense	KÍ variant	Unihan kVietnamese + judgement	high
+串	XUYẾN, QUÁN	XUYẾN	removed-non-japanese-sense	QUÁN = 慣 sense	Unihan kVietnamese + judgement	high
+思	TƯ, TỨ, TAI	TƯ	removed-non-japanese-sense	TỨ (noun) / TAI (beard) Chinese	Unihan kVietnamese + judgement	high
+恐	KHỦNG, KHÚNG	KHỦNG	removed-non-japanese-sense	KHÚNG variant	Unihan kVietnamese + judgement	high
+恒	HẰNG, CẮNG, CĂNG	HẰNG	removed-non-japanese-sense	CẮNG/CĂNG = 亙 senses	KANJIDIC2 vietnam + judgement	high
+怖	PHỐ, BỐ	BỐ	removed-non-japanese-sense	PHỐ variant	Unihan kVietnamese + judgement	high
+悔	HỐI, HỔI	HỐI	removed-non-japanese-sense	HỔI variant	Unihan kVietnamese + judgement	high
+愉	DU, THÂU	DU	removed-non-japanese-sense	THÂU = 偷	KANJIDIC2 vietnam + judgement	high
+看	KHÁN, KHAN	KHÁN	removed-non-japanese-sense	KHAN variant	Unihan kVietnamese + judgement	high
+招	CHIÊU, THIÊU, THIỀU	CHIÊU	removed-non-japanese-sense	THIÊU/THIỀU Chinese-only	Unihan kVietnamese + judgement	high
+拓	THÁC, THÁP	THÁC	removed-non-japanese-sense	THÁP variant	KANJIDIC2 vietnam + judgement	high
+拘	CÂU, CÙ	CÂU	removed-non-japanese-sense	CÙ Chinese-only	Unihan kVietnamese + judgement	high
+捨	XÁ, XẢ	XẢ	removed-non-japanese-sense	XÁ variant	Unihan kVietnamese + judgement	high
+挑	KHIÊU, THIÊU, THIỂU, THAO	KHIÊU	removed-non-japanese-sense	THIÊU/THIỂU/THAO Chinese-only	judgement (KANJIDIC2 meanings/on'yomi)	high
+括	QUÁT, HOẠT	QUÁT	removed-non-japanese-sense	HOẠT Chinese-only	Unihan kVietnamese + judgement	high
+提	ĐỀ, THÌ, ĐỂ	ĐỀ	removed-non-japanese-sense	THÌ/ĐỂ Chinese-only	Unihan kVietnamese + judgement	high
+拾	THẬP, THIỆP, KIỆP	THẬP	removed-non-japanese-sense	THIỆP/KIỆP Chinese-only	Unihan kVietnamese + judgement	high
+担	ĐAM, ĐẢM	ĐẢM	removed-non-japanese-sense	ĐAM variant; modern Vietnamese đảm (担当)	Unihan kVietnamese + judgement	medium
+乃	NÃI, ÁI	NÃI	removed-non-japanese-sense	ÁI Chinese-only	KANJIDIC2 vietnam + judgement	high
+扱	TRÁP, HẤP	TRÁP	removed-non-japanese-sense	HẤP variant	KANJIDIC2 vietnam + judgement	medium
+隻	CHÍCH, CHỈ	CHÍCH	removed-non-japanese-sense	CHỈ variant	KANJIDIC2 vietnam + judgement	high
+设	THIẾT		removed-entry	simplified Chinese form; Japanese uses 設	judgement	high
+枝	CHI, KÌ	CHI	removed-non-japanese-sense	KÌ = 歧 sense	Unihan kVietnamese + judgement	high
+反	PHẢN, PHIÊN	PHẢN	removed-non-japanese-sense	PHIÊN = 翻 sense	Unihan kVietnamese + judgement	high
+将	TƯƠNG, THƯƠNG, TƯỚNG	TƯƠNG, TƯỚNG	removed-non-japanese-sense	THƯƠNG Chinese-only	KANJIDIC2 vietnam + judgement	high
+採	THẢI, THÁI	THÁI	removed-non-japanese-sense	THẢI variant	Unihan kVietnamese + judgement	medium
+弁	BIỆN, BIỀN, BÀN	BIỆN	shinjitai-fix	弁 merges 辨/辯/瓣 = biện; BIỀN/BÀN Chinese 弁 senses	KANJIDIC2 vietnam + judgement	high
+台	THAI, ĐÀI, DI	ĐÀI	shinjitai-fix	Japanese 台 = 臺 'stand'; THAI/DI only in names (天台)	KANJIDIC2 vietnam + judgement	medium
+治	TRÌ, TRỊ	TRỊ	removed-non-japanese-sense	TRÌ verb variant	Unihan kVietnamese + judgement	high
+始	THỦY, THÍ	THỦY	removed-non-japanese-sense	THÍ Chinese-only	KANJIDIC2 vietnam + judgement	high
+去	KHỨ, KHU	KHỨ	removed-non-japanese-sense	KHU = 'remove' (Chinese)	Unihan kVietnamese + judgement	high
+会	HỘI, CỐI	HỘI	removed-non-japanese-sense	CỐI only in Chinese 会計	Unihan kVietnamese + judgement	high
+允	DUẪN, DOÃN	DOÃN	removed-non-japanese-sense	DUẪN variant	judgement (KANJIDIC2 meanings/on'yomi)	high
+出	XUẤT, XÚY	XUẤT	removed-non-japanese-sense	XÚY Chinese-only	Unihan kVietnamese + judgement	high
+山	SAN, SƠN	SƠN	removed-non-japanese-sense	SAN variant	Unihan kVietnamese + judgement	high
+込	crowded, mixture, in bulk, included, (kokuji)	(VÀO)	kokuji	Japanese-made kanji: no Hán Việt reading, Vietnamese meaning in brackets	meaning	n/a
+頒	BAN, PHÂN	BAN	removed-non-japanese-sense	PHÂN Chinese-only	KANJIDIC2 vietnam + judgement	high
+谷	CỐC, LỘC, DỤC	CỐC	removed-non-japanese-sense	LỘC/DỤC only in names	Unihan kVietnamese + judgement	high
+容	DUNG, DONG	DUNG	removed-non-japanese-sense	DONG variant	Unihan kVietnamese + judgement	high
+溶	DONG, DUNG	DUNG	removed-non-japanese-sense	DONG variant	judgement (KANJIDIC2 meanings/on'yomi)	high
+鉛	DUYÊN, DIÊN	DUYÊN	removed-non-japanese-sense	DIÊN variant	Unihan kVietnamese + judgement	high
+披	PHI, BIA	PHI	removed-non-japanese-sense	BIA Chinese-only	KANJIDIC2 vietnam + judgement	high
+被	BỊ, BÍ	BỊ	removed-non-japanese-sense	BÍ Chinese-only	Unihan kVietnamese + judgement	high
+趣	THÚ, XÚC	THÚ	removed-non-japanese-sense	XÚC = 促 sense	Unihan kVietnamese + judgement	high
+漫	MẠN, MAN	MẠN	removed-non-japanese-sense	MAN variant	KANJIDIC2 vietnam + judgement	high
+罚	PHẠT		removed-entry	simplified Chinese form; Japanese uses 罰	judgement	high
+寧	NINH, TRỮ	NINH	removed-non-japanese-sense	TRỮ Chinese-only	KANJIDIC2 vietnam + judgement	high
+濁	TRỌC, TRẠC	TRỌC	removed-non-japanese-sense	TRẠC variant	Unihan kVietnamese + judgement	high
+還	HOÀN, TOÀN	HOÀN	removed-non-japanese-sense	TOÀN = 旋 sense	Unihan kVietnamese + judgement	high
+蔵	TÀNG	TÀNG, TẠNG	wrong-reading	storehouse/canon sense (大蔵経) = tạng	judgement (KANJIDIC2 meanings/on'yomi)	medium
+臓	TẠG	TẠNG	wrong-reading	typo (TẠG)	judgement (KANJIDIC2 meanings/on'yomi)	high
+臨	LÂM, LẤM	LÂM	removed-non-japanese-sense	LẤM Chinese-only	KANJIDIC2 vietnam + judgement	high
+巨	CỰ, HÁ	CỰ	removed-non-japanese-sense	HÁ Chinese-only	KANJIDIC2 vietnam + judgement	high
+拒	CỰ, CỦ	CỰ	removed-non-japanese-sense	CỦ Chinese-only	Unihan kVietnamese + judgement	high
+贺	HẠ		removed-entry	simplified Chinese form; Japanese uses 賀	judgement	high
+行	HÀNH, HẠNH	HÀNH, HẠNH, HÀNG	wrong-reading	added HÀNG for row/bank sense (行, 銀行)	Unihan kVietnamese + judgement	medium
+复	PHỤC, PHÚC		removed-entry	simplified Chinese form of 復; Japanese uses 復	judgement	medium
+従	TÙNG	TÙNG, TÒNG	wrong-reading	aligned with 從; tòng also current (tòng quân)	judgement (KANJIDIC2 meanings/on'yomi)	medium
+彻	TRIỆT		removed-entry	simplified Chinese form; Japanese uses 徹	judgement	high
+徴	TRƯNG, CHỦY, TRỪNG	TRƯNG	removed-non-japanese-sense	CHỦY (musical note) / TRỪNG Chinese-only	KANJIDIC2 vietnam + judgement	high
+衡	HÀNH, HOÀNH	HÀNH	removed-non-japanese-sense	HOÀNH = 横 sense	KANJIDIC2 vietnam + judgement	high
+税	THUẾ, THỐI, THOÁT	THUẾ	removed-non-japanese-sense	THỐI/THOÁT Chinese-only	Unihan kVietnamese + judgement	high
+和	HÒA, HỌA	HÒA	removed-non-japanese-sense	HỌA = 'respond in verse' (Chinese)	KANJIDIC2 vietnam + judgement	high
+移	DI, DỊ, SỈ	DI	removed-non-japanese-sense	DỊ/SỈ Chinese-only	KANJIDIC2 vietnam + judgement	high
+委	ỦY, UY	ỦY	removed-non-japanese-sense	UY Chinese-only	KANJIDIC2 vietnam + judgement	high
+穀	CỐC, LỘC, DỤC	CỐC	removed-non-japanese-sense	LỘC/DỤC were copied from 谷	KANJIDIC2 vietnam + judgement	high
+奥	ÁO, ÚC	ÁO	removed-non-japanese-sense	ÚC = 澳/燠 senses	KANJIDIC2 vietnam + judgement	high
+数	SỔ, SỐ, SÁC, XÚC	SỐ	removed-non-japanese-sense	SỔ/SÁC/XÚC Chinese verb/adverb senses	judgement (KANJIDIC2 meanings/on'yomi)	high
+漆	TẤT, THẾ	TẤT	removed-non-japanese-sense	THẾ Chinese-only	KANJIDIC2 vietnam + judgement	high
+笹	bamboo grass	(TRÚC)	kokuji	Japanese-made kanji: no Hán Việt reading, Vietnamese meaning in brackets	meaning	n/a
+箱	TƯƠNG, SƯƠNG	TƯƠNG	removed-non-japanese-sense	SƯƠNG variant	KANJIDIC2 vietnam + judgement	high
+簿	BỘ, BẠC	BỘ	removed-non-japanese-sense	BẠC Chinese-only	KANJIDIC2 vietnam + judgement	high
+传	TRUYỀN		removed-entry	simplified Chinese form; Japanese uses 伝	judgement	high
+依	Y, Ỷ	Y	removed-non-japanese-sense	Ỷ Chinese-only	Unihan kVietnamese + judgement	high
+偿	THƯỜNG		removed-entry	simplified Chinese form; Japanese uses 償	judgement	high
+宿	TÚC, TÚ	TÚC	removed-non-japanese-sense	TÚ = constellation (Chinese)	Unihan kVietnamese + judgement	high
+伤	THƯƠNG		removed-entry	simplified Chinese form; Japanese uses 傷	judgement	high
+任	NHIỆM, NHÂM, NHẬM	NHIỆM, NHẬM	removed-non-japanese-sense	NHÂM Chinese-only	Unihan kVietnamese + judgement	medium
+赁	NHẪM		removed-entry	simplified Chinese form; Japanese uses 賃	judgement	high
+贷	THẢI, THẮC		removed-entry	simplified Chinese form; Japanese uses 貸	judgement	high
+货	HÓA		removed-entry	simplified Chinese form; Japanese uses 貨	judgement	high
+傍	BÀNG, BẠG	BÀNG	removed-non-japanese-sense	typo BẠG removed	Unihan kVietnamese + judgement	high
+内	NỘI, NẠP	NỘI	removed-non-japanese-sense	NẠP = 納 sense	Unihan kVietnamese + judgement	high
+肉	NHỤC, NHỤ, NẬU	NHỤC	removed-non-japanese-sense	NHỤ/NẬU Chinese-only	KANJIDIC2 vietnam + judgement	high
+卒	TỐT, TUẤT, THỐT	TỐT	removed-non-japanese-sense	THỐT = 猝 sense (rare in Japanese)	Unihan kVietnamese + judgement	medium
+傘	TÁN, TẢN	TẢN	removed-non-japanese-sense	TÁN variant	KANJIDIC2 vietnam + judgement	high
+匁	CHỈ	(MOMME)	kokuji	Japanese-made kanji: no Hán Việt reading, Vietnamese meaning in brackets	meaning	n/a
+併	TINH	TÍNH	wrong-reading	併 = 倂 'merge' (hợp tính); TINH wrong tone	Unihan kVietnamese + judgement	high
+营	DOANH, DINH		removed-entry	simplified Chinese form; Japanese uses 営	judgement	high
+善	THIỆN, THIẾN	THIỆN	removed-non-japanese-sense	THIẾN verb variant	Unihan kVietnamese + judgement	high
+币	TỆ		removed-entry	simplified Chinese form; Japanese uses 幣	judgement	high
+弊	TỆ, TẾ	TỆ	removed-non-japanese-sense	TẾ Chinese-only	Unihan kVietnamese + judgement	high
+换	HOÁN		removed-entry	simplified Chinese form; Japanese uses 換	judgement	high
+融	DUNG, DONG	DUNG	removed-non-japanese-sense	DONG variant	KANJIDIC2 vietnam + judgement	high
+施	THI, THÍ, DỊ, THỈ	THI, THÍ	removed-non-japanese-sense	perform (thi) and alms 布施 (thí); DỊ/THỈ Chinese-only	Unihan kVietnamese + judgement	medium
+赐	TỨ		removed-entry	simplified Chinese form; Japanese uses 賜	judgement	high
+尼	NI, NỆ, NẶC, NẬT	NI	removed-non-japanese-sense	NỆ/NẶC/NẬT Chinese-only	Unihan kVietnamese + judgement	high
+泥	NÊ, NỆ, NỄ	NÊ	removed-non-japanese-sense	NỆ/NỄ Chinese-only	Unihan kVietnamese + judgement	high
+塀	BIÊN	(TƯỜNG RÀO)	kokuji	Japanese-made kanji: no Hán Việt reading, Vietnamese meaning in brackets	meaning	n/a
+屈	KHUẤT, QUẬT	KHUẤT	removed-non-japanese-sense	QUẬT Chinese-only	Unihan kVietnamese + judgement	high
+居	CƯ, KÍ	CƯ	removed-non-japanese-sense	KÍ = particle (Chinese)	Unihan kVietnamese + judgement	high
+据	CƯ, CỨ	CỨ	removed-non-japanese-sense	CƯ Chinese-only	Unihan kVietnamese + judgement	high
+刷	XOÁT, LOÁT	LOÁT	removed-non-japanese-sense	XOÁT variant	Unihan kVietnamese + judgement	high
+尽	TẪN, TẬN	TẬN	removed-non-japanese-sense	TẪN variant	Unihan kVietnamese + judgement	high
+房	PHÒNG, BÀNG	PHÒNG	removed-non-japanese-sense	BÀNG Chinese-only	Unihan kVietnamese + judgement	high
+扇	PHIẾN, THIÊN	PHIẾN	removed-non-japanese-sense	THIÊN = verb 'fan' (Chinese)	Unihan kVietnamese + judgement	high
+示	KÌ, THỊ	THỊ	removed-non-japanese-sense	KÌ = 祇 sense	Unihan kVietnamese + judgement	high
+祝	CHÚC, CHÚ	CHÚC	removed-non-japanese-sense	CHÚ = 呪 sense	Unihan kVietnamese + judgement	high
+尉	ÚY, UẤT	ÚY	removed-non-japanese-sense	UẤT only in surname	KANJIDIC2 vietnam + judgement	high
+慰	ÚY, ỦY	ÚY	removed-non-japanese-sense	ỦY variant	KANJIDIC2 vietnam + judgement	high
+禁	CẤM, CÂM	CẤM	removed-non-japanese-sense	CÂM variant	Unihan kVietnamese + judgement	high
+祭	TẾ, SÁI	TẾ	removed-non-japanese-sense	SÁI only in surname	Unihan kVietnamese + judgement	high
+裸	LỎA, KHỎA	LỎA	removed-non-japanese-sense	KHỎA variant	KANJIDIC2 vietnam + judgement	medium
+斤	CÂN, CẤN	CÂN	removed-non-japanese-sense	CẤN Chinese-only	Unihan kVietnamese + judgement	high
+近	CẬN, CẤN, KÍ	CẬN	removed-non-japanese-sense	CẤN/KÍ Chinese-only	Unihan kVietnamese + judgement	high
+折	CHIẾT, ĐỀ	CHIẾT	removed-non-japanese-sense	ĐỀ Chinese-only	Unihan kVietnamese + judgement	high
+漸	TIỆM, TIÊM, TIỀM	TIỆM	removed-non-japanese-sense	TIÊM/TIỀM Chinese-only	Unihan kVietnamese + judgement	high
+質	CHẤT, CHÍ	CHẤT	removed-non-japanese-sense	CHÍ = pawn sense (rare)	Unihan kVietnamese + judgement	medium
+诉	TỐ		removed-entry	simplified Chinese form; Japanese uses 訴	judgement	high
+诈	TRÁ		removed-entry	simplified Chinese form; Japanese uses 詐	judgement	high
+扫	TẢO		removed-entry	simplified Chinese form; Japanese uses 掃	judgement	high
+当	ĐƯƠNG, ĐANG, ĐÁNG	ĐƯƠNG, ĐÁNG	removed-non-japanese-sense	ĐANG is vernacular of đương	KANJIDIC2 vietnam + judgement	medium
+争	TRANH, TRÁNH	TRANH	removed-non-japanese-sense	TRÁNH verb variant	KANJIDIC2 vietnam + judgement	high
+康	KHANG, KHƯƠNG	KHANG	removed-non-japanese-sense	KHƯƠNG variant	Unihan kVietnamese + judgement	high
+斗	ĐẤU, ĐẨU	ĐẨU	removed-non-japanese-sense	ĐẤU unit-name variant	KANJIDIC2 vietnam + judgement	medium
+料	LIÊU, LIỆU	LIỆU	removed-non-japanese-sense	LIÊU variant	Unihan kVietnamese + judgement	high
+庸	DONG, DUNG	DUNG	removed-non-japanese-sense	DONG variant	judgement (KANJIDIC2 meanings/on'yomi)	high
+錯	THÁC, THỐ	THÁC	removed-non-japanese-sense	THỐ = 措 sense	KANJIDIC2 vietnam + judgement	high
+措	THỐ, TRÁCH	THỐ	removed-non-japanese-sense	TRÁCH Chinese-only	Unihan kVietnamese + judgement	high
+廿	NHẬP, CHẤP	NHẬP	removed-non-japanese-sense	CHẤP variant	KANJIDIC2 vietnam + judgement	high
+噴	PHÚN, PHÔN	PHÚN	removed-non-japanese-sense	PHÔN variant	Unihan kVietnamese + judgement	high
+墳	PHẦN, PHẪN, BỔN	PHẦN	removed-non-japanese-sense	PHẪN/BỔN Chinese-only	Unihan kVietnamese + judgement	high
+憤	PHẪN, PHẤN	PHẪN	removed-non-japanese-sense	PHẤN variant	Unihan kVietnamese + judgement	high
+圏	QUYỂN, KHUYÊN	QUYỂN	removed-non-japanese-sense	KHUYÊN = circle mark (Chinese)	KANJIDIC2 vietnam + judgement	high
+勝	THẮNG, THĂNG	THẮNG	removed-non-japanese-sense	THĂNG = 'bear' (Chinese)	Unihan kVietnamese + judgement	high
+誊	ĐẰNG		removed-entry	simplified Chinese form; Japanese uses 謄	judgement	high
+不	BẤT, PHẦU, PHỦ, PHI	BẤT	removed-non-japanese-sense	PHẦU/PHỦ/PHI Chinese-only	Unihan kVietnamese + judgement	high
+否	PHỦ, BĨ, PHẦU	PHỦ	removed-non-japanese-sense	BĨ = hexagram sense; PHẦU variant	KANJIDIC2 vietnam + judgement	high
+務	VỤ, VŨ	VỤ	removed-non-japanese-sense	VŨ variant	Unihan kVietnamese + judgement	high
+引	DẪN, DẤN	DẪN	removed-non-japanese-sense	DẤN vernacular	Unihan kVietnamese + judgement	high
+弔	ĐIẾU, ĐÍCH	ĐIẾU	removed-non-japanese-sense	ĐÍCH Chinese-only	Unihan kVietnamese + judgement	high
+沸	PHÍ, PHẤT	PHÍ	removed-non-japanese-sense	PHẤT Chinese-only	Unihan kVietnamese + judgement	high
+費	PHÍ, BỈ	PHÍ	removed-non-japanese-sense	BỈ only in place name	Unihan kVietnamese + judgement	high
+弟	ĐỆ, ĐỄ	ĐỆ	removed-non-japanese-sense	ĐỄ = 悌 sense	Unihan kVietnamese + judgement	high
+誇	KHOA, KHỎA	KHOA	removed-non-japanese-sense	KHỎA variant	Unihan kVietnamese + judgement	high
+与	DỮ, DỰ, DƯ	DỮ, DỰ	removed-non-japanese-sense	give (dữ), participate 関与 (dự); DƯ = particle	Unihan kVietnamese + judgement	medium
+身	THÂN, QUYÊN	THÂN	removed-non-japanese-sense	QUYÊN only in 身毒	Unihan kVietnamese + judgement	high
+射	XẠ, DẠ, DỊCH	XẠ	removed-non-japanese-sense	DẠ/DỊCH Chinese-only	Unihan kVietnamese + judgement	high
+教	GIÁO, GIAO	GIÁO	removed-non-japanese-sense	GIAO verb variant	Unihan kVietnamese + judgement	high
+著	TRỨ, TRƯỚC, TRỮ	TRỨ	removed-non-japanese-sense	TRƯỚC/TRỮ = 着 senses; Japanese 著 = author/notable	Unihan kVietnamese + judgement	high
+挟	HIỆP, TIỆP	HIỆP	removed-non-japanese-sense	TIỆP variant	judgement (KANJIDIC2 meanings/on'yomi)	high
+追	TRUY, ĐÔI	TRUY	removed-non-japanese-sense	ĐÔI = 'carve/bell knob' (Chinese)	Unihan kVietnamese + judgement	high
+帥	SUẤT, SÚY	SOÁI	wrong-reading	SÚY older form; SUẤT = 率 sense	hvdic https://hvdic.thivien.net/whv/帥	medium
+棺	QUAN, QUÁN	QUAN	removed-non-japanese-sense	QUÁN verb variant	Unihan kVietnamese + judgement	high
+父	PHỤ, PHỦ	PHỤ	removed-non-japanese-sense	PHỦ = honorific suffix (Chinese)	KANJIDIC2 vietnam + judgement	high
+較	GIÁC, GIẾU, GIẢO	GIẢO	removed-non-japanese-sense	compare = giảo (Thiều Chửu); GIÁC/GIẾU other senses	Thiều Chửu via hvdic https://hvdic.thivien.net/whv/較	medium
+校	GIÁO, HIỆU, HÀO	HIỆU	removed-non-japanese-sense	GIÁO/HÀO Chinese-only	Unihan kVietnamese + judgement	high
+渦	QUA, OA	OA	removed-non-japanese-sense	QUA variant	KANJIDIC2 vietnam + judgement	high
+過	QUÁ, QUA	QUÁ	removed-non-japanese-sense	QUA variant	Unihan kVietnamese + judgement	high
+阿	A, Á	A	removed-non-japanese-sense	Á variant	KANJIDIC2 vietnam + judgement	high
+陳	TRẦN, TRẬN	TRẦN	removed-non-japanese-sense	TRẬN = 陣 sense	Unihan kVietnamese + judgement	high
+堕	ĐỌA, HUY	ĐỌA	removed-non-japanese-sense	HUY = 隳 sense	judgement (KANJIDIC2 meanings/on'yomi)	high
+空	KHÔNG, KHỐNG, KHỔNG	KHÔNG	removed-non-japanese-sense	KHỐNG/KHỔNG Chinese-only	Unihan kVietnamese + judgement	high
+探	THAM, THÁM	THÁM	removed-non-japanese-sense	THAM variant	Unihan kVietnamese + judgement	high
+丘	KHÂU, KHIÊU	KHÂU	removed-non-japanese-sense	KHIÊU variant	Unihan kVietnamese + judgement	high
+浜	BANH	TÂN	shinjitai-fix	Japanese 浜 = 濱 'beach' (tân); BANH is Chinese 浜 'creek'	judgement (KANJIDIC2 meanings/on'yomi)	high
+糸	MỊCH	TI	shinjitai-fix	Japanese 糸 = 絲 'thread' (ti); MỊCH is the Chinese 糸 'fine silk' sense, though often used as radical name by Vietnamese learners	judgement (KANJIDIC2 meanings/on'yomi)	medium
+織	CHỨC, CHÍ, XÍ	CHỨC	removed-non-japanese-sense	CHÍ/XÍ Chinese-only	Unihan kVietnamese + judgement	high
+繁	PHỒN, BÀN	PHỒN	removed-non-japanese-sense	BÀN Chinese-only	Unihan kVietnamese + judgement	high
+縦	TÚNG	TUNG, TÚNG	wrong-reading	縦 'vertical' = tung (Thiều Chửu); túng = indulge/操縦	judgement (KANJIDIC2 meanings/on'yomi)	medium
+絞	GIẢO, HÀO	GIẢO	removed-non-japanese-sense	HÀO Chinese-only	Unihan kVietnamese + judgement	high
+累	LUY, LŨY, LỤY	LŨY, LỤY	removed-non-japanese-sense	LUY Chinese-only	KANJIDIC2 vietnam + judgement	medium
+縛	PHƯỢC, PHỌC	PHƯỢC	removed-non-japanese-sense	PHỌC variant	KANJIDIC2 vietnam + judgement	high
+後	HẬU, HẤU	HẬU	removed-non-japanese-sense	HẤU verb variant	Unihan kVietnamese + judgement	high
+幾	KI, KỈ, KÍ	KỈ	removed-non-japanese-sense	KI/KÍ Chinese senses	KANJIDIC2 vietnam + judgement	medium
+機	KI, CƠ	CƠ	removed-non-japanese-sense	KI variant	Unihan kVietnamese + judgement	high
+畜	SÚC, HÚC	SÚC	removed-non-japanese-sense	HÚC verb variant	Unihan kVietnamese + judgement	high
+擁	ỦNG, UNG	ỦNG	removed-non-japanese-sense	UNG variant	KANJIDIC2 vietnam + judgement	high
+孫	TÔN, TỐN	TÔN	removed-non-japanese-sense	TỐN = 遜 sense	Unihan kVietnamese + judgement	high
+却	KHƯỚC, TỨC	KHƯỚC	removed-non-japanese-sense	TỨC Chinese-only	judgement (KANJIDIC2 meanings/on'yomi)	high
+御	NGỰ, NHẠ, NGỮ	NGỰ	removed-non-japanese-sense	NHẠ/NGỮ Chinese-only	Unihan kVietnamese + judgement	high
+令	LỆNH, LINH	LỆNH	removed-non-japanese-sense	LINH Chinese-only	Unihan kVietnamese + judgement	high
+厄	ÁCH, NGỎA	ÁCH	removed-non-japanese-sense	NGỎA Chinese-only	Unihan kVietnamese + judgement	high
+宛	UYỂN, UYÊN	UYỂN	removed-non-japanese-sense	UYÊN Chinese-only	Unihan kVietnamese + judgement	high
+腕	OẢN, UYỂN	OẢN	removed-non-japanese-sense	UYỂN variant	Unihan kVietnamese + judgement	high
+苑	UYỂN, UẤT, UẨN	UYỂN	removed-non-japanese-sense	UẤT/UẨN Chinese-only	KANJIDIC2 vietnam + judgement	high
+酢	TẠC	THỐ	shinjitai-fix	Japanese 酢 = vinegar (= 醋 thố); TẠC is Chinese 酢 'toast/reply' (酬酢)	judgement (KANJIDIC2 meanings/on'yomi)	medium
+猶	DO, DỨU	DO	removed-non-japanese-sense	DỨU Chinese-only	KANJIDIC2 vietnam + judgement	high
+喜	HỈ, HÍ, HI	HỈ	removed-non-japanese-sense	HÍ/HI variants	Unihan kVietnamese + judgement	high
+温	ÔN, UẨN	ÔN	removed-non-japanese-sense	UẨN = 蘊 sense	KANJIDIC2 vietnam + judgement	high
+濫	LẠM, LÃM, CÃM	LẠM	removed-non-japanese-sense	LÃM/CÃM Chinese-only	Unihan kVietnamese + judgement	high
+盛	THỊNH, THÌNH	THỊNH	removed-non-japanese-sense	THÌNH verb variant	Unihan kVietnamese + judgement	high
+節	TIẾT, TIỆT	TIẾT	removed-non-japanese-sense	TIỆT variant	Unihan kVietnamese + judgement	high
+退	THỐI, THOÁI	THOÁI	removed-non-japanese-sense	THỐI variant	Unihan kVietnamese + judgement	high
+浪	LÃNG, LANG	LÃNG	removed-non-japanese-sense	LANG = 滄浪 (Chinese)	KANJIDIC2 vietnam + judgement	high
+食	THỰC, TỰ	THỰC	removed-non-japanese-sense	TỰ = 飼 sense	KANJIDIC2 vietnam + judgement	high
+飯	PHẠN, PHÃN	PHẠN	removed-non-japanese-sense	PHÃN verb variant	KANJIDIC2 vietnam + judgement	high
+飲	ẨM, ẤM	ẨM	removed-non-japanese-sense	ẤM verb variant	Unihan kVietnamese + judgement	high
+養	DƯỠNG, DƯỢNG	DƯỠNG	removed-non-japanese-sense	DƯỢNG verb variant	Unihan kVietnamese + judgement	high
+平	BÌNH, BIỀN	BÌNH	removed-non-japanese-sense	BIỀN Chinese-only	Unihan kVietnamese + judgement	high
+呼	HÔ, HÁ	HÔ	removed-non-japanese-sense	HÁ Chinese-only	Unihan kVietnamese + judgement	high
+殺	SÁT, SÁI, TÁT	SÁT	removed-non-japanese-sense	SÁI/TÁT Chinese senses	Unihan kVietnamese + judgement	medium
+純	THUẦN, CHUẨN, ĐỒN, TRUY	THUẦN	removed-non-japanese-sense	CHUẨN/ĐỒN/TRUY Chinese-only	Unihan kVietnamese + judgement	high
+親	THÂN, THẤN	THÂN	removed-non-japanese-sense	THẤN = in-laws (Chinese)	Unihan kVietnamese + judgement	high
+糾	CỦ, KIỂU	CỦ	removed-non-japanese-sense	KIỂU Chinese-only	KANJIDIC2 vietnam + judgement	high
+譲	NHƯỢG	NHƯỢNG	wrong-reading	typo (NHƯỢG)	judgement (KANJIDIC2 meanings/on'yomi)	high
+毒	ĐỘC, ĐỐC	ĐỘC	removed-non-japanese-sense	ĐỐC Chinese-only	Unihan kVietnamese + judgement	high
+請	THỈNH, TÍNH	THỈNH	removed-non-japanese-sense	TÍNH Chinese-only	Unihan kVietnamese + judgement	high
+责	TRÁCH, TRÁI		removed-entry	simplified Chinese form; Japanese uses 責	judgement	high
+積	TÍCH, TÍ	TÍCH	removed-non-japanese-sense	TÍ = 漬 sense	Unihan kVietnamese + judgement	high
+债	TRÁI		removed-entry	simplified Chinese form; Japanese uses 債	judgement	high
+契	KHẾ, TIẾT, KHIẾT, KHẤT	KHẾ	removed-non-japanese-sense	TIẾT/KHIẾT/KHẤT Chinese-only	Unihan kVietnamese + judgement	high
+害	HẠI, HẠT	HẠI	removed-non-japanese-sense	HẠT = 曷 sense	Unihan kVietnamese + judgement	high
+生	SANH, SINH	SINH	removed-non-japanese-sense	SANH is Southern variant	Unihan kVietnamese + judgement	high
+縫	PHÙNG, PHÚNG	PHÙNG	removed-non-japanese-sense	PHÚNG variant	KANJIDIC2 vietnam + judgement	high
+籍	TỊCH, TẠ	TỊCH	removed-non-japanese-sense	TẠ Chinese-only	KANJIDIC2 vietnam + judgement	high
+椿	XUÂN, THUNG	XUÂN	removed-non-japanese-sense	THUNG variant	KANJIDIC2 vietnam + judgement	high
+奉	PHỤNG, BỔNG	PHỤNG	removed-non-japanese-sense	BỔNG = 俸 sense	Unihan kVietnamese + judgement	high
+華	HOA, HÓA	HOA	removed-non-japanese-sense	HÓA Chinese-only	Unihan kVietnamese + judgement	high
+锤	CHUY, CHÙY		removed-entry	simplified Chinese form; Japanese uses 錘	judgement	high
+予	DƯ, DỮ	DỰ, DƯ	shinjitai-fix	予 = 豫 'beforehand' (dự) + 予 'I' (dư); DỮ (=與) wrong	KANJIDIC2 vietnam + judgement	high
+謙	KHIÊM, KHIỆM	KHIÊM	removed-non-japanese-sense	KHIỆM variant	Unihan kVietnamese + judgement	high
+西	TÂY, TÊ	TÂY	removed-non-japanese-sense	TÊ variant	Unihan kVietnamese + judgement	high
+要	YẾU, YÊU	YẾU	removed-non-japanese-sense	YÊU = 腰/邀 senses	Unihan kVietnamese + judgement	high
+票	PHIẾU, TIÊU, PHIÊU	PHIẾU	removed-non-japanese-sense	TIÊU/PHIÊU Chinese-only	Unihan kVietnamese + judgement	high
+漂	PHIÊU, PHIẾU	PHIÊU	removed-non-japanese-sense	PHIẾU verb variant	KANJIDIC2 vietnam + judgement	high
+標	TIÊU, PHIÊU	TIÊU	removed-non-japanese-sense	PHIÊU Chinese-only	KANJIDIC2 vietnam + judgement	high
+阀	PHIỆT		removed-entry	simplified Chinese form; Japanese uses 閥	judgement	high
+阁	CÁC		removed-entry	simplified Chinese form; Japanese uses 閣	judgement	high
+聞	VĂN, VẤN, VẶN	VĂN	removed-non-japanese-sense	VẤN/VẶN Chinese-only	KANJIDIC2 vietnam + judgement	high
+栏	LAN		removed-entry	simplified Chinese form; Japanese uses 欄	judgement	high
+倉	THƯƠNG, THẢNG	THƯƠNG	removed-non-japanese-sense	THẢNG Chinese-only	KANJIDIC2 vietnam + judgement	high
+干	KIỀN, CAN, CÀN, CÁN	CAN	removed-non-japanese-sense	KIỀN/CÀN/CÁN = other characters' senses	Unihan kVietnamese + judgement	high
+刊	KHAN, SAN	SAN	removed-non-japanese-sense	KHAN variant	Unihan kVietnamese + judgement	high
+汗	HÃN, HÀN	HÃN	removed-non-japanese-sense	HÀN only in 可汗	KANJIDIC2 vietnam + judgement	high
+幹	CÁN, CAN	CÁN	removed-non-japanese-sense	CAN variant	KANJIDIC2 vietnam + judgement	high
+芋	DỤ, HU, VU	VU	removed-non-japanese-sense	DỤ/HU Chinese-only	judgement (KANJIDIC2 meanings/on'yomi)	high
+斜	TÀ, GIA	TÀ	removed-non-japanese-sense	GIA Chinese-only	Unihan kVietnamese + judgement	high
+塗	ĐỒ, TRÀ	ĐỒ	removed-non-japanese-sense	TRÀ Chinese-only	Unihan kVietnamese + judgement	high
+束	THÚC, THÚ	THÚC	removed-non-japanese-sense	THÚ Chinese-only	KANJIDIC2 vietnam + judgement	high
+勋	HUÂN		removed-entry	simplified Chinese form; Japanese uses 勲	judgement	high
+種	CHỦNG, CHÚNG	CHỦNG	removed-non-japanese-sense	CHÚNG verb 'to plant' (Chinese)	KANJIDIC2 vietnam + judgement	high
+癖	PHÍCH, TÍCH	PHÍCH	removed-non-japanese-sense	TÍCH variant	KANJIDIC2 vietnam + judgement	high
+区	KHU, ÂU	KHU	removed-non-japanese-sense	ÂU only as surname	KANJIDIC2 vietnam + judgement	high
+欧	ÂU, ẨU	ÂU	removed-non-japanese-sense	ẨU = 殴 sense	KANJIDIC2 vietnam + judgement	high
+仰	NGƯỠNG, NHẠNG	NGƯỠNG	removed-non-japanese-sense	NHẠNG Chinese-only	Unihan kVietnamese + judgement	high
+迎	NGHÊNH, NGHỊNH	NGHÊNH	removed-non-japanese-sense	NGHỊNH variant	Unihan kVietnamese + judgement	high
+彩	THẢI, THÁI	THÁI	removed-non-japanese-sense	THẢI variant (sắc thái)	Unihan kVietnamese + judgement	medium
+参	THAM, XAM, SÂM	THAM, SÂM	removed-non-japanese-sense	participate (tham) and three/ginseng (sâm); XAM Chinese-only	KANJIDIC2 vietnam + judgement	medium
+文	VĂN, VẤN	VĂN	removed-non-japanese-sense	VẤN = verb 'embellish' (Chinese)	Unihan kVietnamese + judgement	high
+率	SUẤT, SÚY, LUẬT, SOÁT	SUẤT	removed-non-japanese-sense	SÚY/LUẬT/SOÁT variants; suất covers rate & lead	KANJIDIC2 vietnam + judgement	high
+赤	XÍCH, THÍCH	XÍCH	removed-non-japanese-sense	THÍCH Chinese-only	Unihan kVietnamese + judgement	high
+横	HOÀNH, HOẠNH, QUÁNG	HOÀNH	removed-non-japanese-sense	HOẠNH/QUÁNG Chinese-only	judgement (KANJIDIC2 meanings/on'yomi)	high
+绀	CÁM		removed-entry	simplified Chinese form; Japanese uses 紺	judgement	high
+棋	KÌ, KÍ	KÌ	removed-non-japanese-sense	KÍ variant	judgement (KANJIDIC2 meanings/on'yomi)	high
+期	KÌ, KI	KÌ	removed-non-japanese-sense	KI variant	Unihan kVietnamese + judgement	high
+遺	DI, DỊ	DI	removed-non-japanese-sense	DỊ = 'give' (Chinese)	Unihan kVietnamese + judgement	high
+遣	KHIỂN, KHÁN	KHIỂN	removed-non-japanese-sense	KHÁN Chinese-only	KANJIDIC2 vietnam + judgement	high
+無	VÔ, MÔ	VÔ	removed-non-japanese-sense	MÔ = Buddhist 南無 variant	Unihan kVietnamese + judgement	high
+並	TỊNH, TINH	TỊNH	removed-non-japanese-sense	TINH variant	KANJIDIC2 vietnam + judgement	high
+谱	PHỔ, PHẢ		removed-entry	simplified Chinese form; Japanese uses 譜	judgement	high
+湿	THẤP, CHẬP	THẤP	removed-non-japanese-sense	CHẬP Chinese-only	judgement (KANJIDIC2 meanings/on'yomi)	high
+显	HIỂN		removed-entry	simplified Chinese form; Japanese uses 顕	judgement	high
+撲	PHÁC, BẠC, PHỐC	PHÁC	removed-non-japanese-sense	BẠC/PHỐC variants	KANJIDIC2 vietnam + judgement	high
+僕	PHÓ, BỘC	BỘC	removed-non-japanese-sense	PHÓ Chinese-only	Unihan kVietnamese + judgement	high
+共	CỘNG, CUNG	CỘNG	removed-non-japanese-sense	CUNG = 供/恭 senses	Unihan kVietnamese + judgement	high
+異	DỊ, DI	DỊ	removed-non-japanese-sense	DI variant	KANJIDIC2 vietnam + judgement	high
+爆	BẠO, BẠC, BỘC	BẠO, BỘC	removed-non-japanese-sense	BẠC Chinese-only	KANJIDIC2 vietnam + judgement	medium
+選	TUYỂN, TUYẾN	TUYỂN	removed-non-japanese-sense	TUYẾN variant	Unihan kVietnamese + judgement	high
+殿	ĐIỆN, ĐIẾN	ĐIỆN	removed-non-japanese-sense	ĐIẾN Chinese-only	Unihan kVietnamese + judgement	high
+悪	ÁC	ÁC, Ố	wrong-reading	Ố for 'hate' sense (嫌悪, 憎悪)	judgement (KANJIDIC2 meanings/on'yomi)	high
+角	GIÁC, GIỐC	GIÁC	removed-non-japanese-sense	GIỐC Chinese-only	KANJIDIC2 vietnam + judgement	high
+解	GIẢI, GIỚI, GIÁI	GIẢI	removed-non-japanese-sense	GIỚI/GIÁI Chinese senses	Unihan kVietnamese + judgement	high
+购	CẤU		removed-entry	simplified Chinese form; Japanese uses 購	judgement	high
+論	LUẬN, LUÂN	LUẬN	removed-non-japanese-sense	LUÂN = 倫 sense	Unihan kVietnamese + judgement	high
+氏	THỊ, CHI	THỊ	removed-non-japanese-sense	CHI only in 月氏	Unihan kVietnamese + judgement	high
+抵	ĐỂ, CHỈ	ĐỂ	removed-non-japanese-sense	CHỈ Chinese-only	KANJIDIC2 vietnam + judgement	high
+浦	PHỔ, PHỐ	PHỐ	removed-non-japanese-sense	Thiều Chửu: 'ta quen đọc là phố'	Thiều Chửu via hvdic https://hvdic.thivien.net/whv/浦	high
+响	HƯỞNG		removed-entry	simplified Chinese form; Japanese uses 響	judgement	high
+递	ĐỆ		removed-entry	simplified Chinese form; Japanese uses 逓	judgement	high
+后	HẬU, HẤU	HẬU	removed-non-japanese-sense	HẤU variant	Unihan kVietnamese + judgement	high
+伺	TÝ, TỨ	TỨ	removed-non-japanese-sense	Thiều Chửu: 'ta quen đọc là tứ'	Thiều Chửu via hvdic https://hvdic.thivien.net/whv/伺	high
+般	BÀN, BAN, BÁT	BAN, BÁT	removed-non-japanese-sense	一般 (ban), 般若 (bát nhã); BÀN Chinese-only	KANJIDIC2 vietnam + judgement	medium
+搬	BÀN, BAN	BAN	removed-non-japanese-sense	Thiều Chửu: transport sense read ban	Thiều Chửu via hvdic https://hvdic.thivien.net/whv/搬	medium
+弧	HỒ, O	HỒ	removed-non-japanese-sense	O Chinese-only	KANJIDIC2 vietnam + judgement	high
+来	LAI, LÃI	LAI	removed-non-japanese-sense	LÃI = 'reward' (Chinese)	KANJIDIC2 vietnam + judgement	high
+沈	TRẦM, THẨM, TRẤM	TRẦM	removed-non-japanese-sense	THẨM = surname, TRẤM Chinese-only	KANJIDIC2 vietnam + judgement	high
+妻	THÊ, THẾ	THÊ	removed-non-japanese-sense	THẾ = 'marry off' (Chinese)	Unihan kVietnamese + judgement	high
+衰	SUY, SÚY, THÔI	SUY	removed-non-japanese-sense	SÚY/THÔI Chinese-only	Unihan kVietnamese + judgement	high
+衷	TRUNG, TRÚNG	TRUNG	removed-non-japanese-sense	TRÚNG variant	KANJIDIC2 vietnam + judgement	high
+面	DIỆN, MIẾN	DIỆN	removed-non-japanese-sense	MIẾN = simplified 麵	KANJIDIC2 vietnam + judgement	high
+革	CÁCH, CỨC	CÁCH	removed-non-japanese-sense	CỨC Chinese-only	KANJIDIC2 vietnam + judgement	high
+邪	TÀ, DA	TÀ	removed-non-japanese-sense	DA = 耶 sense	Unihan kVietnamese + judgement	high
+番	PHIÊN, PHAN, BA, BÀ	PHIÊN	removed-non-japanese-sense	PHAN/BA/BÀ Chinese-only	Unihan kVietnamese + judgement	high
+藩	PHIÊN, PHAN	PHIÊN	removed-non-japanese-sense	PHAN variant	KANJIDIC2 vietnam + judgement	high
+毛	MAO, MÔ	MAO	removed-non-japanese-sense	MÔ Chinese-only	Unihan kVietnamese + judgement	high
+耗	HÁO, MẠO, MAO, HAO	HAO	removed-non-japanese-sense	HÁO/MẠO/MAO variants	Unihan kVietnamese + judgement	high
+長	TRƯỜNG, TRƯỞNG, TRƯỚNG	TRƯỜNG, TRƯỞNG	removed-non-japanese-sense	TRƯỚNG = 'surplus' (Chinese)	Unihan kVietnamese + judgement	high
+張	TRƯƠNG, TRƯỚNG	TRƯƠNG	removed-non-japanese-sense	TRƯỚNG = 脹 sense	Unihan kVietnamese + judgement	high
+胀	TRƯỚNG		removed-entry	simplified Chinese form; Japanese uses 脹	judgement	high
+禅	THIỆN, THIỀN	THIỀN	removed-non-japanese-sense	THIỆN only in 禅譲	judgement (KANJIDIC2 meanings/on'yomi)	medium
+媛	VIỆN, VIÊN	VIỆN	removed-non-japanese-sense	VIÊN Chinese-only (嬋媛)	KANJIDIC2 vietnam + judgement	medium
+援	VIÊN, VIỆN	VIỆN	removed-non-japanese-sense	VIÊN variant	Unihan kVietnamese + judgement	high
+属	CHÚC, THUỘC, CHÚ	THUỘC	removed-non-japanese-sense	CHÚC/CHÚ = 嘱 senses	judgement (KANJIDIC2 meanings/on'yomi)	high
+逆	NGHỊCH, NGHỊNH	NGHỊCH	removed-non-japanese-sense	NGHỊNH variant	Unihan kVietnamese + judgement	high
+缶	PHỮU, PHẪU, PHŨ	QUÁN, PHẪU	shinjitai-fix	Japanese 缶 = 罐 'can' (quán) + jar radical (phẫu)	Unihan kVietnamese + judgement	medium
+陶	ĐÀO, DAO	ĐÀO	removed-non-japanese-sense	DAO Chinese-only	KANJIDIC2 vietnam + judgement	high
+免	MIỄN, VẤN	MIỄN	removed-non-japanese-sense	VẤN = 絻 sense	Unihan kVietnamese + judgement	high
+虚	HƯ, KHƯ	HƯ	removed-non-japanese-sense	KHƯ variant	Unihan kVietnamese + judgement	high
+慮	LỰ, LƯ	LỰ	removed-non-japanese-sense	LƯ Chinese-only	Unihan kVietnamese + judgement	high
+慶	KHÁNH, KHƯƠNG, KHANH	KHÁNH	removed-non-japanese-sense	KHƯƠNG/KHANH Chinese-only	Unihan kVietnamese + judgement	high
+麗	LỆ, LI	LỆ	removed-non-japanese-sense	LI only in place names	Unihan kVietnamese + judgement	high
+能	NĂNG, NAI, NẠI	NĂNG	removed-non-japanese-sense	NAI/NẠI Chinese-only	Unihan kVietnamese + judgement	high
+振	CHẤN, CHÂN	CHẤN	removed-non-japanese-sense	CHÂN Chinese-only	Unihan kVietnamese + judgement	high
+醜	XÚ, SỬU	XÚ	removed-non-japanese-sense	SỬU Chinese-only	KANJIDIC2 vietnam + judgement	high
+罷	BÃI, BÌ	BÃI	removed-non-japanese-sense	BÌ = 疲 sense	Unihan kVietnamese + judgement	high
+屯	TRUÂN, ĐỒN	ĐỒN	removed-non-japanese-sense	TRUÂN = 'difficulty' hexagram (Chinese)	KANJIDIC2 vietnam + judgement	high
+且	THẢ, THƯ	THẢ	removed-non-japanese-sense	THƯ Chinese-only	Unihan kVietnamese + judgement	high
+丑	SỬU, XÚ	SỬU	removed-non-japanese-sense	XÚ = 醜 simplification	Unihan kVietnamese + judgement	high
+卯	MÃO, MẸO	MÃO	removed-non-japanese-sense	MẸO vernacular	Unihan kVietnamese + judgement	high
+柴	SÀI, TÍ	SÀI	removed-non-japanese-sense	TÍ Chinese-only	Unihan kVietnamese + judgement	high
+些	TA, TÁ	TA	removed-non-japanese-sense	TÁ variant	Unihan kVietnamese + judgement	high
+奄	YỂM, YÊM	YỂM	removed-non-japanese-sense	YÊM variant	KANJIDIC2 vietnam + judgement	high
+竣	THUÂN, THUYÊN	THUÂN	removed-non-japanese-sense	THUYÊN variant	KANJIDIC2 vietnam + judgement	high
+艘	TAO, SƯU	TAO	removed-non-japanese-sense	SƯU variant	KANJIDIC2 vietnam + judgement	high
+畷	rice field ridge path	CHUYẾT	wrong-reading	畷 = chuyết (path between fields); value was English	KANJIDIC2	medium
+綴	CHUẾ, CHUYẾT, XUYẾT	XUYẾT, CHUẾ	wrong-reading	Thiều Chửu: 'ta quen đọc là xuyết'; CHUYẾT = 'forbid'	Thiều Chửu via hvdic https://hvdic.thivien.net/whv/綴	medium
+趨	XU, XÚC	XU	removed-non-japanese-sense	XÚC variant	Unihan kVietnamese + judgement	high
+稽	KÊ, KHỂ	KÊ	removed-non-japanese-sense	KHỂ only in 稽首	KANJIDIC2 vietnam + judgement	high
+采	THẢI, THÁI	THÁI	removed-non-japanese-sense	THẢI variant	KANJIDIC2 vietnam + judgement	medium
+兔	THỎ	THỐ	wrong-reading	Hán Việt of 兔 is thố; THỎ is the native word	judgement (KANJIDIC2 meanings/on'yomi)	medium
+疋	SƠ, NHÃ, THẤT	THẤT, SƠ	removed-non-japanese-sense	counter (thất) and radical/sho (sơ); NHÃ = 雅 sense	KANJIDIC2 vietnam + judgement	medium
+曼	MẠN, MAN	MẠN	removed-non-japanese-sense	MAN variant	KANJIDIC2 vietnam + judgement	high
+卜	BẶC, BỐC	BỐC	removed-non-japanese-sense	BẶC variant	Unihan kVietnamese + judgement	high
+莫	MẠC, MỘ, MẠCH, BÁ	MẠC	removed-non-japanese-sense	MỘ/MẠCH/BÁ Chinese-only	Unihan kVietnamese + judgement	high
+倭	UY, OA, NỤY	OA, NỤY	removed-non-japanese-sense	Thiều Chửu: oa (Japan), 'tục quen đọc là nụy'; UY Chinese-only	Thiều Chửu via hvdic https://hvdic.thivien.net/whv/倭	medium
+仔	TỬ, TỂ	TỬ	removed-non-japanese-sense	TỂ = Cantonese 仔	Unihan kVietnamese + judgement	high
+儲	TRỮ, TRỪ	TRỮ	removed-non-japanese-sense	TRỪ variant	judgement (KANJIDIC2 meanings/on'yomi)	high
+俣	crotch, thigh, groin, (kokuji)	(NGÃ BA)	kokuji	Japanese-made kanji: no Hán Việt reading, Vietnamese meaning in brackets	meaning	n/a
+偲	TI, TAI	TI	removed-non-japanese-sense	Japanese-only sense 'recollect'; TAI = 'bearded' (Chinese)	Thiều Chửu via hvdic https://hvdic.thivien.net/whv/偲	low
+倅	THỐI, TỐT	THỐI	removed-non-japanese-sense	Japanese sense 'son' has no Chinese match; TỐT = 卒 sense	Thiều Chửu via hvdic https://hvdic.thivien.net/whv/倅	low
+冴	NGÀ	NHẠ	wrong-reading	hvdic gives nhạ; NGÀ unattested (冴 = 冱 hộ 'frozen' is another option)	hvdic https://hvdic.thivien.net/whv/冴	low
+凪	calm	(LẶNG GIÓ)	kokuji	Japanese-made kanji: no Hán Việt reading, Vietnamese meaning in brackets	meaning	n/a
+厭	YẾM, ÁP, YÊM, ẤP	YẾM	removed-non-japanese-sense	ÁP/ẤP = 壓/挹 senses; YÊM variant	KANJIDIC2 vietnam + judgement	high
+哨	TIẾU, TIÊU, SÁO	TIẾU	removed-non-japanese-sense	TIÊU/SÁO Chinese-only	KANJIDIC2 vietnam + judgement	high
+咎	CỮU, CAO	CỮU	removed-non-japanese-sense	CAO Chinese-only	KANJIDIC2 vietnam + judgement	high
+咽	YẾT, YẾN, Ế	YẾT	removed-non-japanese-sense	YẾN = 嚥, Ế Chinese senses	KANJIDIC2 vietnam + judgement	high
+噂	ĐỒN	TỖN	wrong-reading	Hán Việt is tổn/tỗn; ĐỒN is a Vietnamese mnemonic ('tin đồn'), not a reading	hvdic https://hvdic.thivien.net/whv/噂	low
+叶	DIỆP, DIẾP, HIỆP	HIỆP	shinjitai-fix	Japanese 叶う = 協 (hiệp); DIỆP = simplified 葉	Thiều Chửu via hvdic https://hvdic.thivien.net/whv/叶	high
+噺	talk, (kokuji)	(CHUYỆN)	kokuji	Japanese-made kanji: no Hán Việt reading, Vietnamese meaning in brackets	meaning	n/a
+唄	BÁI, BỐI	BÁI	removed-non-japanese-sense	Thiều Chửu reads bái (Buddhist chant); BỐI variant	Thiều Chửu via hvdic https://hvdic.thivien.net/whv/唄	medium
+呆	NGỐC, NGAI, BẢO	NGỐC	removed-non-japanese-sense	NGAI variant, BẢO = 保 sense	Unihan kVietnamese + judgement	medium
+喰	eat, drink, receive (a blow), (kokuji)	THỰC	kokuji	喰 = variant of 食 'eat'; value was English	KANJIDIC2	medium
+填	ĐIỀN, TRẦN, ĐIỄN, TRẤN	ĐIỀN	removed-non-japanese-sense	TRẦN/ĐIỄN/TRẤN Chinese-only	Unihan kVietnamese + judgement	high
+姥	MỖ, MỤ	MỖ	removed-non-japanese-sense	MỤ vernacular	KANJIDIC2 vietnam + judgement	medium
+姐	TẢ, THƯ	THƯ	removed-non-japanese-sense	TẢ variant	Unihan kVietnamese + judgement	medium
+屠	ĐỒ, CHƯ	ĐỒ	removed-non-japanese-sense	CHƯ Chinese-only	Unihan kVietnamese + judgement	high
+尻	KHÀO, CỪU	KHÀO	removed-non-japanese-sense	CỪU Chinese-only	KANJIDIC2 vietnam + judgement	high
+屏	BÌNH, BÍNH	BÌNH	removed-non-japanese-sense	BÍNH verb variant	Unihan kVietnamese + judgement	high
+彊	CƯỜNG, CƯỠNG, CƯƠNG	CƯỜNG	removed-non-japanese-sense	CƯỠNG/CƯƠNG variants	KANJIDIC2 vietnam + judgement	high
+粥	CHÚC, DỤC	CHÚC	removed-non-japanese-sense	DỤC = 鬻 sense	KANJIDIC2 vietnam + judgement	high
+扮	PHẪN, BAN, BÁN	BAN	wrong-reading	Thiều Chửu: 打扮 'dress up' read ban; PHẪN Chinese-only	Thiều Chửu via hvdic https://hvdic.thivien.net/whv/扮	medium
+挨	AI, ẢI	AI	removed-non-japanese-sense	ẢI variant	KANJIDIC2 vietnam + judgement	high
+掴	QUẶC, QUÁCH	QUẶC	removed-non-japanese-sense	QUÁCH variant	judgement (KANJIDIC2 meanings/on'yomi)	high
+捻	NIỆP, NIỆM, NẪM	NIỆP	removed-non-japanese-sense	NIỆM/NẪM variants	KANJIDIC2 vietnam + judgement	medium
+撰	SOẠN, TUYỂN, CHUYỂN	SOẠN, TUYỂN	removed-non-japanese-sense	keep TUYỂN: 撰集 'selection'	Unihan kVietnamese + judgement	medium
+摺	TRIỆP, LẠP	TRIỆP	removed-non-japanese-sense	LẠP = 拉 sense	KANJIDIC2 vietnam + judgement	high
+播	BÁ, BẢ	BÁ	removed-non-japanese-sense	BẢ variant	KANJIDIC2 vietnam + judgement	high
+撚	NIÊN, NIỄN, NHIÊN	NHIÊN, NIỄN	wrong-reading	Thiều Chửu: niễn, 'ta quen đọc nhiên'; NIÊN not attested there	Thiều Chửu via hvdic https://hvdic.thivien.net/whv/撚	medium
+撫	PHỦ, MÔ	PHỦ	removed-non-japanese-sense	MÔ = 摸 sense	KANJIDIC2 vietnam + judgement	high
+撒	TÁT, TẢN	TÁT	removed-non-japanese-sense	TẢN variant	Unihan kVietnamese + judgement	high
+捷	TIỆP, THIỆP	TIỆP	removed-non-japanese-sense	THIỆP variant	Unihan kVietnamese + judgement	high
+怜	LIÊN, LÂN	LINH	wrong-reading	Japanese 怜 = clever (怜悧, = 伶 linh); LIÊN/LÂN = simplified 憐	Thiều Chửu via hvdic https://hvdic.thivien.net/whv/怜	medium
+憧	SUNG, TRÁNG	SUNG	removed-non-japanese-sense	TRÁNG Chinese-only (戇憧)	Thiều Chửu via hvdic https://hvdic.thivien.net/whv/憧	medium
+澪	waterway	LINH	wrong-reading	value was English; 澪 = linh	KANJIDIC2	medium
+滉	deep	HOẢNG	wrong-reading	value was English	KANJIDIC2	medium
+漱	SẤU, THẤU	SẤU	removed-non-japanese-sense	THẤU variant	KANJIDIC2 vietnam + judgement	high
+洒	SÁI, TẨY, THỐI	SÁI	removed-non-japanese-sense	TẨY/THỐI Chinese-only	Unihan kVietnamese + judgement	high
+沙	SA, SÁ	SA	removed-non-japanese-sense	SÁ variant	Unihan kVietnamese + judgement	high
+涜	blaspheme	ĐỘC	wrong-reading	涜 = 瀆 'defile' (冒涜 mạo độc); value was English	judgement	high
+溌	sprinkle	BÁT	wrong-reading	溌 = 潑 (活溌 hoạt bát); value was English	judgement	high
+溺	NỊCH, NIỆU	NỊCH	removed-non-japanese-sense	NIỆU = 尿 sense	KANJIDIC2 vietnam + judgement	high
+潅	pour	QUÁN	wrong-reading	潅 = 灌 'pour'; value was English	KANJIDIC2	high
+汰	THÁI, THẢI	THẢI	removed-non-japanese-sense	THÁI variant	Unihan kVietnamese + judgement	high
+湛	TRẠM, ĐAM, THẦM, TIÊM	TRẠM	removed-non-japanese-sense	ĐAM/THẦM/TIÊM Chinese-only	KANJIDIC2 vietnam + judgement	medium
+瀞	pure water	TĨNH	wrong-reading	value was English	KANJIDIC2	medium
+渕	edge	UYÊN	wrong-reading	渕 = 淵; value was English	KANJIDIC2	high
+濡	NHU, NHI	NHU	removed-non-japanese-sense	NHI Chinese-only	KANJIDIC2 vietnam + judgement	high
+狛	lion-dog	BẠC	wrong-reading	value was English	KANJIDIC2	medium
+薙	THẾ, TRĨ	THẾ	removed-non-japanese-sense	TRĨ variant	KANJIDIC2 vietnam + judgement	medium
+蓑	THOA, TOA, TUY	THOA	removed-non-japanese-sense	TOA/TUY Chinese-only	KANJIDIC2 vietnam + judgement	high
+蕩	ĐÃNG, ĐẢNG	ĐÃNG	removed-non-japanese-sense	ĐẢNG variant	Unihan kVietnamese + judgement	high
+蔽	TẾ, PHẤT	TẾ	removed-non-japanese-sense	PHẤT Chinese-only	KANJIDIC2 vietnam + judgement	high
+蓉	DONG, DUNG	DUNG	removed-non-japanese-sense	DONG variant	judgement (KANJIDIC2 meanings/on'yomi)	high
+苅	cutting	NGẢI	wrong-reading	苅 = 刈; value was English	KANJIDIC2	high
+茸	NHUNG, NHŨNG	NHUNG	removed-non-japanese-sense	NHŨNG Chinese-only	KANJIDIC2 vietnam + judgement	high
+蒔	THÌ, THI	THÌ	removed-non-japanese-sense	THI variant	KANJIDIC2 vietnam + judgement	high
+蒼	THƯƠNG, THƯỞNG	THƯƠNG	removed-non-japanese-sense	THƯỞNG Chinese-only	KANJIDIC2 vietnam + judgement	high
+蔚	ÚY, UẤT	UẤT	removed-non-japanese-sense	ÚY only in place names	KANJIDIC2 vietnam + judgement	medium
+辿	follow	SIÊM	wrong-reading	value was English; only KANJIDIC gives Siêm	KANJIDIC2	low
+這	GIÁ, NGHIỆN	GIÁ	removed-non-japanese-sense	Japanese 這う 'crawl' is Japanese-only; NGHIỆN = original 'meet' sense	KANJIDIC2 vietnam + judgement	medium
+遁	ĐỘN, TUẦN	ĐỘN	removed-non-japanese-sense	TUẦN = 循 sense	KANJIDIC2 vietnam + judgement	high
+逢	PHÙNG, BỒNG	PHÙNG	removed-non-japanese-sense	BỒNG Chinese-only	Unihan kVietnamese + judgement	high
+郁	ÚC, UẤT	ÚC	removed-non-japanese-sense	UẤT variant	KANJIDIC2 vietnam + judgement	high
+憑	BẰNG, BẴNG	BẰNG	removed-non-japanese-sense	BẴNG variant	Unihan kVietnamese + judgement	high
+惣	VẬT	TỔNG	shinjitai-fix	Japanese 惣 = 總 'all'; VẬT is a misreading from 物	judgement (KANJIDIC2 meanings/on'yomi)	medium
+晟	THỊNH, THẠNH	THỊNH	removed-non-japanese-sense	THẠNH variant	KANJIDIC2 vietnam + judgement	high
+肛	GIANG, KHANG, XOANG	GIANG	removed-non-japanese-sense	KHANG/XOANG = 腔 senses	KANJIDIC2 vietnam + judgement	high
+腔	KHANG, XOANG	XOANG	removed-non-japanese-sense	KHANG variant	Unihan kVietnamese + judgement	medium
+腫	THŨNG, TRŨNG	THŨNG	removed-non-japanese-sense	TRŨNG variant	Unihan kVietnamese + judgement	high
+枕	CHẨM, CHẤM	CHẨM	removed-non-japanese-sense	CHẤM verb variant	KANJIDIC2 vietnam + judgement	high
+椋	grey starling	LƯƠNG	wrong-reading	value was English	KANJIDIC2	medium
+椅	Y, Ỷ	Ỷ	removed-non-japanese-sense	Y = tree name (Chinese)	KANJIDIC2 vietnam + judgement	high
+桁	HÀNH, HÀNG, HÃNG	HÀNH	removed-non-japanese-sense	beam = hành (屋桁); HÀNG = cangue/bridge, HÃNG = rack	Thiều Chửu via hvdic https://hvdic.thivien.net/whv/桁	medium
+柊	ĐÔNG	CHUNG	wrong-reading	柊 = chung (holly)	hvdic https://hvdic.thivien.net/whv/柊	high
+柚	DỮU, TRỤC	DỮU	removed-non-japanese-sense	TRỤC = loom part (Chinese)	KANJIDIC2 vietnam + judgement	high
+栂	hemlock	(THIẾT SAM)	kokuji	Japanese-made kanji: no Hán Việt reading, Vietnamese meaning in brackets	meaning	n/a
+柾	straight grain	(VÂN THẲNG)	kokuji	Japanese-made kanji: no Hán Việt reading, Vietnamese meaning in brackets	meaning	n/a
+樫	evergreen oak	(SỒI)	kokuji	Japanese-made kanji: no Hán Việt reading, Vietnamese meaning in brackets	meaning	n/a
+棲	TÊ, THÊ	THÊ	removed-non-japanese-sense	TÊ variant	KANJIDIC2 vietnam + judgement	high
+栖	TÊ, THÊ	THÊ	removed-non-japanese-sense	TÊ variant	Unihan kVietnamese + judgement	high
+杷	BA, BÀ	BA	removed-non-japanese-sense	BÀ variant	KANJIDIC2 vietnam + judgement	high
+杖	TRƯỢNG, TRÁNG	TRƯỢNG	removed-non-japanese-sense	TRÁNG variant	Unihan kVietnamese + judgement	high
+椎	CHUY, CHÙY	CHÙY	removed-non-japanese-sense	CHUY variant	judgement (KANJIDIC2 meanings/on'yomi)	medium
+橿	oak	CƯƠNG	wrong-reading	value was English	KANJIDIC2	medium
+杓	TIÊU, THƯỢC	THƯỢC	removed-non-japanese-sense	ladle = thược; TIÊU = handle of Dipper (Chinese)	KANJIDIC2 vietnam + judgement	medium
+槍	THƯƠNG, SANH	THƯƠNG	removed-non-japanese-sense	SANH Chinese-only	Unihan kVietnamese + judgement	high
+柘	CHÁ, GIÁ	CHÁ	removed-non-japanese-sense	GIÁ variant	KANJIDIC2 vietnam + judgement	high
+梱	KHỔN, KHỐN, NGÔN	KHỔN	removed-non-japanese-sense	KHỐN/NGÔN variants	KANJIDIC2 vietnam + judgement	high
+樋	water pipe	THÔNG	wrong-reading	value was English	Unihan	medium
+槻	Zelkova tree	QUY	wrong-reading	value was English	KANJIDIC2	medium
+椙	cedar	(TUYẾT TÙNG)	kokuji	Japanese-made kanji: no Hán Việt reading, Vietnamese meaning in brackets	meaning	n/a
+楕	ellipse	THỎA	wrong-reading	楕 = 橢 'oval'; value was English	KANJIDIC2	medium
+樒	shikimi	MẬT	wrong-reading	value was English	KANJIDIC2	medium
+焚	PHẦN, PHẪN	PHẦN	removed-non-japanese-sense	PHẪN variant	KANJIDIC2 vietnam + judgement	high
+牽	KHIÊN, KHẢN	KHIÊN	removed-non-japanese-sense	KHẢN variant	KANJIDIC2 vietnam + judgement	high
+牝	TẪN, BẪN	TẪN	removed-non-japanese-sense	BẪN variant	KANJIDIC2 vietnam + judgement	high
+瑳	polish	THA	wrong-reading	value was English	KANJIDIC2	medium
+瑚	HÔ, HỒ	HÔ	removed-non-japanese-sense	HỒ variant	Unihan kVietnamese + judgement	high
+痒	DƯƠNG, DƯỠNG, DẠNG	DƯƠNG	removed-non-japanese-sense	Thiều Chửu: dương 'itch'; DẠNG/DƯỠNG = 癢 variants	Thiều Chửu via hvdic https://hvdic.thivien.net/whv/痒	medium
+禦	NGỮ, NGỰ, NHẠ	NGỰ	removed-non-japanese-sense	NGỮ/NHẠ variants	judgement (KANJIDIC2 meanings/on'yomi)	high
+祇	KÌ, CHI	KÌ	removed-non-japanese-sense	CHI = 'only' (=只)	KANJIDIC2 vietnam + judgement	high
+秃	NGỐC, THỐC		removed-entry	simplified Chinese form; Japanese uses 禿	judgement	high
+稔	NHẪM, NẪM	NHẪM	removed-non-japanese-sense	NẪM variant	KANJIDIC2 vietnam + judgement	high
+稜	LĂNG, LẮNG	LĂNG	removed-non-japanese-sense	LẮNG variant	KANJIDIC2 vietnam + judgement	high
+穆	MỤC, MẶC	MỤC	removed-non-japanese-sense	MẶC Chinese-only	KANJIDIC2 vietnam + judgement	high
+竃	kitchen stove	TÁO	wrong-reading	竃 = 竈 'stove' (táo); value was English	judgement	high
+裾	CƯ, CỨ	CƯ	removed-non-japanese-sense	CỨ variant	KANJIDIC2 vietnam + judgement	medium
+袷	GIÁP, KIẾP, KHIẾP	GIÁP	removed-non-japanese-sense	Japanese lined garment = 裌 giáp; KIẾP/KHIẾP Chinese-only	KANJIDIC2 vietnam + judgement	medium
+竿	CAN, CÁN	CAN	removed-non-japanese-sense	CÁN variant	KANJIDIC2 vietnam + judgement	high
+箭	TIẾN, TIỄN	TIỄN	removed-non-japanese-sense	TIẾN variant	Unihan kVietnamese + judgement	high
+篭	cage	LUNG	wrong-reading	篭 = 籠; value was English	KANJIDIC2	high
+箸	TRỨ, TRỢ	TRỢ	removed-non-japanese-sense	chopsticks = trợ (Thiều Chửu); TRỨ = 著 sense	KANJIDIC2 vietnam + judgement	medium
+竺	TRÚC, ĐỐC	TRÚC	removed-non-japanese-sense	ĐỐC Chinese-only	KANJIDIC2 vietnam + judgement	high
+箕	KI, CƠ	KI	removed-non-japanese-sense	Thiều Chửu reads ki	Thiều Chửu via hvdic https://hvdic.thivien.net/whv/箕	medium
+筈	notch	QUÁT	wrong-reading	value was English	KANJIDIC2	medium
+籾	(GẠO)	(THÓC)	kokuji	Japanese-made kanji: no Hán Việt reading, Vietnamese meaning in brackets	meaning	n/a
+綜	TỐNG, TÔNG	TỔNG	wrong-reading	TÔNG variant	judgement (KANJIDIC2 meanings/on'yomi)	high
+绣	sew		removed-entry	simplified Chinese form (value was English 'sew'); Japanese uses 繡	judgement	high
+綺	KHỈ, Ỷ	Ỷ	removed-non-japanese-sense	KHỈ variant	KANJIDIC2 vietnam + judgement	high
+耶	DA, GIA	DA	removed-non-japanese-sense	GIA only in transliteration	KANJIDIC2 vietnam + judgement	medium
+蛰	TRẬP		removed-entry	simplified Chinese form; Japanese uses 蟄	judgement	high
+蝇	fly		removed-entry	simplified Chinese form (value was English 'fly'); Japanese uses 蠅	judgement	high
+蜡	wax	LẠP	wrong-reading	Japanese 蜡 = 蠟 'wax'; value was English	KANJIDIC2	medium
+蛾	NGA, NGHĨ	NGA	removed-non-japanese-sense	NGHĨ = 蟻 sense	KANJIDIC2 vietnam + judgement	high
+諌	admonish	GIÁN	wrong-reading	諌 = 諫; value was English	KANJIDIC2	high
+讃	praise	TÁN	wrong-reading	value was English	KANJIDIC2	high
+諦	ĐẾ, ĐỀ	ĐẾ	removed-non-japanese-sense	ĐỀ variant	KANJIDIC2 vietnam + judgement	high
+詑	deceive	THA	wrong-reading	value was English; 'deceive' sense = tha (also read di)	hvdic https://hvdic.thivien.net/whv/詑	low
+轟	OANH, HOANH	OANH	removed-non-japanese-sense	HOANH variant	KANJIDIC2 vietnam + judgement	high
+輻	PHÚC, BỨC	PHÚC	removed-non-japanese-sense	BỨC variant	KANJIDIC2 vietnam + judgement	high
+貌	MẠO, MỘC	MẠO	removed-non-japanese-sense	MỘC Chinese-only	KANJIDIC2 vietnam + judgement	high
+賎	lowly	TIỆN	wrong-reading	賎 = 賤; value was English	KANJIDIC2	high
+酱	miso		removed-entry	simplified Chinese form (value was English 'miso'); Japanese uses 醬	judgement	high
+醍	THỂ, ĐỀ	ĐỀ	removed-non-japanese-sense	THỂ Chinese-only	KANJIDIC2 vietnam + judgement	high
+麹	malt	KHÚC	wrong-reading	value was English	KANJIDIC2	high
+銚	DIÊU, ĐIỆU, ĐIỀU	ĐIỆU	removed-non-japanese-sense	Thiều Chửu: điệu = pot/kettle (銚子); DIÊU/ĐIỀU other senses	Thiều Chửu via hvdic https://hvdic.thivien.net/whv/銚	medium
+鋲	tack	(ĐINH TÁN)	kokuji	Japanese-made kanji: no Hán Việt reading, Vietnamese meaning in brackets	meaning	n/a
+鑓	spear	(GIÁO)	kokuji	Japanese-made kanji: no Hán Việt reading, Vietnamese meaning in brackets	meaning	n/a
+錆	tarnish	THƯƠNG	wrong-reading	value was English	hvdic https://hvdic.thivien.net/whv/錆	medium
+雫	drop	(GIỌT)	kokuji	Japanese-made kanji: no Hán Việt reading, Vietnamese meaning in brackets	meaning	n/a
+斡	OÁT, QUẢN	OÁT	removed-non-japanese-sense	QUẢN Chinese-only	KANJIDIC2 vietnam + judgement	high
+鞄	BẠC, BÀO	BÀO	removed-non-japanese-sense	BẠC Chinese-only (Japanese-specific 'bag')	KANJIDIC2 vietnam + judgement	medium
+韧	soft		removed-entry	simplified Chinese form (value was English 'soft'); Japanese uses 靭/靱	judgement	high
+頃	KHOẢNH, KHUYNH, KHUỂ	KHOẢNH	removed-non-japanese-sense	KHUYNH/KHUỂ Chinese-only	Unihan kVietnamese + judgement	high
+頚	neck	CẢNH	wrong-reading	頚 = 頸; value was English	KANJIDIC2	high
+飴	DI, TỰ	DI	removed-non-japanese-sense	TỰ = 飼 sense	KANJIDIC2 vietnam + judgement	high
+騨	grey horse	ĐÀ	wrong-reading	騨 = 驒; value was English	KANJIDIC2	medium
+鰯	sardine	(CÁ MÒI)	kokuji	Japanese-made kanji: no Hán Việt reading, Vietnamese meaning in brackets	meaning	n/a
+鮭	KHUÊ, HÀI	KHUÊ	removed-non-japanese-sense	Thiều Chửu: khuê = salmon; HÀI = fish head (Wu dialect)	Thiều Chửu via hvdic https://hvdic.thivien.net/whv/鮭	high
+鯵	mackerel	THAM	wrong-reading	value was English; only KANJIDIC (Tham)	KANJIDIC2	low
+鱈	TUYẾT	(CÁ TUYẾT)	kokuji	Japanese-made kanji: no Hán Việt reading, Vietnamese meaning in brackets	meaning	n/a
+鯖	CHINH, THINH	THANH	wrong-reading	Japanese 鯖 = mackerel (thanh per Nguyễn Quốc Hùng); CHINH/THINH = Chinese dish sense	hvdic https://hvdic.thivien.net/whv/鯖	low
+鰹	bonito	KIÊN	wrong-reading	value was English	KANJIDIC2	medium
+鮨	sushi	NGHỄ	wrong-reading	value was English; hvdic nghễ/quỳ, KANJIDIC Chỉ	hvdic https://hvdic.thivien.net/whv/鮨	low
+鴎	seagull	ÂU	wrong-reading	鴎 = 鷗; value was English	KANJIDIC2	high
+瞑	MINH, MIỄN	MINH	removed-non-japanese-sense	MIỄN Chinese-only	Unihan kVietnamese + judgement	high
+暝	MINH, MÍNH	MINH	removed-non-japanese-sense	MÍNH variant	KANJIDIC2 vietnam + judgement	high
+洩	DUỆ, TIẾT	TIẾT	removed-non-japanese-sense	DUỆ only in 洩洩	KANJIDIC2 vietnam + judgement	high
+慧	TUỆ, HUỆ	TUỆ	removed-non-japanese-sense	HUỆ variant	KANJIDIC2 vietnam + judgement	high
+歪	OAI, OA	OAI	removed-non-japanese-sense	OA variant	KANJIDIC2 vietnam + judgement	high
+鹸	saltiness	KIỀM	wrong-reading	鹸 = 鹼 'alkali' (石鹸); value was English	KANJIDIC2	medium
+燕	YẾN, YÊN	YẾN	removed-non-japanese-sense	YÊN = state name	KANJIDIC2 vietnam + judgement	high
+孟	MẠNH, MÃNG	MẠNH	removed-non-japanese-sense	MÃNG Chinese-only	Unihan kVietnamese + judgement	high
+覗	peep	TỨ	wrong-reading	value was English	KANJIDIC2	medium
+丼	bowl	TỈNH	wrong-reading	value was English; 丼 = variant of 井	hvdic https://hvdic.thivien.net/whv/丼	medium
+於	VU, HU, Ư, Ô	Ư	removed-non-japanese-sense	VU/HU/Ô Chinese-only	Unihan kVietnamese + judgement	high
+鴬	nightingale	OANH	wrong-reading	鴬 = 鶯; value was English	KANJIDIC2	high
+畠	(ĐỒNG)	(RẪY)	kokuji	Japanese-made kanji: no Hán Việt reading, Vietnamese meaning in brackets	meaning	n/a
+丞	THỪA, CHƯNG	THỪA	removed-non-japanese-sense	CHƯNG Chinese-only	Unihan kVietnamese + judgement	high
+膏	CAO, CÁO	CAO	removed-non-japanese-sense	CÁO verb variant	Unihan kVietnamese + judgement	high
+馨	HINH, HẤN	HINH	removed-non-japanese-sense	HẤN Chinese-only	KANJIDIC2 vietnam + judgement	high
+敦	ĐÔN, ĐÔI, ĐỐI, ĐỘN	ĐÔN	removed-non-japanese-sense	ĐÔI/ĐỐI/ĐỘN Chinese-only	Unihan kVietnamese + judgement	high
+躾	MĨ	(DẠY DỖ)	kokuji	Japanese-made kanji: no Hán Việt reading, Vietnamese meaning in brackets	meaning	n/a
+鼾	HÃN, HAN	HÃN	removed-non-japanese-sense	HAN variant	KANJIDIC2 vietnam + judgement	high
+祟	TÚY, TRÚY	TÚY	removed-non-japanese-sense	TRÚY variant	KANJIDIC2 vietnam + judgement	high
+迦	GIÀ, CA	CA	removed-non-japanese-sense	釈迦 Thích Ca; GIÀ variant	KANJIDIC2 vietnam + judgement	medium
+那	NA, NẢ	NA	removed-non-japanese-sense	NẢ variant	Unihan kVietnamese + judgement	high
+牟	MƯU, MÂU	MÂU	removed-non-japanese-sense	釈迦牟尼 Mâu Ni; MƯU variant	Unihan kVietnamese + judgement	medium
+珈	GIÀ	GIA	wrong-reading	珈 = gia (hairpin); GIÀ variant	hvdic https://hvdic.thivien.net/whv/珈	medium
+萬	VẠN, MẶC	VẠN	removed-non-japanese-sense	MẶC only in surname	Unihan kVietnamese + judgement	high
+薗	garden	VIÊN	wrong-reading	薗 = 園; value was English	KANJIDIC2	high
+鋪	PHÔ, PHỐ	PHỐ	removed-non-japanese-sense	PHÔ verb variant	Unihan kVietnamese + judgement	medium
+龍	LONG, SỦNG	LONG	removed-non-japanese-sense	SỦNG = 寵 sense	Unihan kVietnamese + judgement	high
+彙	VỊ, VỰNG, HỐI	VỰNG	removed-non-japanese-sense	VỊ/HỐI variants	KANJIDIC2 vietnam + judgement	high
+亨	HANH, HƯỞNG, PHANH	HANH	removed-non-japanese-sense	HƯỞNG/PHANH = 享/烹 senses	Unihan kVietnamese + judgement	high
+梧	NGÔ, NGỘ	NGÔ	removed-non-japanese-sense	NGỘ Chinese-only	KANJIDIC2 vietnam + judgement	high
+掟	law	ĐỊNH	wrong-reading	value was English; hvdic định	hvdic https://hvdic.thivien.net/whv/掟	low
+恣	TỨ, THƯ	TỨ	removed-non-japanese-sense	THƯ Chinese-only	KANJIDIC2 vietnam + judgement	high
+楷	GIAI, KHẢI	KHẢI	removed-non-japanese-sense	GIAI = tree name (Chinese)	KANJIDIC2 vietnam + judgement	high
+鬱	ÚC, UẤT	UẤT	removed-non-japanese-sense	ÚC = place name	KANJIDIC2 vietnam + judgement	high
+籠	LUNG, LỘNG	LUNG	removed-non-japanese-sense	LỘNG variant	KANJIDIC2 vietnam + judgement	high
+乎	HỒ, HÔ	HỒ	removed-non-japanese-sense	HÔ variant	Unihan kVietnamese + judgement	high
+乘	THỪA, THẶNG	THỪA	removed-non-japanese-sense	THẶNG = chariot counter (Chinese)	KANJIDIC2 vietnam + judgement	high
+來	LAI, LÃI	LAI	removed-non-japanese-sense	LÃI = 'reward' (Chinese)	Unihan kVietnamese + judgement	high
+傳	TRUYỆN, TRUYỀN, TRUYẾN	TRUYỀN, TRUYỆN	removed-non-japanese-sense	transmit (truyền), biography 伝記 (truyện); TRUYẾN Chinese-only	Unihan kVietnamese + judgement	medium
+價	GIÁ, GIỚI	GIÁ	removed-non-japanese-sense	GIỚI Chinese-only	Unihan kVietnamese + judgement	high
+兒	NHI, NGHÊ	NHI	removed-non-japanese-sense	NGHÊ only as surname	KANJIDIC2 vietnam + judgement	high
+其	KÌ, KÍ, KI	KÌ	removed-non-japanese-sense	KÍ/KI particle variants	Unihan kVietnamese + judgement	high
+凉	LƯƠNG, LƯỢNG	LƯƠNG	removed-non-japanese-sense	LƯỢNG variant	KANJIDIC2 vietnam + judgement	high
+卷	QUYỂN, QUYẾN, QUYỀN	QUYỂN	removed-non-japanese-sense	QUYẾN/QUYỀN Chinese-only	Unihan kVietnamese + judgement	high
+單	ĐAN, THIỀN, THIỆN	ĐƠN	wrong-reading	standard modern reading đơn; ĐAN old variant; THIỀN/THIỆN Chinese-only	Unihan kVietnamese + judgement	medium
+圈	QUYỂN, KHUYÊN	QUYỂN	removed-non-japanese-sense	KHUYÊN = circle mark	judgement (KANJIDIC2 meanings/on'yomi)	high
+塙	CAO	XÁC	wrong-reading	塙 = xác (hard ground); CAO unattested	hvdic https://hvdic.thivien.net/whv/塙	medium
+壘	LŨY, LUẬT	LŨY	removed-non-japanese-sense	LUẬT Chinese-only	KANJIDIC2 vietnam + judgement	high
+奧	ÁO, ÚC	ÁO	removed-non-japanese-sense	ÚC = 澳 sense	Unihan kVietnamese + judgement	high
+娩	VÃN, MIỄN	MIỄN	removed-non-japanese-sense	VÃN Chinese-only	KANJIDIC2 vietnam + judgement	high
+將	TƯƠNG, THƯƠNG, TƯỚNG	TƯƠNG, TƯỚNG	removed-non-japanese-sense	THƯƠNG Chinese-only	Unihan kVietnamese + judgement	high
+帶	ĐÁI	ĐỚI	wrong-reading	align with 帯 (熱帯 nhiệt đới); ĐÁI variant	judgement (KANJIDIC2 meanings/on'yomi)	medium
+廣	QUẢNG, QUÁNG	QUẢNG	removed-non-japanese-sense	QUÁNG Chinese-only	Unihan kVietnamese + judgement	high
+廳	THÍNH, SẢNH	SẢNH	removed-non-japanese-sense	THÍNH Chinese-only	KANJIDIC2 vietnam + judgement	high
+從	TÒNG, TỤNG, THUNG, TÚNG, TUNG, TÙNG	TÙNG, TÒNG	removed-non-japanese-sense	TỤNG/THUNG/TÚNG/TUNG Chinese-only	Unihan kVietnamese + judgement	medium
+徠	LAI, LẠI	LAI	removed-non-japanese-sense	LẠI verb variant	KANJIDIC2 vietnam + judgement	high
+徵	TRƯNG, CHỦY, TRỪNG, CHINH	TRƯNG	removed-non-japanese-sense	CHỦY/TRỪNG/CHINH Chinese-only	Unihan kVietnamese + judgement	high
+恆	HẰNG, CẮNG, CĂNG	HẰNG	removed-non-japanese-sense	CẮNG/CĂNG = 亙 senses	judgement (KANJIDIC2 meanings/on'yomi)	high
+惡	ÁC, Ố, Ô	ÁC, Ố	removed-non-japanese-sense	ÁC = bad, Ố = hate (嫌悪); Ô Chinese-only	Unihan kVietnamese + judgement	high
+應	ỨNG, ƯNG	ỨNG	removed-non-japanese-sense	ƯNG verb variant	Unihan kVietnamese + judgement	high
+戲	HÍ, HÔ, HUY	HÍ	removed-non-japanese-sense	HÔ/HUY Chinese-only	Unihan kVietnamese + judgement	high
+拂	PHẤT, BẬT, PHẬT	PHẤT	removed-non-japanese-sense	BẬT/PHẬT Chinese-only	Unihan kVietnamese + judgement	high
+拔	BẠT, BỘI	BẠT	removed-non-japanese-sense	BỘI Chinese-only	Unihan kVietnamese + judgement	high
+捲	QUYỂN, QUYỀN	QUYỂN	removed-non-japanese-sense	QUYỀN Chinese-only	KANJIDIC2 vietnam + judgement	high
+搖	DIÊU, DAO	DAO	removed-non-japanese-sense	DIÊU variant	judgement (KANJIDIC2 meanings/on'yomi)	high
+搜	SƯU, SẢO	SƯU	removed-non-japanese-sense	SẢO Chinese-only	Unihan kVietnamese + judgement	high
+摑	QUẶC, QUÁCH	QUẶC	removed-non-japanese-sense	QUÁCH variant	judgement (KANJIDIC2 meanings/on'yomi)	high
+收	THU, THÚ	THU	removed-non-japanese-sense	THÚ Chinese-only	Unihan kVietnamese + judgement	high
+昊	HẠO, HIỆU	HẠO	removed-non-japanese-sense	HIỆU Chinese-only	KANJIDIC2 vietnam + judgement	high
+晄	clear	HOẢNG	wrong-reading	晄 = 晃; value was English	KANJIDIC2	medium
+條	ĐIỀU, THIÊU, ĐIÊU	ĐIỀU	removed-non-japanese-sense	THIÊU/ĐIÊU Chinese-only	Unihan kVietnamese + judgement	high
+樂	NHẠC, LẠC, NHẠO	LẠC, NHẠC	removed-non-japanese-sense	NHẠO = 'love' (Chinese)	Unihan kVietnamese + judgement	high
+橙	CHANH, ĐẮNG	CHANH	removed-non-japanese-sense	ĐẮNG vernacular	Unihan kVietnamese + judgement	high
+橫	HOÀNH, HOẠNH, QUÁNG	HOÀNH	removed-non-japanese-sense	HOẠNH/QUÁNG Chinese-only	judgement (KANJIDIC2 meanings/on'yomi)	high
+櫂	TRẠO, TRẠC	TRẠO	removed-non-japanese-sense	TRẠC variant	KANJIDIC2 vietnam + judgement	high
+每	MỖI, MÔI	MỖI	removed-non-japanese-sense	MÔI variant	Unihan kVietnamese + judgement	high
+氣	KHÍ, KHẤT	KHÍ	removed-non-japanese-sense	KHẤT = 乞 sense	Unihan kVietnamese + judgement	high
+渴	KHÁT, KIỆT	KHÁT	removed-non-japanese-sense	KIỆT Chinese-only	Unihan kVietnamese + judgement	high
+湘	TƯƠNG, SƯƠNG	TƯƠNG	removed-non-japanese-sense	SƯƠNG variant	Unihan kVietnamese + judgement	high
+溫	ÔN, UẨN	ÔN	removed-non-japanese-sense	UẨN = 蘊 sense	judgement (KANJIDIC2 meanings/on'yomi)	high
+濕	THẤP, CHẬP	THẤP	removed-non-japanese-sense	CHẬP Chinese-only	Unihan kVietnamese + judgement	high
+燒	THIÊU, THIẾU	THIÊU	removed-non-japanese-sense	THIẾU variant	Unihan kVietnamese + judgement	high
+爭	TRANH, TRÁNH	TRANH	removed-non-japanese-sense	TRÁNH verb variant	Unihan kVietnamese + judgement	high
+盡	TẬN, TẪN	TẬN	removed-non-japanese-sense	TẪN variant	Unihan kVietnamese + judgement	high
+禪	THIỆN, THIỀN	THIỀN	removed-non-japanese-sense	THIỆN only in 禅譲	KANJIDIC2 vietnam + judgement	medium
+稟	BẨM, LẪM	BẨM	removed-non-japanese-sense	LẪM Chinese-only	KANJIDIC2 vietnam + judgement	high
+穰	NHƯƠNG, NHƯỠNG	NHƯƠNG	removed-non-japanese-sense	NHƯỠNG variant	KANJIDIC2 vietnam + judgement	high
+緣	DUYẾN, DUYÊN	DUYÊN	removed-non-japanese-sense	DUYẾN variant	Unihan kVietnamese + judgement	high
+縣	HUYỀN, HUYỆN	HUYỆN	removed-non-japanese-sense	HUYỀN = 懸 sense	Unihan kVietnamese + judgement	high
+縱	TÚNG, TỔNG, TUNG	TUNG, TÚNG	removed-non-japanese-sense	vertical (tung) and indulge (túng); TỔNG Chinese-only	Unihan kVietnamese + judgement	medium
+與	DỮ, DỰ, DƯ	DỮ, DỰ	removed-non-japanese-sense	DƯ = particle (Chinese)	Unihan kVietnamese + judgement	medium
+蔣	TƯƠNG, TƯỞNG	TƯỞNG	removed-non-japanese-sense	surname Tưởng; TƯƠNG = plant (Chinese)	judgement (KANJIDIC2 meanings/on'yomi)	medium
+虛	HƯ, KHƯ	HƯ	removed-non-japanese-sense	KHƯ variant	judgement (KANJIDIC2 meanings/on'yomi)	high
+蠟	LẠP, CHÁ	LẠP	removed-non-japanese-sense	CHÁ Chinese-only	judgement (KANJIDIC2 meanings/on'yomi)	high
+轉	CHUYỂN, CHUYẾN	CHUYỂN	removed-non-japanese-sense	CHUYẾN verb variant	Unihan kVietnamese + judgement	high
+齊	TỀ, TƯ, TRAI	TỀ	removed-non-japanese-sense	TƯ/TRAI = 齋/資 senses	KANJIDIC2 vietnam + judgement	high
+盧	LÔ, LƯ	LÔ	removed-non-japanese-sense	LƯ variant	KANJIDIC2 vietnam + judgement	high
+嶌	island	ĐẢO	wrong-reading	嶌 = 島; value was English	KANJIDIC2	high
+焉	YÊN, DIÊN	YÊN	removed-non-japanese-sense	DIÊN Chinese-only	KANJIDIC2 vietnam + judgement	high
+尹	DUẪN, DOÃN	DOÃN	removed-non-japanese-sense	DUẪN variant	Unihan kVietnamese + judgement	high
+瀋	TRẦM, THẨM, TRẤM	THẨM	removed-non-japanese-sense	TRẦM/TRẤM Chinese-only	KANJIDIC2 vietnam + judgement	high
+蒋	TƯƠNG, TƯỞNG	TƯỞNG	removed-non-japanese-sense	surname Tưởng	judgement (KANJIDIC2 meanings/on'yomi)	medium
+鵠	HỘC, CỐC	HỘC	removed-non-japanese-sense	CỐC = target sense (Chinese)	KANJIDIC2 vietnam + judgement	high
+蔡	THÁI, SÁI, TÁT	THÁI	removed-non-japanese-sense	SÁI/TÁT Chinese-only	KANJIDIC2 vietnam + judgement	high
+咸	HÀM, GIẢM	HÀM	removed-non-japanese-sense	GIẢM Chinese-only	KANJIDIC2 vietnam + judgement	high
+薔	SẮC, TƯỜNG	TƯỜNG	removed-non-japanese-sense	SẮC = water pepper (Chinese)	KANJIDIC2 vietnam + judgement	high
+彭	BÀNH, BANG, BÀNG	BÀNH	removed-non-japanese-sense	BANG/BÀNG Chinese-only	Unihan kVietnamese + judgement	high
+蓼	LIỆU, LỤC	LIỄU	wrong-reading	liễu = water pepper; LỤC = 'tall' (Chinese)	Thiều Chửu via hvdic https://hvdic.thivien.net/whv/蓼	medium
+鉾	halberd	MÂU	wrong-reading	value was English	KANJIDIC2	medium
+塡	ĐIỀN, TRẦN, ĐIỄN, TRẤN	ĐIỀN	removed-non-japanese-sense	TRẦN/ĐIỄN/TRẤN Chinese-only	judgement (KANJIDIC2 meanings/on'yomi)	high
+𠮟	𠮟	SẤT	wrong-reading	𠮟 = 叱 'scold'; value was the character itself	Unihan	high
+咋	TRÁCH, TRÁ	TRÁCH	removed-non-japanese-sense	TRÁ = 'temporary' (Chinese)	Thiều Chửu via hvdic https://hvdic.thivien.net/whv/咋	medium
+覃	ĐÀM, DIỄM	ĐÀM	removed-non-japanese-sense	DIỄM Chinese-only	KANJIDIC2 vietnam + judgement	high
+炽	SÍ		removed-entry	simplified Chinese form; Japanese uses 熾	judgement	high
+熨	UẤT, ÚY	UẤT	removed-non-japanese-sense	Thiều Chửu: uất = ironing; ÚY = hot compress	Thiều Chửu via hvdic https://hvdic.thivien.net/whv/熨	medium
+蔟	THỐC, THẤU	THỐC	removed-non-japanese-sense	THẤU Chinese-only	KANJIDIC2 vietnam + judgement	high
+縷	LŨ, LÂU	LŨ	removed-non-japanese-sense	LÂU Chinese-only	KANJIDIC2 vietnam + judgement	high
+罠	trap	MÂN	wrong-reading	value was English	KANJIDIC2	medium
+隕	VẪN, VIÊN	VẪN	removed-non-japanese-sense	VIÊN Chinese-only	KANJIDIC2 vietnam + judgement	high
+腱	KIỆN, KIÊN	KIỆN	removed-non-japanese-sense	KIÊN variant	KANJIDIC2 vietnam + judgement	high
+扁	BIỂN, THIÊN	BIỂN	removed-non-japanese-sense	THIÊN only in 扁舟	Unihan kVietnamese + judgement	high
+泄	TIẾT, DUỆ	TIẾT	removed-non-japanese-sense	DUỆ only in 泄泄	KANJIDIC2 vietnam + judgement	high
+蛯	shrimp	(TÔM)	kokuji	Japanese-made kanji: no Hán Việt reading, Vietnamese meaning in brackets	meaning	n/a
+紆	HU, U	HU	removed-non-japanese-sense	U alternative reading	Thiều Chửu via hvdic https://hvdic.thivien.net/whv/紆	medium
+糀	malt	(MEN)	kokuji	Japanese-made kanji: no Hán Việt reading, Vietnamese meaning in brackets	meaning	n/a
+獏	tapir	MẠC	wrong-reading	value was English; hvdic mô/mạc	hvdic https://hvdic.thivien.net/whv/獏	low
+櫃	QUỸ, CỰ	QUỸ	removed-non-japanese-sense	CỰ variant	KANJIDIC2 vietnam + judgement	high
+飫	Ứ, ỐC	Ứ	removed-non-japanese-sense	ỐC Chinese-only	KANJIDIC2 vietnam + judgement	high
+軋	YẾT, LOÁT	YẾT	removed-non-japanese-sense	Thiều Chửu: yết = grind/creak	Thiều Chửu via hvdic https://hvdic.thivien.net/whv/軋	medium
+滔	THAO, ĐÀO	THAO	removed-non-japanese-sense	ĐÀO Chinese-only	Unihan kVietnamese + judgement	high
+揉	NHU, NHỤ	NHU	removed-non-japanese-sense	NHỤ variant	KANJIDIC2 vietnam + judgement	high
+鑚	fire	TOẢN	wrong-reading	鑚 = 鑽; value was English	KANJIDIC2	medium
+羹	CANH, LANG	CANH	removed-non-japanese-sense	LANG Chinese-only	KANJIDIC2 vietnam + judgement	high
+箙	quiver	PHỤC	wrong-reading	value was English	KANJIDIC2	medium
+幇	help	BANG	wrong-reading	幇 = 幫; value was English	KANJIDIC2	high
+嵜	steep	KHI	wrong-reading	嵜 = 崎 (map: KHI); value was English	judgement	medium
+咄	ĐỐT, ĐOÁT	ĐỐT	removed-non-japanese-sense	ĐOÁT variant	KANJIDIC2 vietnam + judgement	high
+佗	ĐÀ, THA	ĐÀ	removed-non-japanese-sense	Japanese 佗 = 侘 (wabi); THA = 他 sense	Thiều Chửu via hvdic https://hvdic.thivien.net/whv/佗	low
+隋	TÙY, ĐỌA	TÙY	removed-non-japanese-sense	ĐỌA = 墮 sense	KANJIDIC2 vietnam + judgement	high
+陜	XIỂM, THIỂM	HIỆP	wrong-reading	Japanese 陜 = 'narrow' (hiệp); XIỂM/THIỂM belong to 陝 (Shaanxi)	hvdic https://hvdic.thivien.net/whv/陜	medium
+蛛	CHU, THÙ	THÙ	removed-non-japanese-sense	CHU variant	KANJIDIC2 vietnam + judgement	medium
+虻	gadfly	MANH	wrong-reading	value was English	KANJIDIC2	high
+蘊	UẨN, UẤN	UẨN	removed-non-japanese-sense	UẤN variant	KANJIDIC2 vietnam + judgement	high
+臺	THAI, ĐÀI, DI	ĐÀI	removed-non-japanese-sense	THAI/DI belong to 台, not 臺	KANJIDIC2 vietnam + judgement	high
+缨	ANH		removed-entry	simplified Chinese form; Japanese uses 纓	judgement	high
+筬	reed		removed-entry	no attested reading found; value was English	judgement	low
+矮	ẢI, NỤY	ẢI	removed-non-japanese-sense	NỤY = 倭 sense	KANJIDIC2 vietnam + judgement	high
+瞞	MAN, MÔN	MAN	removed-non-japanese-sense	MÔN Chinese-only	Unihan kVietnamese + judgement	high
+殷	ÂN, AN, ẨN	ÂN	removed-non-japanese-sense	AN/ẨN Chinese-only	Unihan kVietnamese + judgement	high
+欅	keyaki	CỬ	wrong-reading	value was English	KANJIDIC2	medium
+斂	LIỄM, LIỆM	LIỄM	removed-non-japanese-sense	LIỆM = 殮 sense	KANJIDIC2 vietnam + judgement	high
+攘	NHƯƠNG, NHƯỠNG	NHƯƠNG	removed-non-japanese-sense	NHƯỠNG variant	KANJIDIC2 vietnam + judgement	high
+拮	KIẾT, CÁT, KIỆT	KIẾT	removed-non-japanese-sense	Thiều Chửu: kiết (拮据); CÁT colloquial, KIỆT other sense	Thiều Chửu via hvdic https://hvdic.thivien.net/whv/拮	medium
+拗	ẢO, ÁO, HÚC	ÁO	removed-non-japanese-sense	Thiều Chửu: áo (執拗 'stubborn'); ẢO/HÚC other senses	Thiều Chửu via hvdic https://hvdic.thivien.net/whv/拗	medium
+帚	TRỬU, CHỬU	TRỬU	removed-non-japanese-sense	CHỬU variant	KANJIDIC2 vietnam + judgement	high
+鰤	yellowtail	SƯ	wrong-reading	value was English	KANJIDIC2	medium
+鰊	herring	LIÊM	wrong-reading	value was English; only KANJIDIC	KANJIDIC2	low
+髷	topknot	KHÚC	wrong-reading	value was English	KANJIDIC2	medium
+靱	soft	NHẬN	wrong-reading	靱 = 靭 'tough'; value was English	judgement	medium
+雍	UNG, ÚNG	UNG	removed-non-japanese-sense	ÚNG variant	KANJIDIC2 vietnam + judgement	high
+鐙	ĐĂNG, ĐẶNG	ĐĂNG	removed-non-japanese-sense	ĐẶNG variant	KANJIDIC2 vietnam + judgement	high
+鐔	sword guard	TẦM	wrong-reading	value was English; hvdic thiền/tầm	hvdic https://hvdic.thivien.net/whv/鐔	low
+鎗	SANH, THƯƠNG, SANG	THƯƠNG	removed-non-japanese-sense	SANH/SANG = sound of metal (Chinese)	Unihan kVietnamese + judgement	high
+鎔	DONG, DUNG	DUNG	removed-non-japanese-sense	DONG variant	KANJIDIC2 vietnam + judgement	high
+醂	bleach	LÂM	wrong-reading	value was English	KANJIDIC2	medium
+躙	trample	LẬN	wrong-reading	躙 = 躪 (蹂躙); value was English	judgement	medium
+蹂	NHỰU, NHU	NHỰU	removed-non-japanese-sense	NHU variant	KANJIDIC2 vietnam + judgement	high
+讀	ĐỘC, ĐẬU	ĐỘC	removed-non-japanese-sense	ĐẬU only in 句讀	Unihan kVietnamese + judgement	high
+謐	MẬT, MỊCH	MỊCH	removed-non-japanese-sense	MẬT variant	KANJIDIC2 vietnam + judgement	high
+襷	cord	(DÂY QUÀNG)	kokuji	Japanese-made kanji: no Hán Việt reading, Vietnamese meaning in brackets	meaning	n/a
+袰	hood	(ÁO CHOÀNG)	kokuji	Japanese-made kanji: no Hán Việt reading, Vietnamese meaning in brackets	meaning	n/a
+葯	ƯỚC, DƯỢC, ĐIẾU	ƯỚC	removed-non-japanese-sense	Japanese 葯 = anther (ước); DƯỢC = simplified 藥, ĐIẾU = 'tie'	Thiều Chửu via hvdic https://hvdic.thivien.net/whv/葯	high
+莚	straw mat	DIÊN	wrong-reading	莚 = 筵 'mat'; value was English	KANJIDIC2	medium
+茹	NHƯ, NHỰ	NHƯ	removed-non-japanese-sense	NHỰ verb variant	KANJIDIC2 vietnam + judgement	high
+茲	TƯ, TỪ	TƯ	removed-non-japanese-sense	TỪ only in 龜茲	KANJIDIC2 vietnam + judgement	high
+舫	PHẢNG, PHANG	PHẢNG	removed-non-japanese-sense	PHANG variant	KANJIDIC2 vietnam + judgement	high
+膣	vagina	TRẤT	wrong-reading	value was English	KANJIDIC2	medium
+腟	vagina	TRẤT	wrong-reading	variant of 膣; value was English	judgement	medium
+罹	LI, DUY	LI	removed-non-japanese-sense	DUY Chinese-only	KANJIDIC2 vietnam + judgement	high
+繚	LIÊU	LIỄU	wrong-reading	繚 = liễu	Thiều Chửu via hvdic https://hvdic.thivien.net/whv/繚	high
+綏	TUY, THỎA	TUY	removed-non-japanese-sense	THỎA Chinese-only	KANJIDIC2 vietnam + judgement	high
+粂	proper name		kokuji	kokuji; hvdic and KANJIDIC give trai; value was English	hvdic https://hvdic.thivien.net/whv/粂	low
+箟	bamboo	CÔN	wrong-reading	value was English	hvdic https://hvdic.thivien.net/whv/箟	low
+箒	TRỬU, CHỬU	TRỬU	removed-non-japanese-sense	CHỬU variant	KANJIDIC2 vietnam + judgement	high
+筧	KIÊN	KIỂN	wrong-reading	tone error (KIÊN)	hvdic https://hvdic.thivien.net/whv/筧	high
+碆	arrowhead	BA	wrong-reading	value was English	hvdic https://hvdic.thivien.net/whv/碆	low
+砿	ore	KHOÁNG	wrong-reading	砿 = 礦/鉱; value was English	KANJIDIC2	high
+癈	chronic illness	PHẾ	wrong-reading	癈 = 廢; value was English	KANJIDIC2	high
+甞	taste	THƯỜNG	wrong-reading	甞 = 嘗; value was English	KANJIDIC2	high
+珎	rare	TRÂN	wrong-reading	珎 = 珍; value was English	KANJIDIC2	high
+燵	foot warmer	(LÒ SƯỞI)	kokuji	Japanese-made kanji: no Hán Việt reading, Vietnamese meaning in brackets	meaning	n/a
+燗	warming sake	LAN	wrong-reading	value was English	KANJIDIC2	medium
+淺	THIỂN, TIÊN	THIỂN	removed-non-japanese-sense	TIÊN = onomatopoeia	Unihan kVietnamese + judgement	high
+涎	TIÊN, DIỆN, DUYÊN	TIÊN	removed-non-japanese-sense	Thiều Chửu: thùy tiên 垂涎; DIỆN/DUYÊN other senses	Thiều Chửu via hvdic https://hvdic.thivien.net/whv/涎	medium
+洙	THÙ, CHU	THÙ	removed-non-japanese-sense	CHU variant	KANJIDIC2 vietnam + judgement	high
+沁	THẤM, SẤM	THẤM	removed-non-japanese-sense	SẤM variant	KANJIDIC2 vietnam + judgement	high
+樸	PHÁC, BỐC	PHÁC	removed-non-japanese-sense	BỐC Chinese-only	Unihan kVietnamese + judgement	high
+棹	TRẠO, TRÁC	TRẠO	removed-non-japanese-sense	TRÁC = 桌 sense	KANJIDIC2 vietnam + judgement	high
+棣	LỆ, ĐẠI, THẾ, ĐỆ	LỆ	removed-non-japanese-sense	Thiều Chửu: lệ = flowering almond; ĐẠI/THẾ/ĐỆ other senses	Thiều Chửu via hvdic https://hvdic.thivien.net/whv/棣	medium
+棗	TẢO, TÁO	TÁO	removed-non-japanese-sense	TẢO variant	Unihan kVietnamese + judgement	high
+栫	weir	TIẾN	wrong-reading	value was English; only KANJIDIC	KANJIDIC2	low
+杳	YỂU, LIỂU	YỂU	removed-non-japanese-sense	LIỂU Chinese-only	KANJIDIC2 vietnam + judgement	high
+會	HỘI, CỐI	HỘI	removed-non-japanese-sense	CỐI Chinese-only	Unihan kVietnamese + judgement	high
+摸	MẠC, MÔ	MÔ	removed-non-japanese-sense	MẠC variant	KANJIDIC2 vietnam + judgement	high
+愾	HI, KHÁI, KHẢI, HẤT	KHÁI	removed-non-japanese-sense	HI/KHẢI/HẤT Chinese-only	KANJIDIC2 vietnam + judgement	high
+廠	XƯỞNG, HÁN	XƯỞNG	removed-non-japanese-sense	HÁN Chinese-only	Unihan kVietnamese + judgement	high
+屓	strength	HÍ	wrong-reading	value was English (贔屓 bí hí)	KANJIDIC2	medium
+姶	quiet	ẤP	wrong-reading	value was English; hvdic hấp/ấp	hvdic https://hvdic.thivien.net/whv/姶	low
+冲	TRÙNG, XUNG	XUNG	removed-non-japanese-sense	TRÙNG variant	KANJIDIC2 vietnam + judgement	high
+傅	PHÓ, PHỤ	PHÓ	removed-non-japanese-sense	PHỤ = 付 sense	Unihan kVietnamese + judgement	high
+假	GIẢ, GIÁ	GIẢ	removed-non-japanese-sense	GIÁ = 'leave' (Chinese)	KANJIDIC2 vietnam + judgement	high
+踝	HÕA, KHỎA	KHỎA	removed-non-japanese-sense	HÕA variant	KANJIDIC2 vietnam + judgement	high
+鯆	BÔ	PHÔ	wrong-reading	鯆 = phô	hvdic https://hvdic.thivien.net/whv/鯆	medium
+鮠	NGÔI, NGUY	NGÔI	removed-non-japanese-sense	NGUY variant	KANJIDIC2 vietnam + judgement	medium
+営		DOANH	added-missing	missing jōyō; Japanese form of 營	Unihan/KANJIDIC2	high
+閲		DUYỆT	added-missing	missing jōyō	Unihan	high
+貨		HÓA	added-missing	missing jōyō	Unihan	high
+賀		HẠ	added-missing	missing jōyō	Unihan	high
+閣		CÁC	added-missing	missing jōyō	Unihan	high
+換		HOÁN	added-missing	missing jōyō	KANJIDIC2	high
+響		HƯỞNG	added-missing	missing jōyō	KANJIDIC2	high
+勲		HUÂN	added-missing	missing jōyō	KANJIDIC2	high
+薫		HUÂN	added-missing	missing jōyō	KANJIDIC2	high
+顕		HIỂN	added-missing	missing jōyō	KANJIDIC2	high
+購		CẤU	added-missing	missing jōyō	KANJIDIC2	high
+紺		CÁM	added-missing	missing jōyō	KANJIDIC2	high
+詐		TRÁ	added-missing	missing jōyō	Unihan	high
+債		TRÁI	added-missing	missing jōyō	Unihan	high
+賜		TỨ	added-missing	missing jōyō	KANJIDIC2	high
+傷		THƯƠNG	added-missing	missing jōyō	Unihan	high
+償		THƯỜNG	added-missing	missing jōyō	KANJIDIC2	high
+責		TRÁCH	added-missing	missing jōyō	Unihan	high
+設		THIẾT	added-missing	missing jōyō	KANJIDIC2	high
+訴		TỐ	added-missing	missing jōyō	Unihan	high
+掃		TẢO	added-missing	missing jōyō	Unihan	high
+貸		THẢI	added-missing	missing jōyō	KANJIDIC2	high
+賃		NHẪM	added-missing	missing jōyō	KANJIDIC2	high
+逓		ĐỆ	added-missing	missing jōyō; = 遞	KANJIDIC2	high
+徹		TRIỆT	added-missing	missing jōyō	Unihan	high
+伝		TRUYỀN, TRUYỆN	added-missing	missing jōyō; = 傳 transmit / biography (伝記)	Unihan (傳)	high
+凍		ĐÔNG, ĐỐNG	added-missing	missing jōyō; Unihan đông, KANJIDIC Đống (same sense)	Unihan/KANJIDIC2	medium
+謄		ĐẰNG	added-missing	missing jōyō	KANJIDIC2	high
+罰		PHẠT	added-missing	missing jōyō	Unihan	high
+閥		PHIỆT	added-missing	missing jōyō	KANJIDIC2	high
+譜		PHỔ, PHẢ	added-missing	missing jōyō; score (phổ), genealogy 系譜 (phả)	Unihan/KANJIDIC2	medium
+復		PHỤC	added-missing	missing jōyō	KANJIDIC2	high
+幣		TỆ	added-missing	missing jōyō	KANJIDIC2	high
+欄		LAN	added-missing	missing jōyō	KANJIDIC2	high
+椛		(LÁ PHONG)	kokuji	Japanese-made kanji: no Hán Việt reading, Vietnamese meaning in brackets	meaning	n/a
+錘		CHÙY	added-missing	missing jinmeiyō	KANJIDIC2	high
+脹		TRƯỚNG	added-missing	missing jinmeiyō	Unihan	high
+兎		THỐ	added-missing	missing jinmeiyō; Hán Việt thố (KANJIDIC gives native 'Thỏ')	judgement	medium
+壽		THỌ	added-missing	missing jinmeiyō	Unihan	high
+敍		TỰ	added-missing	missing jinmeiyō	KANJIDIC2	high
+梛		NA	added-missing	missing jinmeiyō	KANJIDIC2	medium
+聽		THÍNH	added-missing	missing jinmeiyō	Unihan	high
+萠		MANH	added-missing	missing jinmeiyō; variant of 萌	judgement	high
+緖		TỰ	added-missing	missing jinmeiyō; variant of 緒	judgement	high
+欄		LAN	added-missing	missing jinmeiyō; compatibility ideograph of 欄 (U+F91D), same reading	same as base character	high
+廊		LANG	added-missing	missing jinmeiyō; compatibility ideograph of 廊 (U+F928), same reading	same as base character	high
+朗		LÃNG	added-missing	missing jinmeiyō; compatibility ideograph of 朗 (U+F929), same reading	same as base character	high
+虜		LỖ	added-missing	missing jinmeiyō; compatibility ideograph of 虜 (U+F936), same reading	same as base character	high
+類		LOẠI	added-missing	missing jinmeiyō; compatibility ideograph of 類 (U+F9D0), same reading	same as base character	high
+猪		TRƯ	added-missing	missing jinmeiyō; compatibility ideograph of 猪 (U+FA16), same reading	same as base character	high
+神		THẦN	added-missing	missing jinmeiyō; compatibility ideograph of 神 (U+FA19), same reading	same as base character	high
+祥		TƯỜNG	added-missing	missing jinmeiyō; compatibility ideograph of 祥 (U+FA1A), same reading	same as base character	high
+福		PHÚC	added-missing	missing jinmeiyō; compatibility ideograph of 福 (U+FA1B), same reading	same as base character	high
+諸		CHƯ	added-missing	missing jinmeiyō; compatibility ideograph of 諸 (U+FA22), same reading	same as base character	high
+都		ĐÔ	added-missing	missing jinmeiyō; compatibility ideograph of 都 (U+FA26), same reading	same as base character	high
+侮		VŨ	added-missing	missing jinmeiyō; compatibility ideograph of 侮 (U+FA30), same reading	same as base character	high
+僧		TĂNG	added-missing	missing jinmeiyō; compatibility ideograph of 僧 (U+FA31), same reading	same as base character	high
+勉		MIỄN	added-missing	missing jinmeiyō; compatibility ideograph of 勉 (U+FA33), same reading	same as base character	high
+勤		CẦN	added-missing	missing jinmeiyō; compatibility ideograph of 勤 (U+FA34), same reading	same as base character	high
+卑		TI	added-missing	missing jinmeiyō; compatibility ideograph of 卑 (U+FA35), same reading	same as base character	high
+嘆		THÁN	added-missing	missing jinmeiyō; compatibility ideograph of 嘆 (U+FA37), same reading	same as base character	high
+器		KHÍ	added-missing	missing jinmeiyō; compatibility ideograph of 器 (U+FA38), same reading	same as base character	high
+墨		MẶC	added-missing	missing jinmeiyō; compatibility ideograph of 墨 (U+FA3A), same reading	same as base character	high
+層		TẰNG	added-missing	missing jinmeiyō; compatibility ideograph of 層 (U+FA3B), same reading	same as base character	high
+悔		HỐI	added-missing	missing jinmeiyō; compatibility ideograph of 悔 (U+FA3D), same reading	same as base character	high
+憎		TĂNG	added-missing	missing jinmeiyō; compatibility ideograph of 憎 (U+FA3F), same reading	same as base character	high
+懲		TRỪNG	added-missing	missing jinmeiyō; compatibility ideograph of 懲 (U+FA40), same reading	same as base character	high
+敏		MẪN	added-missing	missing jinmeiyō; compatibility ideograph of 敏 (U+FA41), same reading	same as base character	high
+暑		THỬ	added-missing	missing jinmeiyō; compatibility ideograph of 暑 (U+FA43), same reading	same as base character	high
+梅		MAI	added-missing	missing jinmeiyō; compatibility ideograph of 梅 (U+FA44), same reading	same as base character	high
+海		HẢI	added-missing	missing jinmeiyō; compatibility ideograph of 海 (U+FA45), same reading	same as base character	high
+渚		CHỬ	added-missing	missing jinmeiyō; compatibility ideograph of 渚 (U+FA46), same reading	same as base character	high
+漢		HÁN	added-missing	missing jinmeiyō; compatibility ideograph of 漢 (U+FA47), same reading	same as base character	high
+煮		CHỬ	added-missing	missing jinmeiyō; compatibility ideograph of 煮 (U+FA48), same reading	same as base character	high
+琢		TRÁC	added-missing	missing jinmeiyō; compatibility ideograph of 琢 (U+FA4A), same reading	same as base character	high
+碑		BI	added-missing	missing jinmeiyō; compatibility ideograph of 碑 (U+FA4B), same reading	same as base character	high
+社		XÃ	added-missing	missing jinmeiyō; compatibility ideograph of 社 (U+FA4C), same reading	same as base character	high
+祉		CHỈ	added-missing	missing jinmeiyō; compatibility ideograph of 祉 (U+FA4D), same reading	same as base character	high
+祈		KÌ	added-missing	missing jinmeiyō; compatibility ideograph of 祈 (U+FA4E), same reading	same as base character	high
+祐		HỮU	added-missing	missing jinmeiyō; compatibility ideograph of 祐 (U+FA4F), same reading	same as base character	high
+祖		TỔ	added-missing	missing jinmeiyō; compatibility ideograph of 祖 (U+FA50), same reading	same as base character	high
+祝		CHÚC	added-missing	missing jinmeiyō; compatibility ideograph of 祝 (U+FA51), same reading	same as base character	high
+禍		HỌA	added-missing	missing jinmeiyō; compatibility ideograph of 禍 (U+FA52), same reading	same as base character	high
+禎		TRINH	added-missing	missing jinmeiyō; compatibility ideograph of 禎 (U+FA53), same reading	same as base character	high
+穀		CỐC	added-missing	missing jinmeiyō; compatibility ideograph of 穀 (U+FA54), same reading	same as base character	high
+突		ĐỘT	added-missing	missing jinmeiyō; compatibility ideograph of 突 (U+FA55), same reading	same as base character	high
+節		TIẾT	added-missing	missing jinmeiyō; compatibility ideograph of 節 (U+FA56), same reading	same as base character	high
+練		LUYỆN	added-missing	missing jinmeiyō; compatibility ideograph of 練 (U+FA57), same reading	same as base character	high
+繁		PHỒN	added-missing	missing jinmeiyō; compatibility ideograph of 繁 (U+FA59), same reading	same as base character	high
+署		THỰ	added-missing	missing jinmeiyō; compatibility ideograph of 署 (U+FA5A), same reading	same as base character	high
+者		GIẢ	added-missing	missing jinmeiyō; compatibility ideograph of 者 (U+FA5B), same reading	same as base character	high
+臭		XÚ	added-missing	missing jinmeiyō; compatibility ideograph of 臭 (U+FA5C), same reading	same as base character	high
+著		TRỨ	added-missing	missing jinmeiyō; compatibility ideograph of 著 (U+FA5F), same reading	same as base character	high
+視		THỊ	added-missing	missing jinmeiyō; compatibility ideograph of 視 (U+FA61), same reading	same as base character	high
+謁		YẾT	added-missing	missing jinmeiyō; compatibility ideograph of 謁 (U+FA62), same reading	same as base character	high
+謹		CẨN	added-missing	missing jinmeiyō; compatibility ideograph of 謹 (U+FA63), same reading	same as base character	high
+賓		TÂN	added-missing	missing jinmeiyō; compatibility ideograph of 賓 (U+FA64), same reading	same as base character	high
+贈		TẶNG	added-missing	missing jinmeiyō; compatibility ideograph of 贈 (U+FA65), same reading	same as base character	high
+逸		DẬT	added-missing	missing jinmeiyō; compatibility ideograph of 逸 (U+FA67), same reading	same as base character	high
+難		NAN, NẠN	added-missing	missing jinmeiyō; compatibility ideograph of 難 (U+FA68), same reading	same as base character	high
+響		HƯỞNG	added-missing	missing jinmeiyō; compatibility ideograph of 響 (U+FA69), same reading	same as base character	high
+熾		SÍ	added-missing	Japanese form of removed simplified 炽	KANJIDIC2	high
+纓		ANH	added-missing	Japanese form of removed simplified 缨	KANJIDIC2	high
+蟄		TRẬP	added-missing	Japanese form of removed simplified 蛰	Unihan	high
+蠅		DĂNG	added-missing	Japanese form of removed simplified 蝇	KANJIDIC2	high
+禿		THỐC	added-missing	Japanese form of removed simplified 秃	judgement	high
