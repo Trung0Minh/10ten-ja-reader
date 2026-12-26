@@ -314,14 +314,19 @@ def show_page_missing(detail):
     dialog.run()
 
 
-def ocr_text():
-    image = capture_region()
-    if image is None:
-        return None
-    try:
-        response = query_ocr_service(image)
-    finally:
-        remove_file(image)
+def ocr_text(image=None):
+    if image is not None:
+        # A file someone handed us (e.g. Spectacle's Export menu): leave it be.
+        response = query_ocr_service(os.path.abspath(image))
+    else:
+        image = capture_region()
+        if image is None:
+            return None
+
+        try:
+            response = query_ocr_service(image)
+        finally:
+            remove_file(image)
 
     if not response.get("ok"):
         raise RuntimeError(response.get("error", {}).get("message", "OCR failed."))
@@ -332,7 +337,7 @@ def ocr_text():
     return text
 
 
-def find_payload(ocr, selection, ass_text=None):
+def find_payload(ocr, selection, ass_text=None, image=None):
     """Runs the lookup (in a worker thread).
 
     Returns the payload for the popup page and the exit code, or (None, 0) if
@@ -340,7 +345,7 @@ def find_payload(ocr, selection, ass_text=None):
     """
     try:
         if ocr:
-            text = ocr_text()
+            text = ocr_text(image)
             if text is None:
                 return None, 0
         else:
@@ -366,6 +371,7 @@ def parse_args(argv):
     parser.add_argument("--ocr", action="store_true", help="look up text from a screen region")
     parser.add_argument("--text", help="look up this text instead of the primary selection")
     parser.add_argument("--ass-text", help="the ASS source of --text, used to drop furigana lines")
+    parser.add_argument("--image", help="look up text from this image file instead of capturing")
     return parser.parse_args(argv)
 
 
@@ -377,7 +383,7 @@ def main():
     except BlockingIOError:
         return 0
 
-    ocr = args.ocr
+    ocr = args.ocr or args.image is not None
     if ocr:
         # Loading the OCR model takes a while so get it going while the user
         # is still selecting the region.
@@ -401,7 +407,7 @@ def main():
         selection = read_primary_selection()
 
     def run_lookup():
-        payload, exit_code = find_payload(ocr, selection, args.ass_text)
+        payload, exit_code = find_payload(ocr, selection, args.ass_text, args.image)
         GLib.idle_add(window.finish, payload, exit_code)
 
     threading.Thread(target=run_lookup, daemon=True).start()

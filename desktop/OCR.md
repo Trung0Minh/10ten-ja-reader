@@ -29,6 +29,10 @@ OCR lookup", and assign a key (suggested: `Meta+Shift+J`).
 Press the shortcut, drag over the text, and the popup appears. Esc in the
 region selector cancels silently.
 
+From a normal Spectacle capture (PrintScreen), pick Export > "10ten OCR lookup"
+in the toolbar. The entry also appears under Open With for PNG files in Dolphin
+and Gwenview; it doesn't change the default PNG viewer.
+
 The first lookup takes several seconds while the OCR service starts and loads
 the model. The service is started on demand and exits after 2 hours without
 requests to free about 1 GB of RAM.

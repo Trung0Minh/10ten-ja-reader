@@ -85,13 +85,34 @@ await writeManagedFile(
   launcherPath,
   `#!/bin/sh
 ${marker}
-exec /usr/bin/python3 ${shellQuote(
-    path.join(repositoryRoot, 'desktop', '10ten-lookup.py')
-  )} --ocr "$@"
+client=${shellQuote(path.join(repositoryRoot, 'desktop', '10ten-lookup.py'))}
+
+if [ -n "$1" ]; then
+  # Spectacle's Export menu passes a temporary file it may delete as soon as
+  # it quits, so take a copy first.
+  image="\${XDG_RUNTIME_DIR:-/tmp}/10ten-ocr-import-$$"
+  cp -- "$1" "$image" || exit 1
+  /usr/bin/python3 "$client" --image "$image"
+  status=$?
+  rm -f -- "$image"
+  exit $status
+fi
+
+exec /usr/bin/python3 "$client" --ocr
 `,
   [marker, `#!/bin/sh\n${marker}`]
 );
 await chmod(launcherPath, 0o755);
+
+// The entry opens PNGs so it shows up in Spectacle's Export menu and in
+// "Open With", but it must not become the default PNG viewer: pin whatever is
+// the default now.
+const pngDefault = spawnSync('xdg-mime', ['query', 'default', 'image/png'], {
+  encoding: 'utf8',
+}).stdout?.trim();
+if (pngDefault && pngDefault !== path.basename(desktopEntryPath)) {
+  spawnSync('xdg-mime', ['default', pngDefault, 'image/png']);
+}
 
 await writeManagedFile(
   desktopEntryPath,
@@ -100,13 +121,16 @@ await writeManagedFile(
 Type=Application
 Name=10ten OCR lookup
 Comment=Select a screen region and look up the Japanese text in it
-Exec=${launcherPath}
+Exec=${launcherPath} %f
+MimeType=image/png;
 NoDisplay=false
 Terminal=false
 `
 );
 
 run('systemctl', ['--user', 'daemon-reload']);
+// Let KDE (and Spectacle's Export menu) pick up the entry straight away.
+spawnSync('kbuildsycoca6', [], { stdio: 'ignore' });
 
 console.log(`Installed OCR service: ${servicePath}`);
 console.log(`Installed launcher: ${launcherPath}`);
