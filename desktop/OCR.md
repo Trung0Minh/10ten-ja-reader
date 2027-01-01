@@ -33,6 +33,7 @@ From a normal Spectacle capture (PrintScreen), pick Export > "10ten OCR lookup"
 in the toolbar. The entry also appears under Open With for PNG files in Dolphin
 and Gwenview; it doesn't change the default PNG viewer.
 
-The first lookup takes several seconds while the OCR service starts and loads
-the model. The service is started on demand and exits after 2 hours without
-requests to free about 1 GB of RAM.
+The OCR service starts at login and keeps the model loaded, so lookups don't
+wait for it. It uses about 1 GB of RAM; to free it, run
+`systemctl --user disable --now 10ten-ocr.service` (Ctrl+D then starts it on
+demand, and the first lookup takes several seconds).

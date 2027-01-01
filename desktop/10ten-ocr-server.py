@@ -53,7 +53,12 @@ class OcrHandler(socketserver.StreamRequestHandler):
 def main():
     parser = argparse.ArgumentParser(description="10ten manga-ocr service")
     parser.add_argument("--socket", required=True)
-    parser.add_argument("--idle-timeout", type=float, default=7200)
+    parser.add_argument(
+        "--idle-timeout",
+        type=float,
+        default=0,
+        help="exit after this many idle seconds (0: keep running)",
+    )
     args = parser.parse_args()
 
     from manga_ocr import MangaOcr
@@ -74,7 +79,10 @@ def main():
 
     server.timeout = 5
     try:
-        while time.monotonic() - server.last_activity < args.idle_timeout:
+        while (
+            args.idle_timeout <= 0
+            or time.monotonic() - server.last_activity < args.idle_timeout
+        ):
             server.handle_request()
     finally:
         server.server_close()

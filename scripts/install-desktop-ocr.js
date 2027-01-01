@@ -73,11 +73,17 @@ After=graphical-session.target
 
 [Service]
 Type=simple
+# The model was downloaded above; don't let Hugging Face check for updates on
+# every start, which can stall for 10 s per file when the network is slow.
+Environment=HF_HUB_OFFLINE=1 TRANSFORMERS_OFFLINE=1
 ExecStart=${systemdEscape(venvPython)} ${systemdEscape(
     path.join(repositoryRoot, 'desktop', '10ten-ocr-server.py')
   )} --socket ${socketPath}
 Restart=on-failure
 RestartSec=1
+
+[Install]
+WantedBy=default.target
 `
 );
 
@@ -129,6 +135,9 @@ Terminal=false
 );
 
 run('systemctl', ['--user', 'daemon-reload']);
+// Keep the model loaded from login on so lookups never wait for it.
+run('systemctl', ['--user', 'enable', '--now', '10ten-ocr.service']);
+run('systemctl', ['--user', 'restart', '10ten-ocr.service']);
 // Let KDE (and Spectacle's Export menu) pick up the entry straight away.
 spawnSync('kbuildsycoca6', [], { stdio: 'ignore' });
 
